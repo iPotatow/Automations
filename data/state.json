@@ -346414,11 +346414,11 @@
       "lastSeenAt": "2026-12-05T06:43:11.638Z",
       "firstSeenAt": "2026-10-27T04:14:00.356Z",
       "detailDue": true,
-      "detailFailures": 25,
-      "detailNextAttemptAt": "2026-12-05T00:45:27.798Z",
+      "detailFailures": 26,
+      "detailNextAttemptAt": "2026-12-06T06:54:23.017Z",
       "detailError": {
-        "at": "2026-12-04T00:45:27.798Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-05T06:54:23.017Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "information": []
     },
@@ -517015,16 +517015,16 @@
     "runId": "47490048652",
     "runAttempt": "1",
     "startedAt": "2026-12-05T06:41:06.784Z",
-    "updatedAt": "2026-12-05T06:53:41.185Z",
+    "updatedAt": "2026-12-05T06:54:55.302Z",
     "mode": "incremental",
-    "detailRequests": 218,
+    "detailRequests": 219,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 3,
+    "errors": 4,
     "stats": {
       "total": 6207,
       "details": 4480,
