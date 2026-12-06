@@ -417936,14 +417936,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:09.072Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:09.072Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Gymaroo",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gymaroo.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "description": "Gymaroo is a gym workout tracker with a kangaroo coach. Connect your Gymaroo account and ask about your training in plain words: how your month went, how your bench press has progressed, which muscles you've been neglecting, how your bodyweight is trending, or how long your week streak is.\n\nChatGPT can also plan with you. Ask for a split or a single workout that fits your schedule, equipment and goal: it picks real exercises from Gymaroo's catalog, shows you the plan, and saves it to your account only when you ask. Then open the Gymaroo app at the gym and start it.\n\nWhat it can read: your profile basics, logged workouts and sets, exercise records and estimated one-rep max, sets per muscle, weekly statistics, your week streak, muscle recovery, body measurements, and your splits and saved workouts.\n\nWhat it can save: new splits and saved workouts, and which split is active. Saving is off until you turn it on when you connect, it only happens when you ask in the chat, and it never changes or deletes anything you already have.\n\nYou need a Gymaroo account, created in the Gymaroo app for iPhone or Android. Disconnect at any time from Connected apps on gymaroo.app.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:20.365Z"
     },
     "plugin_asdk_app_6af8eef7fd14819182629727165d2cc1": {
       "id": "plugin_asdk_app_6af8eef7fd14819182629727165d2cc1",
@@ -417958,14 +417984,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:11.960Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:11.960Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Overload",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://overload.coach/en/connectors/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "description": "Overload connects ChatGPT to your Overload training log. Log a strength workout, edit or delete a session, or plan a run or a ride. Ask about your strength workouts and their exercises, sets and loads, your estimated one-rep maxes and personal records, and your progress on each lift or muscle group. Review your runs and rides with their pace, power, heart-rate zones, climbing and training load, and your running and cycling profiles. Read your health data synced from Apple Health or Health Connect: sleep, steps, nutrition and body composition. Check your weekly recap, your streak and your week summary. Runs, rides and health data stay read only: they come from Strava, Garmin, archive imports or Overload Ride, and from your phone's health app.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:22.799Z"
     },
     "plugin_asdk_app_6ae11747f254819193c639ec9c573b1d": {
       "id": "plugin_asdk_app_6ae11747f254819193c639ec9c573b1d",
@@ -417980,14 +418032,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:14.947Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:14.947Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Travel Vibes",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://travelvibes.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "6.0.1",
+          "links": []
+        }
+      ],
+      "description": "Travel Vibes hilft dir beim Planen von Reisen, indem es deine Vorlieben in komplette Reisepläne verwandelt. Du bekommst einen Tag-für-Tag-Plan mit Flügen, Unterkunft, Aktivitäten, Budget, Karten und mehr. Speichere und bearbeite deinen Reiseplan im Scratchpad und teile ihn mit deinen Mitreisenden. Keine Formulare, keine starren Vorlagen, beschreib einfach deinen Vibe und du bekommst einen fertigen Plan.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:24.997Z"
     },
     "plugin_asdk_app_6ab9768cd1248191b93107dc052936b9": {
       "id": "plugin_asdk_app_6ab9768cd1248191b93107dc052936b9",
@@ -418002,14 +418075,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:18.085Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:18.085Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Developer",
+          "value": "VO",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://vo.fm/connectors/chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.2",
+          "links": []
+        }
+      ],
+      "description": "vo is the AI that listens to podcasts for you. It knows what's said inside podcast episodes, down to the second. Discover podcasts worth your time, find out what people are saying, and go straight to the moments that matter in the vo iPhone app. Discover: find personalised podcast recommendations, explore what's being said about a topic, or discover episodes mentioning a person or company. Prepare: find relevant episodes ahead of a meeting, pitch or your morning commute, and add them to the vo iPhone app, each with a reason to listen and where to start. Listen out: ask for new podcast episodes that mention a company, market, competitor or topic you care about. Remember: recall something you've heard, rediscover exact quotes and saved moments, recap your listening or get the gist of an episode. You don't need any previous listening history to get started. To do this, the plugin reads the podcast listening in the vo account you sign in with: the episodes you played, the exact words of each episode marked heard or not heard yet, the moments you saved with a double tap while listening, and your listening notes, the recap vo writes and emails you when you finish an episode. Every answer links to vo.fm at the exact second. Two actions write: when you ask, ChatGPT sends recommended episodes to Today in the vo app, never straight into your Listen Later, and it can take a pick out of Today again. When it adds, the vo app on your phone can show a notification. It cannot control playback, and it never changes or deletes your listening history, saved moments or listening notes.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:27.157Z"
     },
     "plugin_asdk_app_6af51c5345d4819188dd700b1ac138c7": {
       "id": "plugin_asdk_app_6af51c5345d4819188dd700b1ac138c7",
@@ -418024,14 +418118,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:21.595Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:21.595Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Developer",
+          "value": "2BEE FARM PTY LTD",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://2hives.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.24",
+          "links": []
+        }
+      ],
+      "description": "Guided sleep, meditation and breathing audio in six languages, with Hindi, Korean and Hungarian in beta. Say what you need and 2hives finds a session for you to play. No account needed.\n\nWHEN TO USE IT\n- Winding down for sleep, with 30-minute sessions\n- A breathing break or a reset between meetings\n- A breathing or calm session before study, an exam or a talk\n- A body scan or a calm break with a gentle voice\n\nIN YOUR LANGUAGE\nAudio in English, Spanish, Portuguese (Brazil), French, Italian and Japanese, with Hindi, Korean and Hungarian in beta.\n\nHONEST ABOUT AI\nThe voices are AI voices, and 2hives says so. 2hives is run by 2BEE FARM PTY LTD in Melbourne, Victoria, Australia. You can write to our team at info@2hives.com.\n\nFor relaxation and meditation. Not medical advice, diagnosis or treatment, and not crisis support: if you are in danger, contact your local emergency services.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:29.344Z"
     },
     "plugin_asdk_app_6abd66fe70f08191988ab75e96b36da3": {
       "id": "plugin_asdk_app_6abd66fe70f08191988ab75e96b36da3",
@@ -418046,14 +418161,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:25.047Z",
-      "detailError": {
-        "at": "2026-12-04T02:49:25.047Z",
-        "message": "No usable official description reference"
-      },
-      "information": []
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List your releases and their status, Check store status for a release, Streams by store, release and track, Upload audio and cover art from chat, Create and send releases, with confirmation",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ONCE",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://once.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "description": "ONCE distributes independent artists' music to Spotify, Apple Music, YouTube Music, TikTok and other streaming services, and reports how it performs. This app connects your ONCE account to ChatGPT so you can manage your music releases and streaming results in conversation.\n\nAsk to see your releases, check whether a release is live on each streaming service (and why a service rejected it), and pull your streams by service, release or track, shown as interactive cards.\n\nYou can also start a new release from the chat: attach your audio and cover art, and ONCE checks the metadata and prepares it for delivery. Sending a release to streaming services or taking one down always asks you to confirm first.\n\nRequires a ONCE account. Streaming numbers follow each service's reporting, which usually lags a few days. Payouts and account settings stay in the ONCE app.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-06T07:21:31.554Z"
     },
     "plugin_asdk_app_6ae2119db9008191b906c5cfff54e42f": {
       "id": "plugin_asdk_app_6ae2119db9008191b906c5cfff54e42f",
@@ -418069,11 +418210,11 @@
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
       "detailDue": true,
-      "detailFailures": 4,
-      "detailNextAttemptAt": "2026-12-04T10:49:28.459Z",
+      "detailFailures": 5,
+      "detailNextAttemptAt": "2026-12-06T23:21:38.818Z",
       "detailError": {
-        "at": "2026-12-04T02:49:28.459Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-06T07:21:38.818Z",
+        "message": "Redirected to another plugin; keeping previous record"
       },
       "information": [],
       "lastMissingAt": "2026-12-01T15:00:26.958Z"
@@ -418092,11 +418233,11 @@
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
       "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:31.633Z",
+      "detailFailures": 7,
+      "detailNextAttemptAt": "2026-12-07T07:22:16.447Z",
       "detailError": {
-        "at": "2026-12-04T02:49:31.633Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-06T07:22:16.447Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "information": []
     },
@@ -418114,11 +418255,11 @@
       "lastSeenAt": "2026-12-05T06:43:11.638Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
       "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:35.070Z",
+      "detailFailures": 7,
+      "detailNextAttemptAt": "2026-12-07T07:23:23.728Z",
       "detailError": {
-        "at": "2026-12-04T02:49:35.070Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-06T07:23:23.728Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "information": [],
       "lastMissingAt": "2026-12-06T06:29:50.521Z"
@@ -418137,11 +418278,11 @@
       "lastSeenAt": "2026-12-06T06:29:50.521Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
       "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:49:37.960Z",
+      "detailFailures": 7,
+      "detailNextAttemptAt": "2026-12-07T07:24:30.945Z",
       "detailError": {
-        "at": "2026-12-04T02:49:37.960Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-06T07:24:30.945Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "information": []
     },
@@ -552030,23 +552171,23 @@
     "runId": "47617901315",
     "runAttempt": "1",
     "startedAt": "2026-12-06T06:27:51.922Z",
-    "updatedAt": "2026-12-06T07:21:12.264Z",
+    "updatedAt": "2026-12-06T07:25:03.249Z",
     "mode": "incremental",
-    "detailRequests": 1364,
+    "detailRequests": 1374,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6186,
-      "details": 5829,
+      "details": 5835,
       "translated": 4106,
       "missing": 28,
       "removed": 1401,
-      "pendingDetails": 4608,
+      "pendingDetails": 4602,
       "pendingTranslations": 2080
     }
   }
