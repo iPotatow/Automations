@@ -256361,8 +256361,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "ASOScan is an ASO skill and plugin for ChatGPT: App Store Optimization (ASO) software for iOS and Android apps, built and run by one app developer. Use ASO with ChatGPT: connect your ASOScan account and ask about your own apps in plain words.\n\nWhat it does:\n- App store ranking and Google Play store ASO. ASOScan reads your ASO score and its recommendations and tells you what to fix first, like an app store optimization checklist for your own listing.\n- App keywords. App store keyword research with search volume and difficulty, keyword opportunities you could rank for, and tracking for the ones you pick.\n- App store rank tracker. See where you rank for each tracked keyword and how the rank moved day by day, so you can see why your app is not showing in search.\n- App store category ranking. See your app's chart position in its category over time.\n- ASO audit. Check your app title and subtitle, keywords and description, see what changed over time, and draft listing text for other languages.\n- App competitor analysis. Add a competitor by its store link and see the keywords it ranks for, its category rank and its rating history.\n- App review analysis. See sentiment, top topics, bugs and feature requests, and get AI drafts of review replies. A reply goes to the store only after you approve the exact text, and only for apps connected to App Store Connect or Google Play Console.\n\nWhy teams use it: one set of app store optimization tools for the whole ASO job on both stores, with your real numbers right in the chat. Good ASO improves organic rankings, and ASOScan helps you rank better. It does not promise a rank.\n\nWhat it does not do: it does not publish listing text to the stores, and it has no download or revenue data. Drafts stay in your ASOScan account.\n\nYou need an ASOScan account to see your own numbers. Without an account, the built-in skills still answer general ASO questions.",
+      "detailDue": false,
+      "description": "ASOScan is an ASO skill and plugin for ChatGPT: App Store Optimization (ASO) software for iOS and Android apps. Use ASO with ChatGPT: connect your ASOScan account and ask about your own apps in plain words.\n\nWhat it does:\n- App store ranking and Google Play store ASO. ASOScan reads your ASO score and its recommendations and tells you what to fix first, like an app store optimization checklist for your own listing.\n- App keywords. App store keyword research with search volume and difficulty, keyword opportunities you could rank for, and tracking for the ones you pick.\n- App store rank tracker. See where you rank for each tracked keyword and how the rank moved day by day, so you can see why your app is not showing in search.\n- App store category ranking. See your app's chart position in its category over time.\n- ASO audit. Check your app title and subtitle, keywords and description, see what changed over time, and draft listing text for other languages.\n- App competitor analysis. Add a competitor by its store link and see the keywords it ranks for, its category rank and its rating history.\n- App review analysis. See sentiment, top topics, bugs and feature requests, and get AI drafts of review replies. A reply goes to the store only after you approve the exact text, and only for apps connected to App Store Connect or Google Play Console.\n\nWhy teams use it: one set of app store optimization tools for both stores, with your real numbers right in the chat. Good ASO improves organic rankings, and ASOScan helps you rank better. It does not promise a rank.\n\nWhat it does not do: it does not publish listing text to the stores, and it has no download or revenue data. Drafts stay in your ASOScan account.\n\nYou need an ASOScan account with your app added to see your own numbers. Without an account, the built-in skills still answer general ASO questions.",
       "information": [
         {
           "label": "Capabilities",
@@ -256388,13 +256388,13 @@
         },
         {
           "label": "Version",
-          "value": "1.3.1",
+          "value": "1.3.6",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:38:55.001Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:39.751Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "应用商店排名与关键词",
@@ -256409,11 +256409,6 @@
           "neurons": 37.6527099609375,
           "total_tokens": 2295
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:22:48.136Z",
-      "detailError": {
-        "at": "2026-12-04T03:22:48.136Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac2add6ecc48191bcbe116adf15f5b9": {
@@ -256429,7 +256424,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Autobound is a B2B data and analytics service for sales research: it searches and analyzes live buying signals to find companies and contacts to sell to, and shows why to reach out now.\n\nAsk things like \"Which fintech companies raised money in the last 30 days and are hiring sales leaders?\" or \"What changed at snowflake.com this month?\" and get answers backed by fresh, sourced events, not guesses.\n\nWhat's inside:\n- 35 signal types and 900+ subtypes: news (funding, acquisitions, launches, leadership hires), job changes and promotions, hiring trends and velocity, SEC 8-K/10-K/10-Q filings, earnings calls, patents, federal contract awards, Product Hunt launches, podcasts, LinkedIn, Reddit, YouTube and more.\n- Buyer intent on 37,000+ B2B topics, at the contact level (daily) and the company level (weekly).\n- Company and contact lookups by domain, email or LinkedIn URL, with firmographics.\n- Filters for industry, employee count, revenue, seniority, department and date.\n- Email verification.\n\nEvery signal links to its source. Sign in with your Autobound account; there are no API keys to paste.",
       "information": [
         {
@@ -256461,8 +256456,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:38:56.639Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:41.969Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "B2B销售信号与意图",
@@ -256477,11 +256472,6 @@
           "neurons": 35.1441764831543,
           "total_tokens": 2060
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:23:04.863Z",
-      "detailError": {
-        "at": "2026-12-04T03:23:04.863Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6a8b9898e6cc8191a78cae50dd724007": {
@@ -256497,7 +256487,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "GrowByData Compass helps teams track share of voice, search rankings, and visibility across both traditional search engines and AI search platforms like ChatGPT, Google AI Mode, AI Overviews, and Perplexity.\nCommon tasks include monitoring keyword rankings and position history over time, comparing share of voice against competitors, and identifying keyword gaps where competitors rank but a domain doesn't. Users also track how their brand is mentioned and cited within AI-generated search answers, including sentiment, and analyze SERP feature ownership such as featured snippets and above-the-fold placements. On the advertising side, it supports monitoring competitor text ads, shopping ads, and ad placements within AI search results.\nExample prompts a user might type:\n \"How is our domain ranking for our top 20 keywords this month?\"\n \"Show me our share of voice versus our top 3 competitors over the last quarter.\"\n \"Are we being mentioned in ChatGPT or AI Overviews for our category, and what's the sentiment?\"\n \"What keywords are our competitors ranking for that we're missing?\"",
       "information": [
         {
@@ -256524,8 +256514,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:38:58.438Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:44.267Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38337694087:1",
       "translation": {
         "summary": "SEO 与 AI 搜索洞察",
@@ -256536,11 +256526,6 @@
         "qualityVersion": 2,
         "reviewedAt": "2026-12-06T12:49:31.463Z",
         "translatedAt": "2026-12-06T12:49:31.463Z"
-      },
-      "detailNextAttemptAt": "2026-12-05T03:23:29.691Z",
-      "detailError": {
-        "at": "2026-12-04T03:23:29.691Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abf3cf2cc348191add64681d2d468ed": {
@@ -256625,7 +256610,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Ciro is a sell-out analytics platform for consumer brands that sell through retail chains. It brings together the sales and stock data each chain shares with its suppliers, links the chain's product and store codes to the brand's own catalog, and keeps that data current.\n\nCiro for ChatGPT answers questions with that data for the Ciro organization you connect:\n- Sales and units by retail chain, banner, brand, category, product, store, region or time, including comparisons with last year or last month.\n- Stock, out-of-stocks and stock coverage by product and store.\n- Purchase suggestions to reach your target days of inventory.\n- Your saved Ciro dashboards, over their own date range or another one.\n- Data freshness: the last day with sales and the last stock report for each chain, and the state of each integration.\n\nIt's read-only: it can't change data, settings or users in Ciro. You approve each connection for one Ciro organization, and your access is checked again on every request.\n\nCiro is built for key account managers, sales teams and demand planners at consumer brands, mainly in Latin America. You need a Ciro account with access to an organization. Answers reflect the retail chains your organization has connected, and data usually arrives one day late.",
       "information": [
         {
@@ -256657,8 +256642,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:01.851Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:46.706Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "销售与库存分析",
@@ -256673,11 +256658,6 @@
           "neurons": 31.88800048828125,
           "total_tokens": 1954
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:23:55.484Z",
-      "detailError": {
-        "at": "2026-12-04T03:23:55.484Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac4370294108191bd78786b8081ccf6": {
@@ -256693,12 +256673,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Fit File Forge connects ChatGPT to your endurance training. Ask how a session went and get a detailed analysis from your real data: pacing and splits, heart rate and power, climbing, time in zones and a chart of the whole session. Ask whether your fitness is building, how fatigued you are, or what time is realistic for your next 5K, half or marathon. Describe a workout in plain words (\"6 × 800 m at 5K pace on Thursday\") and Fit File Forge builds a valid structured Garmin workout, shows it, and sends it to your watch only when you ask.\n\nFor runners, cyclists, swimmers and triathletes who train with a Garmin watch and use Fit File Forge (fitfileforge.com). You sign in with your Fit File Forge account; activity data needs Garmin Connect linked in Fit File Forge with activity sharing on.\n\nWhat it never shares: GPS locations or routes, original activity files, or health data such as sleep or HRV (Fit File Forge doesn't collect it). You choose what ChatGPT may see and do when you connect, and you can disconnect at any time. Training information only, not medical advice.",
       "information": [
         {
           "label": "Capabilities",
-          "value": "Analyse a training session in detail, Track fitness, fatigue and training load, Predict race times and best efforts, Show your training calendar, Build structured workouts from plain language, Send workouts to your Garmin watch when you ask",
+          "value": "Analyze a training session in detail, Track fitness, fatigue and training load, Predict race times and best efforts, Show your training calendar, Build structured workouts from plain language, Send workouts to your Garmin watch when you ask",
           "links": []
         },
         {
@@ -256720,13 +256700,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.2.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:03.460Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:49.056Z",
+      "detailFailures": 0,
       "translationAttemptRun": "41005286066:1",
       "translation": {
         "summary": "您的训练，深度解析",
@@ -256741,11 +256721,6 @@
           "neurons": 34.72191619873047,
           "total_tokens": 2019
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:24:16.674Z",
-      "detailError": {
-        "at": "2026-12-04T03:24:16.674Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abf73fe85308191bea218c54956add3": {
@@ -256894,7 +256869,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "DataForSEO MCP server is a useful solution for on-demand SEO automation. Fetch SEO and marketing data from DataForSEO APIs without leaving chat; look up keyword search volume, ranking difficulty scores, and related keyword ideas; pull live Google SERP results for any query; review backlinks, referring domains, competitor profiles, and more.",
       "information": [
         {
@@ -256921,8 +256896,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:08.430Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:51.208Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37921318699:1",
       "translation": {
         "summary": "获取SEO、GEO及营销数据",
@@ -256937,11 +256912,6 @@
           "neurons": 22.718055725097656,
           "total_tokens": 1458
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:24:40.930Z",
-      "detailError": {
-        "at": "2026-12-04T03:24:40.930Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abfe9dfc5348191982ae0f71ce97e5e": {
@@ -256957,8 +256927,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Tell ChatGPT what data you need. Jsonify builds a pipeline to collect it, check it and keep it up to date.\n\nTrack competitor prices, restaurant menus, property listings, job openings or news across your chosen sources. Collect once or on a schedule, with structured results you can query, compare and export. When a source changes, Jsonify can diagnose and repair the pipeline.\n\nWork with your data right inside ChatGPT. Ask questions, explore datasets and dashboards, inspect where results came from, or describe what you want to collect next. Your pipelines keep running between conversations.\n\nRequires a Jsonify account. Your plan’s usage limits apply.",
+      "detailDue": false,
+      "description": "Build a dataset that stays up to date, right inside ChatGPT. Start with a website, choose the fields you need and how often to refresh them. Jsonify builds a pipeline to collect, check and refresh the data.\n\nTry: “Use Jsonify to build a dataset that updates automatically. Ask me which website to collect from, what data I need, and how often to refresh it.”\n\nTrack competitor prices, restaurant menus, property listings, job openings or news. Query, compare and export your results. Pipelines can run between conversations once their schedule is configured.\n\nPrefer existing data? Ask Jsonify to browse its public dataset directory and choose a dataset to import.\n\nRequires a Jsonify account. Connecting alone does not start a collection. Your plan’s usage limits apply.",
       "information": [
         {
           "label": "Capabilities",
@@ -256984,13 +256954,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.2",
+          "value": "1.0.3",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:10.149Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:53.348Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "可靠的网络数据，重复使用",
@@ -257005,11 +256975,6 @@
           "neurons": 28.966096878051758,
           "total_tokens": 1747
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:25:00.716Z",
-      "detailError": {
-        "at": "2026-12-04T03:25:00.716Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ab4c8a6236081918724d00fa85a54b9": {
@@ -257025,7 +256990,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Explore your Korzaro shop results in ChatGPT: sales, marketing, open findings, published briefings, SEO, mailing, reviews, competitors, social media and customer cohorts. Korzaro returns aggregate summaries for the one project and data areas approved by its owner. It cannot change the shop, campaigns or data.",
       "information": [
         {
@@ -257052,8 +257017,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:11.772Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:55.556Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "探索您的店铺成果",
@@ -257068,11 +257033,6 @@
           "neurons": 25.381338119506836,
           "total_tokens": 1542
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:25:28.414Z",
-      "detailError": {
-        "at": "2026-12-04T03:25:28.414Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac3596981c48191a219a3f24a838a91": {
@@ -257088,8 +257048,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Connect ChatGPT to your Avoma workspace and get meeting intelligence, including call transcripts, AI-generated notes, scorecard results, and usage analytics. Ask ChatGPT about stalled deals, review rep scorecards, track quota attainment, or walk into your next call with full account history.\n\nRead capabilities:\n- Meeting transcripts, structured notes, and AI summaries\n- Scorecard evaluations and team usage / engagement metrics\n- CRM deal stages, CRM associations, meeting outcomes, meeting types, and team listings\n\nWrite capabilities:\n- Update meeting outcomes\n- Set meeting privacy — private, organization, public, or team-scoped\n- Assign meeting types / purposes\n\nYou can use the Avoma connector to:\n\n- Review calls and action items:\n \"Summarise my calls from last week and list open action items\"\n- Check team scorecards:\n \"Show me scorecard results for the sales team this month and identify the three coaching areas with the lowest average scores.\"\n- Find meetings by deal stage:\n \"Find all meetings linked to Closed Won deals over $50,000 that closed in Q2 2026 and summarize the common buying signals.\"\n- Update meeting outcomes:\n \"Set the outcome of my demo call with Acme Corp from June 15 to Qualified\"\n- Manage meeting privacy:\n \"Make all onboarding calls for the Globex account from the past 30 days visible only to the Customer Success team.\"\n- Create a playbook:\n \"Analyze win/loss calls for Enterprise deals over $100,000 that closed in the last two quarters and create a coaching playbook with examples of effective discovery questions, objection handling, and closing techniques.\"\n\nAccess is controlled by your Avoma permissions and OAuth 2.1 credentials. No meeting data is stored by ChatGPT.",
+      "detailDue": false,
+      "description": "Connect ChatGPT to your Avoma workspace and get meeting intelligence, including call transcripts, AI-generated notes, scorecard results, and usage analytics. Ask ChatGPT to summarize calls and action items, review scorecard results, or walk into your next call with the context from past meetings.\n\nRead capabilities:\n- Meeting transcripts, structured notes, and AI summaries\n- Scorecard evaluations and team usage / engagement metrics\n- CRM deal stages, CRM associations, meeting outcomes, meeting types, and team listings\n\nWrite capabilities:\n- Update meeting outcomes\n- Set meeting privacy — private, organization, public, or team-scoped\n- Assign meeting types / purposes\n\nYou can use the Avoma connector to:\n\n- Review calls and action items:\n \"Summarise my calls from last week and list open action items\"\n- Check rep scorecards:\n \"Show me scorecard results for jane@example.com from the last 30 days and identify the three criteria with the lowest average scores.\"\n- Find meetings by deal stage:\n \"Find meetings from the last 90 days linked to deals in the Closed Won CRM stage and summarize the common buying signals.\"\n- Update meeting outcomes:\n \"Set the outcome of my demo call with Acme Corp from June 15 to Qualified\"\n- Manage meeting privacy:\n \"Make my most recent Globex onboarding call visible only to the Customer Success team.\"\n- Create a playbook:\n \"Analyze meetings from the last week linked to Closed Won and Closed Lost deal stages and create a coaching playbook with examples of effective discovery questions, objection handling, and closing techniques.\"\n\nAccess is controlled by your Avoma permissions and OAuth 2.1 credentials. Avoma does not grant ChatGPT any permissions beyond your own. Meeting details included in a ChatGPT response may be retained in your saved chats, and connected-app information may be used by Memory depending on your settings; manage these in ChatGPT's data controls.",
       "information": [
         {
           "label": "Capabilities",
@@ -257120,8 +257080,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:13.387Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:57.802Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38337694087:1",
       "translation": {
         "summary": "获取会议洞察",
@@ -257132,11 +257092,6 @@
         "qualityVersion": 2,
         "reviewedAt": "2026-12-06T12:49:31.463Z",
         "translatedAt": "2026-12-06T12:49:31.463Z"
-      },
-      "detailNextAttemptAt": "2026-12-05T03:25:47.825Z",
-      "detailError": {
-        "at": "2026-12-04T03:25:47.825Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ab4c053d6208191924f1791499f7666": {
@@ -257152,7 +257107,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Find published news about Mataró, upcoming local events, and recent information on trains, traffic, public notices, weather, and air quality. News and event results link to Mataró.fm, where their sources are listed. Live information includes observation times and may not cover every disruption.",
       "information": [
         {
@@ -257179,8 +257134,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:15.164Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:19:59.995Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "马塔罗新闻与活动",
@@ -257195,11 +257150,6 @@
           "neurons": 27.460973739624023,
           "total_tokens": 1606
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:26:06.417Z",
-      "detailError": {
-        "at": "2026-12-04T03:26:06.417Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abfdd5efad48191be08b5b8c69982fd": {
@@ -257215,7 +257165,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Sophie Tutor opens an interactive AP Calculus lesson next to the chat. Each lesson moves one step at a time: an animation shows the idea, a short text explains it, and multiple-choice questions check understanding. A wrong answer explains the mistake and lets the student try again; a right answer shows why it is right. At the end, the student sees a short summary and a score.\n\nLessons cover AP Calculus AB and BC topics: limits and continuity, average and instantaneous rates of change, derivatives from the definition, the product rule, the chain rule, higher derivatives, L’Hôpital’s rule, optimization, u-substitution, definite integrals on a calculator, differential equations from word problems, and area in polar coordinates.\n\nIt is for high-school students who take AP Calculus, and for anyone who wants to review a calculus topic visually. Sophie Tutor only opens a lesson when one matches the topic; for other topics, ChatGPT helps as usual. It needs no account and collects no personal information.",
       "information": [
         {
@@ -257247,8 +257197,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:16.793Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:02.596Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "AP微积分可视化课程",
@@ -257263,11 +257213,6 @@
           "neurons": 32.527496337890625,
           "total_tokens": 1919
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:26:35.788Z",
-      "detailError": {
-        "at": "2026-12-04T03:26:35.788Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac369a633548191ae524762e927332e": {
@@ -257283,7 +257228,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Meet Christ and your family in Christ. The Living Bread is a Christian community. With this plugin, ChatGPT reads Scripture word for word from a stored public domain Bible, never generated; finds the verses the house pairs with what you carry, grief, fear, anxiety, loneliness, gratitude; answers honest questions about Jesus, forgiveness, suffering and how to begin, from Scripture; finds real churches and gatherings near any city, from Seattle to Lagos to Madrid, with service times when known; shows the Tables where real people are talking and praying right now, the prayers believers have left at places near you, the gospel in the house's own words, and the doors of the Christian heritage: denominations, saints, sacred sites, the people and places of the Bible. Signed in, it reads only for you: the prayers real people have prayed over you by name, in their own voices, with the door to hear each one; the prayers you gave and how they are going; what you said yes to; your family circles and next gatherings. This plugin is read only. It never prays in your name, never records or sends anything, and never writes to your account; every act of prayer and reply happens in the app itself, by your own hand. Everything points to Jesus Christ.",
       "information": [
         {
@@ -257315,8 +257260,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:18.656Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:04.863Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "经文、祈祷、教会",
@@ -257331,11 +257276,6 @@
           "neurons": 33.666446685791016,
           "total_tokens": 1992
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:27:05.626Z",
-      "detailError": {
-        "at": "2026-12-04T03:27:05.626Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6a72b208d4cc8191b504c94b9c13f62c": {
@@ -257351,7 +257291,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "SBH News가 공개 발행한 최신 기사와 속보를 읽고, 키워드로 기사를 검색하거나 기사 상세 내용과 운영 테마를 확인할 수 있습니다. 모든 결과에는 원문 링크가 포함되며 비공개 초안 조회, 콘텐츠 작성·수정·삭제, 발행 또는 메시지 전송은 지원하지 않습니다.",
       "information": [
         {
@@ -257378,8 +257318,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:20.304Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:07.054Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "SBH News 最新文章和快讯",
@@ -257394,11 +257334,6 @@
           "neurons": 25.655847549438477,
           "total_tokens": 1579
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:27:26.462Z",
-      "detailError": {
-        "at": "2026-12-04T03:27:26.462Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac18d49b0448191be6803e75d3627df": {
@@ -257414,7 +257349,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "CollegeFill prepares and validates privacy-scoped Master Profile JSON for manual import into the CollegeFill Chrome extension. It supports only five public sections: Academic, Test Scores, Courses & Grades, Activities & Extracurriculars, and Honors / Awards. It can report supported limits and run data-readiness checks for supported Common App and University of California application pages. The MCP is stateless and requires no CollegeFill account or OAuth connection. It does not access browser storage, log in to or control an application website, navigate, save, or submit an application. Users manually import the returned JSON into CollegeFill and review all data and page-specific checks before filling or saving any page.",
       "information": [
         {
@@ -257446,8 +257381,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:21.911Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:09.397Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "整理大学个人资料数据",
@@ -257462,11 +257397,6 @@
           "neurons": 23.311426162719727,
           "total_tokens": 1536
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:27:51.196Z",
-      "detailError": {
-        "at": "2026-12-04T03:27:51.196Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac0e91fbf4c8191b8ec88226f2f793d": {
@@ -257482,7 +257412,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Practise English with existing grammar and vocabulary exercises inside ChatGPT. Find a topic and CEFR level, then complete gap-fill questions, sentence transformations or click-to-edit corrections. Get instant marking, hints, explanations and a final score with mistake review. Results stay in the current player; account progress is not saved. Dictation and audio practice are available on the website rather than through this plugin.",
       "information": [
         {
@@ -257514,8 +257444,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:23.503Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:11.765Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "互动式英语练习",
@@ -257530,11 +257460,6 @@
           "neurons": 32.89117431640625,
           "total_tokens": 1802
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:28:16.647Z",
-      "detailError": {
-        "at": "2026-12-04T03:28:16.647Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abc763ba6248191ab2e3ca54540b629": {
@@ -257550,7 +257475,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Bring your Parrot Spanish level, streak, and vocabulary into ChatGPT, and save words you learn back to Parrot.\n\nParrot is a Spanish learning app. Once you connect your Parrot account, ChatGPT can see your Parrot level and the matching CEFR level, your day streak, and the Spanish words you are learning and already know. It uses them to pitch explanations, conversations, and quizzes at your level and around your own words.\n\nWhen you ask, ChatGPT can save new Spanish words to your Parrot dictionary as learning or known, and count a real practice session toward your Parrot streak.\n\nWho it's for: Parrot learners who want to practice Spanish in ChatGPT with the same level and vocabulary they use in the app.\n\nLimitations: requires a Parrot account. Spanish only. ChatGPT cannot change your Parrot level, and it never sees your email, password, payment details, or listening history. You can disconnect at any time in Parrot under Settings, Connected Apps.",
       "information": [
         {
@@ -257582,8 +257507,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:25.164Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:13.895Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "在您的水平上练习西班牙语",
@@ -257598,11 +257523,6 @@
           "neurons": 40.96544647216797,
           "total_tokens": 2212
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:28:49.818Z",
-      "detailError": {
-        "at": "2026-12-04T03:28:49.818Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abd0782846c8191b149fcf810876a55": {
@@ -257618,7 +257538,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Explore named structures in an interactive 3D anatomy atlas. Search anatomical names and identifiers, choose from detailed male, complete male, standard male, female, embryo and cell models, and open focused views with orbit, zoom, isolation, layers and cross-sections. Students, educators and curious learners can inspect individual organs and compare structures. Model coverage varies, and some reference models are partial. Atlas provides general anatomy education; it does not access patient records, interpret medical scans, diagnose conditions or recommend treatment. No Atlas account is required.",
       "information": [
         {
@@ -257650,8 +257570,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:26.799Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:16.142Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "探索三维人体解剖结构",
@@ -257666,11 +257586,6 @@
           "neurons": 41.93779754638672,
           "total_tokens": 2126
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:29:17.751Z",
-      "detailError": {
-        "at": "2026-12-04T03:29:17.751Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abf3af7591081918aca9347ff41783d": {
@@ -257686,7 +257601,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Practice case and job interviews out loud with a realistic AI interviewer, right in ChatGPT.\n\nAsk for a mock interview and Soreno picks a case for your target role, or search the case bank by firm, industry or topic (market sizing, profitability, M&A and more). Tap Start and talk it through by voice: the interviewer leads like a McKinsey, BCG or Bain interviewer, shares exhibits on screen when it's time and pushes on your math and structure. Behavioral, fit and finance technical rounds work the same way.\n\nWhen you finish, Soreno scores you against an interviewer rubric and shows strengths, what to improve and concrete next steps, and ChatGPT can coach you on it. Your interviews and feedback stay in your Soreno account at app.soreno.ai.",
       "information": [
         {
@@ -257713,13 +257628,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.1",
+          "value": "1.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:28.400Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:18.471Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "案例与职位模拟面试",
@@ -257734,11 +257649,6 @@
           "neurons": 29.515708923339844,
           "total_tokens": 1782
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:29:45.684Z",
-      "detailError": {
-        "at": "2026-12-04T03:29:45.684Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac38bcc12808191ba97dc82192aa3f2": {
@@ -257754,7 +257664,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "World War Watcher tracks the Iran–US war and its effects on shipping, energy, cloud infrastructure and connectivity. Ask what happened on a given day or over a period, what a source reported and how credible it is, how intense the war is now and how that has changed, where US crude and the Strategic Petroleum Reserve stand, whether Gulf cloud regions and Red Sea and Hormuz cables are affected, or how many interceptors and missiles each side holds.\n\nEvery answer comes from World War Watcher's human-curated record: daily dispatches, a dated timeline of over 1,400 events with their sources, a registry of graded sources, and live feeds. Each result carries a link to the page it came from, so claims can be checked.\n\nLimitations: it covers the Iran–US war only; it reads public data and changes nothing; the escalation score measures current intensity and is not a forecast; stockpile counts are curated estimates with a confidence grade and an assessment date; it gives no trading advice and does not predict strikes. Data is licensed CC BY-NC 4.0.",
       "information": [
         {
@@ -257786,8 +257696,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:30.060Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:20.637Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "引用伊朗-美国战争简报",
@@ -257802,11 +257712,6 @@
           "neurons": 29.924331665039062,
           "total_tokens": 1848
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:30:08.089Z",
-      "detailError": {
-        "at": "2026-12-04T03:30:08.089Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abf39b76e808191bbd5eb09b0bd2d33": {
@@ -257822,7 +257727,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Practice your medical school, residency or health-program interview out loud with a realistic AI interviewer, right in ChatGPT.\n\nAsk for a mock interview and Confetto picks a question for your program (MMI ethics, personal, policy, teamwork and more), or choose one from the question bank. Tap Start and answer by voice: the interviewer asks natural follow-ups like a real admissions panel. When you finish, Confetto scores your answer against an admissions rubric and shows what went well, what to improve and a full breakdown, and ChatGPT can coach you on it.\n\nWorks for medical school (MD/DO, MMI and traditional), residency (including CaRMS), PA, dental, vet, nursing, pharmacy, PT and OT programs. Your interviews and feedback stay in your Confetto account at app.confetto.ai.",
       "information": [
         {
@@ -257849,13 +257754,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.1",
+          "value": "1.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:31.677Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:22.784Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "医学专业模拟面试",
@@ -257870,11 +257775,6 @@
           "neurons": 34.24392318725586,
           "total_tokens": 1938
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:30:34.110Z",
-      "detailError": {
-        "at": "2026-12-04T03:30:34.110Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac03f714d38819192dad65944b63b8a": {
@@ -257890,7 +257790,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Find sports and music lessons with TeachMe.To. Search by skill, city or postal code, learner age and experience, lesson length, budget, and dates. Compare coaches using public teaching information and reviews, and explore current lesson times. Open the lesson finder from ChatGPT or use it during your conversation. No TeachMe.To account is needed to browse. This plugin does not book, reserve, charge, message coaches, or manage accounts. Parents and guardians can search for lessons for their children. Availability can change and browsing does not confirm a lesson.",
       "information": [
         {
@@ -257922,8 +257822,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:33.516Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:25.041Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "找到您附近的下一位教练",
@@ -257938,11 +257838,6 @@
           "neurons": 29.435787200927734,
           "total_tokens": 1720
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:31:07.505Z",
-      "detailError": {
-        "at": "2026-12-04T03:31:07.505Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abe86572b788191ab3bbb650f163a93": {
@@ -257958,7 +257853,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Turn classroom content into ready-to-print materials with editable exports. Diffit helps K-12 teachers create and recreate worksheets, activities, slides, and lessons with classroom-ready formatting, properly formatted math graphics and mathematical notation, and consistent quality grounded in research-backed pedagogy.\n\nUse Diffit when you need a printable student worksheet, readable equations, well-formatted mathematical graphics, or an editable classroom resource. Start from a topic, standard, passage, article, questions, or existing material. Preserve the learning goal and rigor while adapting grade level, reading level, language, or scaffolds to make learning accessible.\n\nTry \"this worksheet's formatting is wrong; recreate it as a printable activity,\" \"make this math worksheet with properly formatted fractions and graphics,\" \"turn these questions into an editable student handout,\" or \"create slides for mitosis.\"\n\nFor elementary, middle school, and high school teachers. Available formats and adaptations depend on the connected Diffit tools. Recreating a resource from supplied content does not imply direct editing of every existing file type.",
       "information": [
         {
@@ -257985,8 +257880,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:35.151Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:27.357Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "适用于K-12的可打印材料",
@@ -258001,11 +257896,6 @@
           "neurons": 31.134075164794922,
           "total_tokens": 1886
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:31:29.428Z",
-      "detailError": {
-        "at": "2026-12-04T03:31:29.428Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac11a7d87588191b586f23b757df123": {
@@ -258021,7 +257911,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "View proteins, DNA, AlphaFold predictions and small molecules in interactive 3D, right in the chat. Ask for a structure by name or ID, rotate and zoom it, switch between cartoon, stick and surface views, and color by chain, secondary structure or AlphaFold confidence. Get structure facts such as experimental method, resolution, chains, ligands and helix and sheet ranges from the Protein Data Bank, AlphaFold DB and PubChem. Open any view on molviewer.bio for measurements, sharing and export. MolViewer only visualizes public structures: it never gives synthesis routes, doses or acquisition advice.",
       "information": [
         {
@@ -258053,8 +257943,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:36.786Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:29.774Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "交互式3D分子",
@@ -258069,11 +257959,6 @@
           "neurons": 27.679397583007812,
           "total_tokens": 1670
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:31:59.793Z",
-      "detailError": {
-        "at": "2026-12-04T03:31:59.793Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac4a164a96c8191b4fb472df66344a1": {
@@ -258089,7 +257974,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Growby brings its pregnancy and early-childhood guides into ChatGPT. Ask what typically happens in any week of pregnancy — with a size card showing how big your baby is now and this week's tips — time contractions, count your baby's kicks, time breastfeeds or do a guided kegel session right in the chat, tick off your hospital bag checklist, check CDC's developmental milestones for your child's age, work out how far along you are (including from an IVF transfer date) from your last period or due date, see what's typical for a child from newborn to five years, or search Growby's library for topics like sleep, feeding and teething. Every answer comes with short articles and the public-health sources they are based on (CDC, NICHD, Office on Women's Health, MedlinePlus), in 30+ languages. Growby is for general information only and is not medical advice — always talk to your doctor, midwife or pediatrician about your own health or your child's.",
       "information": [
         {
@@ -258121,8 +258006,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:38.607Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:31.904Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "孕期与育儿指南",
@@ -258137,11 +258022,6 @@
           "neurons": 32.974300384521484,
           "total_tokens": 1915
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:32:33.406Z",
-      "detailError": {
-        "at": "2026-12-04T03:32:33.406Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abdcb3d2970819186a0c7a25c953c4b": {
@@ -258226,7 +258106,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Guardio helps you check suspicious links and understand your online protection from ChatGPT and Codex. Check a website before opening it, or check links extracted from a suspicious message without sending the message body to Guardio.\n\nConnect your Guardio account to review protection setup, scan activity, recent data leaks, linked-service counts, and security recommendations. You can also check whether an email address or phone number appears in known data breaches. Results describe known exposure; they do not reveal leaked passwords.\n\nWhen you ask, Guardio can guide setup of its protection in a supported browser and receive your feedback about these tools. Setup depends on browser support and available permissions. Account features depend on your access and plan.\n\nGuardio records each link check on your account, and a dangerous result appears in your account activity. A link result reports known threats at the time of the check. It is not a guarantee that a site or an entire message is safe. The plugin does not scan local executable files or provide continuous browser protection merely by being connected.",
       "information": [
         {
@@ -258258,8 +258138,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:41.903Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:34.114Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "检查链接和数据泄露",
@@ -258274,11 +258154,6 @@
           "neurons": 32.71686553955078,
           "total_tokens": 1932
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:32:55.464Z",
-      "detailError": {
-        "at": "2026-12-04T03:32:55.464Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6a71c671d11c81919ef641cb86818156": {
@@ -258358,12 +258233,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Dubai Wealth Index answers what Dubai homes sell for, rent for and yield, from registered records rather than listings. Figures are medians of Dubai Land Department sale transactions and Ejari rental contracts, published per apartment building, per area and per villa community, and date-stamped by data edition.\n\nAsk about one building by its registered or marketing name, or get a full report on it covering every unit size, growth with both comparison periods, and each figure that was withheld for lack of evidence. Filter the whole index on your own thresholds (price band, minimum gross yield, minimum evidence), compare two to four buildings on matching bedroom types, read a published ranking, inspect the individual transactions behind a median, test an agent's claimed yield against registered records, and see what changed in your saved buildings since an earlier edition. Every figure comes with its bedroom type, unit, period, data date and evidence count.\n\nBuilt for investors, buyers, tenants, analysts and journalists who need a sourced Dubai property figure.\n\nLimitations: Dubai only. Yields are gross, before service charges and other costs. Short-term rental returns are modelled from a stated occupancy assumption, not measured. Villas are published by community, not individually. The index holds no listings, cannot arrange viewings, and does not give investment, mortgage, tax or legal advice. Every tool is read-only. Connecting requires a Dubai Wealth Index account, which also lets the plugin read the buildings you have saved on dubaiwealthindex.com.",
+      "detailDue": false,
+      "description": "Ask about Dubai property prices, rents and rental yields using registered Dubai Land Department sales and Ejari rental contracts. Dubai Wealth Index (DWI) helps buyers, investors, tenants and property professionals compare buildings, research areas and check property claims with dated, sourced evidence.\n\nLook up a building by its registered or marketing name. Compare two to four buildings on the same bedroom type. Find buildings meeting your price, gross yield and evidence thresholds. Check an apartment's or villa's asking price against registered sales of similar units in the same building or community. Research villa communities, inspect transactions behind the figures, or review your saved buildings and what changed between data editions.\n\nEach quoted figure comes with its source, data date and evidence count. Distinguish building-specific rents from pooled evidence, gross yields from returns after costs, and registered transactions from modelled short-term rental scenarios. Missing figures stay unavailable rather than becoming estimates.\n\nDubai only. Figures describe registered transactions, not live listings; an asking price is judged against registered sales of similar units. Short-term rental figures use Airbnb asking rates and stated model assumptions. Villa figures are community-level. When you want to buy, rent or view a property, the plugin can send your enquiry to Dubai Wealth Index, which replies and introduces a licensed agent, after you confirm; every other tool is read-only. It gives no investment, mortgage, tax or legal advice. A Dubai Wealth Index account is required to connect; saved-building access depends on the permissions granted.",
       "information": [
         {
           "label": "Capabilities",
-          "value": "Building prices, rents and gross yields, Full building reports with growth evidence, Area and villa community records, Screen and compare buildings, Check a yield claim against registered records, Transactions behind each median, Your saved buildings and what changed",
+          "value": "Building prices, rents and gross yields, Full building reports with growth evidence, Check an asking price, apartment or villa: fair range, verdict, cash and return, Area and villa community records, Screen and compare buildings, Check a yield claim against registered records, Transactions behind each median, Short-term rental returns by area and building, Office and shop prices, rents and yields by area, Off-plan projects, handovers and developer delivery records, Dubai apartment price index, Your saved buildings and what changed, Request info from a licensed agent",
           "links": []
         },
         {
@@ -258385,13 +258260,13 @@
         },
         {
           "label": "Version",
-          "value": "1.3.1",
+          "value": "1.8.3",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:45.231Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:36.292Z",
+      "detailFailures": 0,
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "房产价格、租金、收益率",
@@ -258407,12 +258282,7 @@
           "total_tokens": 2084
         }
       },
-      "lastMissingAt": "2026-10-23T03:54:39.485Z",
-      "detailNextAttemptAt": "2026-12-05T03:33:29.260Z",
-      "detailError": {
-        "at": "2026-12-04T03:33:29.260Z",
-        "message": "No usable official description reference"
-      }
+      "lastMissingAt": "2026-10-23T03:54:39.485Z"
     },
     "plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56": {
       "id": "plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56",
@@ -258427,7 +258297,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "SPACInsider gives ChatGPT read-only access to SPACInsider's SPAC database: the current SPAC universe with IPO terms, trust values, deadlines and redemption data; point-in-time historical snapshots of the market on any past date; sponsor, underwriter, advisor and investor relationships; IPO, de-SPAC, PIPE, private placement, serial sponsor and 13F league tables; corporate actions such as extension and completion votes and liquidations; lockup and earnout terms; terminated deals; and SEC 13F filings and holdings. Typical workflows: count or screen SPACs by IPO date, status or deal terms; compare the market today with a past date; look up one SPAC's profile, participants and history; rank underwriters, advisors or investors over a date window; and aggregate trust, proceeds or redemption statistics. Every tool queries SPACInsider's own database and returns structured data; nothing is written, sent or fetched from the public internet. A SPACInsider account with MCP access is required.",
       "information": [
         {
@@ -258454,8 +258324,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:46.860Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:38.568Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "SPAC及反向并购市场数据",
@@ -258470,11 +258340,6 @@
           "neurons": 32.20235061645508,
           "total_tokens": 1899
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:34:01.548Z",
-      "detailError": {
-        "at": "2026-12-04T03:34:01.548Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ab284cdc7d48191b7b7e92e67f43039": {
@@ -258490,7 +258355,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Momentum brings Polish private equity data into ChatGPT: the companies, who owns and backs them, their financials, competitors, trading peers multiples.\n\nDescribe the companies you want in a sentence, such as \"Polish software companies with an EBITDA margin above 20%\", and get the list with revenue, margins and ownership. Ask for any company's financials, its closest competitors, its market's operating benchmarks, or a valuation from listed comparables. Find investors active in your company's industry and who advised their last deals.\n\nBuilt for private equity, M&A advisers, corporate development and lenders.",
       "information": [
         {
@@ -258517,8 +258382,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:48.485Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:40.753Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "波兰私募股权数据",
@@ -258534,12 +258399,7 @@
           "total_tokens": 1738
         }
       },
-      "lastMissingAt": "2026-10-18T03:39:46.093Z",
-      "detailNextAttemptAt": "2026-12-05T03:34:21.303Z",
-      "detailError": {
-        "at": "2026-12-04T03:34:21.303Z",
-        "message": "No usable official description reference"
-      }
+      "lastMissingAt": "2026-10-18T03:39:46.093Z"
     },
     "plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62": {
       "id": "plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62",
@@ -258554,7 +258414,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Retrieve current market prices and historical OHLCV data for supported forex pairs, cryptocurrencies and US equities. Check trading hours, market opening status and holiday calendars in the same conversation. Connect your SiftingIO account through a read-only authorization; there is no need to paste an API key into ChatGPT. Data is retrieved on request, not streamed continuously. Available markets, historical depth and request limits depend on your SiftingIO plan. SiftingIO provides market data, not investment advice, and cannot place trades, transfer funds or change your account settings.",
       "information": [
         {
@@ -258581,8 +258441,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:50.118Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:43.172Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "探索市场数据",
@@ -258597,11 +258457,6 @@
           "neurons": 28.746843338012695,
           "total_tokens": 1694
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:34:44.062Z",
-      "detailError": {
-        "at": "2026-12-04T03:34:44.062Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac01e0b47d481919091d7a5aca857ad": {
@@ -258617,12 +258472,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Turn your next trading idea into a strategy you can test and improve. Describe your rules in plain English, create custom Python strategies, and run historical backtests with Premiss from your conversation.\n\nExplore supported crypto, stock, and ETF markets. Build your own indicators, entry and exit rules, and risk controls using the same strategy engine as the Premiss app. See the trades behind the numbers, understand drawdowns, and compare completed results with a matched buy-and-hold baseline.\n\nKeep your code, strategies, and research notes together in your private Premiss workspace. Revisit an idea, change the rules, and run it again.\n\nA Premiss account is required. Available history and timeframes vary by market. Historical results do not predict future returns.",
+      "detailDue": false,
+      "description": "Backtest trading strategies on crypto, Bitcoin, Ethereum, stocks, and ETFs without leaving ChatGPT. Describe a trading idea in plain English, such as a moving average crossover, an RSI dip buy, or a breakout, and Premiss turns it into a strategy you can test on historical data.\n\nBuild your own indicators, entry and exit rules, and risk controls in custom Python, using the same strategy engine as the Premiss app. See every trade behind the numbers, understand drawdowns and win rate, and compare completed results with the buy-and-hold recorded beside each run.\n\nExplore market data with charts before you test, then change the rules and run the backtest again. Your strategies, tested code, and recorded results stay in your private Premiss workspace, where you can follow a tested strategy as a paper trading bot with simulated money.\n\nA Premiss account is required. Available history and timeframes vary by market. Historical results do not predict future returns.",
       "information": [
         {
           "label": "Capabilities",
-          "value": "Turn ideas into custom strategies, Backtest crypto, stocks, and ETFs, Improve and rerun saved strategies, Inspect trades and equity curves, Compare results with buy and hold, Keep your research in one workspace",
+          "value": "Backtest crypto, stock, and ETF trading strategies, Turn trading ideas into custom strategies, Test moving average, RSI, and breakout rules, Explore market data with charts, Inspect trades, drawdowns, and equity curves, Compare results with buy and hold, Improve and rerun saved strategies, Follow tested strategies as paper bots in Premiss",
           "links": []
         },
         {
@@ -258644,13 +258499,13 @@
         },
         {
           "label": "Version",
-          "value": "0.2.1",
+          "value": "0.2.8",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:51.775Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:45.358Z",
+      "detailFailures": 0,
       "translationAttemptRun": "41169404653:1",
       "translation": {
         "summary": "回测交易策略",
@@ -258665,11 +258520,6 @@
           "neurons": 26.995553970336914,
           "total_tokens": 1701
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:35:03.060Z",
-      "detailError": {
-        "at": "2026-12-04T03:35:03.060Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abe2e2df63c819197b1a6c3a85e6eb0": {
@@ -258685,7 +258535,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Essentio is invoicing software for small businesses. Connect your Essentio Business to find Clients and Products, draft an Invoice, Proforma Invoice, Quote or Credit Note, check the totals Essentio computes, then issue it and email it to your Client. Record the payments your Clients made, and read a month's Reported VAT and Income from Essentio's own reports to see what is done and what is still open. The plugin acts only for the Business you choose when you connect, with the Role you hold there. It never files a VAT return, sends anything to a tax authority or moves money.",
       "information": [
         {
@@ -258712,13 +258562,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.6",
+          "value": "1.0.7",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:53.400Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:47.538Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "通过聊天发送发票和增值税",
@@ -258733,11 +258583,6 @@
           "neurons": 22.076663970947266,
           "total_tokens": 1487
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:35:26.529Z",
-      "detailError": {
-        "at": "2026-12-04T03:35:26.529Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6a6b503925b0819188bd4b6519d60f1a": {
@@ -258753,8 +258598,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Mirabello Immigration answers citizenship and residency-by-investment questions from Mirabello Consultancy's own verified, source-cited data covering 190+ countries. Its origin-aware planner takes the citizenship you already hold plus your goal, and returns ranked routes showing the honest mobility gain over your current passport, indicative cost, timeline and eligibility, each with its source and last-verified date. You can also compare programmes side by side, estimate the total cost for a family, check which programmes are open to your nationality, and request a consultation with a specialist. Information only, not legal, tax, financial or immigration advice; figures are indicative and should be verified against official sources.",
+      "detailDue": false,
+      "description": "Mirabello Immigration answers questions about citizenship, second passports, residency and golden visas, including citizenship and residency by investment, from Mirabello Consultancy's own verified, source-cited data covering 190+ countries. Its origin-aware planner takes the citizenship you already hold plus your goal, and returns ranked routes showing the honest mobility gain over your current passport, indicative cost, timeline and eligibility, each with its source and last-verified date. You can also compare programmes side by side, estimate the total cost for a family, check which programmes are open to your nationality, and request a consultation with a specialist. Information only, not legal, tax, financial or immigration advice; figures are indicative and should be verified against official sources.",
       "information": [
         {
           "label": "Developer",
@@ -258775,13 +258620,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.4.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:55.051Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:49.733Z",
+      "detailFailures": 0,
       "translationAttemptRun": "41585993185:1",
       "translation": {
         "summary": "公民身份与黄金签证",
@@ -258796,11 +258641,6 @@
           "neurons": 31.309690475463867,
           "total_tokens": 1801
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:35:54.629Z",
-      "detailError": {
-        "at": "2026-12-04T03:35:54.629Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abd95f89a84819197ac3091c46646d7": {
@@ -258816,7 +258656,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Distilla brings financial analysis and fundamental equity research to your AI assistant. Look up public-company fundamentals (financial statement line items and ratios), analyst consensus estimates, earnings dates, earnings filings and call transcripts, daily stock prices, and valuation multiples such as P/E and EV/EBITDA. See explanations for significant stock price moves, compare competitive peers by sector and product category, and run qualitative stock screens on business drivers or earnings-call commentary across selected companies or regions. Search Distilla's Public Library of research documents and investing podcasts, with source details. A Distilla account is required. Screen requests create jobs that may take time to complete; other research calls also count against account usage.",
       "information": [
         {
@@ -258848,8 +258688,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:56.828Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:51.827Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "财务与股权研究",
@@ -258864,11 +258704,6 @@
           "neurons": 25.763282775878906,
           "total_tokens": 1619
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:36:16.934Z",
-      "detailError": {
-        "at": "2026-12-04T03:36:16.934Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6a9e1e1996c881919d7eaa6a878d5da9": {
@@ -258884,8 +258719,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Bring evidence-backed investment research into ChatGPT. Ask about markets, valuations, investments or portfolio trade-offs and get decision-ready insights grounded in CXProWealth research, quantitative models and historical evidence. See opportunities, risks and what could change the view.",
+      "detailDue": false,
+      "description": "Bring evidence-backed investment research into ChatGPT. Ask about markets, valuations, investments or portfolio trade-offs and get decision-ready insights grounded in CXProWealth research, quantitative models and historical evidence. See opportunities, risks and what could change the view.\n\nGo beyond the stock price to understand the business behind it. See how leading companies make money, what drives their growth and profits, where their advantages and risks lie, and what entrepreneurs can learn from them. Grounded in each company's SEC filings and brought up to date with its latest results.",
       "information": [
         {
           "label": "Developer",
@@ -258906,13 +258741,13 @@
         },
         {
           "label": "Version",
-          "value": "1.3.18",
+          "value": "1.4.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:39:58.496Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:54.004Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "投资洞察",
@@ -258927,11 +258762,6 @@
           "neurons": 27.02780532836914,
           "total_tokens": 1585
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:36:39.446Z",
-      "detailError": {
-        "at": "2026-12-04T03:36:39.446Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abd0fee216c819191349465958a49d5": {
@@ -258947,7 +258777,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Briefcase is bookkeeping and month-end automation for accountants, connected to Xero, QuickBooks and Briefcase Ledger. This plugin connects your assistant to your Briefcase workspace so it can review bills and receipts awaiting approval, explain Autopilot decisions, submit documents, manage expense claims, run prepayments, accruals and depreciation, read profit and loss, balance sheet and aged reports, and raise sales invoices and manual journals on Briefcase Ledger for your clients. The assistant acts as you, on the clients you choose, with your permissions.",
       "information": [
         {
@@ -258974,13 +258804,13 @@
         },
         {
           "label": "Version",
-          "value": "1.3.0",
+          "value": "1.11.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:40:00.247Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:56.278Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "原生AI会计与分类账",
@@ -258995,11 +258825,6 @@
           "neurons": 26.47321319580078,
           "total_tokens": 1616
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:36:57.743Z",
-      "detailError": {
-        "at": "2026-12-04T03:36:57.743Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abe1119a4fc8191a973c64a5e8f11f1": {
@@ -259015,7 +258840,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Accountable is AI bookkeeping for startups and the founders who run more than one company: books kept by AI and closed every day. With this plugin, ChatGPT reads and keeps those books for you.\n\nWhat you can do:\n- Ask how a company is doing: cash, net burn, runway and revenue, from the live books.\n- Pull a profit and loss, balance sheet, cash flow or trial balance for any months or exact days, on a cash or accrual basis, and ask why a number changed.\n- See which transactions still need a category, categorize them the way the company already does, and save a rule so a vendor never asks again.\n- Read bills, invoices and who owes what, and check how this month's close is going.\n- Post a journal entry, comment on a record, label an alert or save a planning scenario.\n\nHow changes work: every change is previewed first and changes nothing until you confirm it. Each change is logged with your name and ChatGPT's, follows your role in that company (a viewer can read but not change), and can be undone. Closed months stay closed.\n\nWho it is for: founders and the finance people who work with them, on an Accountable account. Sign in with your Accountable account and choose which companies ChatGPT may open, and whether it may only read.\n\nLimitations: it never moves money. It records payments that already happened but cannot pay a bill, send a transfer or file taxes. Sending invoices, closing a month, imports and settings stay in Accountable's app.",
       "information": [
         {
@@ -259047,8 +258872,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:40:01.975Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:20:58.575Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "初创企业的AI记账",
@@ -259063,11 +258888,6 @@
           "neurons": 37.70642852783203,
           "total_tokens": 2206
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:37:16.129Z",
-      "detailError": {
-        "at": "2026-12-04T03:37:16.129Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6abed7c438a481919d1338b2b5bee550": {
@@ -259083,12 +258903,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
-      "description": "Octagon AI gives investment professionals cited research on public companies and prediction markets, directly in the conversation.\n\nUse it to:\n- Analyze 10-K, 10-Q, 8-K, S-1, and proxy filings, including risk factors, MD&A, segments, and footnotes\n- Extract guidance, management commentary, and analyst Q&A from earnings call transcripts\n- Retrieve income statements, balance sheets, cash flows, growth rates, ratios, and market caps\n- Get stock quotes, price performance, analyst estimates, price targets, and ratings\n- Research prediction-market events, their price drivers, and price history\n\nAnswers cite their sources so you can verify every figure.\n\nOctagon AI is a research tool. It does not place trades or bets, move money, or provide personalized investment advice. An Octagon account is required; you sign in the first time you connect.",
+      "detailDue": false,
+      "description": "Octagon AI gives investment professionals cited research on public companies, directly in the conversation.\n\nUse it to:\n- Analyze 10-K, 10-Q, 8-K, S-1, and proxy filings, including risk factors, MD&A, segments, and footnotes\n- Extract guidance, management commentary, and analyst Q&A from earnings call transcripts\n- Retrieve income statements, balance sheets, cash flows, growth rates, ratios, and market caps\n- Get stock quotes, price performance, analyst estimates, price targets, and ratings\n\nAnswers cite their sources so you can verify every figure.\n\nOctagon AI is a research tool. It does not place trades, move money, or provide personalized investment advice. An Octagon account is required; you sign in the first time you connect.",
       "information": [
         {
           "label": "Capabilities",
-          "value": "Analyze SEC filings, Analyze earnings call transcripts, Retrieve financial statements and ratios, Retrieve stock quotes and analyst estimates, Research prediction markets",
+          "value": "Analyze SEC filings, Analyze earnings call transcripts, Retrieve financial statements and ratios, Retrieve stock quotes and analyst estimates",
           "links": []
         },
         {
@@ -259110,13 +258930,13 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.3",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:40:03.629Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:21:00.819Z",
+      "detailFailures": 0,
       "translationAttemptRun": "41975658742:1",
       "translation": {
         "summary": "引用股票及市场研究",
@@ -259131,11 +258951,6 @@
           "neurons": 34.812034606933594,
           "total_tokens": 1977
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:37:42.755Z",
-      "detailError": {
-        "at": "2026-12-04T03:37:42.755Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_69cbe10967a48191b7cc2ab3ddd1b4b4": {
@@ -259151,7 +258966,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "UK later-life care: types of care, typical costs, council and NHS funding, arranging care, help for unpaid carers, and ways to pay, from trusted sources. Not medical or medication advice. Does not pick a named carer, browse vacancies, or recommend financial products.",
       "information": [
         {
@@ -259178,8 +258993,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:40:05.242Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:21:02.938Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37887275480:1",
       "translation": {
         "summary": "英国老年护理顾问",
@@ -259194,11 +259009,6 @@
           "neurons": 27.62994956970215,
           "total_tokens": 1609
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:38:03.478Z",
-      "detailError": {
-        "at": "2026-12-04T03:38:03.478Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ab49f62cc448191b99ae68b04ed02c1": {
@@ -259214,7 +259024,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-07T06:59:00.631Z",
       "firstSeenAt": "2026-10-09T05:12:31.229Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Foodzilla is the nutrition platform dietitians, nutritionists and health coaches use to plan, track and run their practice. This plugin puts that work in the conversation.\n\nAsk ChatGPT for a recipe and it is written, costed for macros and saved to your library. Ask for a week of meals to a calorie and macro target and you get a template ready to review and assign. Add a food to your own database from a label or a link. Draft an intake form, set your booking hours, publish a post to your clients, or check where your subscription stands.\n\nYour clients can connect too, if you let them. A client asks their own assistant to log a meal, water, a workout, their sleep or their weight, and to read the plan for the day. Everything they log lands in their diary, where their coach already looks.\n\nYour client data is not reachable from your connection. A coach connection cannot see a client list, a client's diary, their notes or their record, and it cannot message anyone. It works on the coach's own material only: recipes, foods, meal plan templates, collections, forms, booking hours, content, the store and the subscription. A client connection reaches that one client's own record and nobody else's, and cannot change the plan or the targets their coach set for them. Names and email addresses never go into our server logs.\n\nYou need a Foodzilla account. Foodzilla Autopilot is included with the Professional plan and above. Client access is a switch the coach controls, for one client or for everyone.",
       "information": [
         {
@@ -259241,8 +259051,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-17T03:40:06.868Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-07T07:21:05.215Z",
+      "detailFailures": 0,
       "translationAttemptRun": "37921318699:1",
       "translation": {
         "summary": "规划膳食，管理您的实践",
@@ -259257,11 +259067,6 @@
           "neurons": 37.427528381347656,
           "total_tokens": 2196
         }
-      },
-      "detailNextAttemptAt": "2026-12-05T03:38:27.461Z",
-      "detailError": {
-        "at": "2026-12-04T03:38:27.461Z",
-        "message": "No usable official description reference"
       }
     },
     "plugin_asdk_app_6ac5087166fc8191b84fa6bad17d1492": {
@@ -259374,7 +259179,7 @@
       ],
       "extractionMethod": "rendered-description-metadata-match",
       "detailCheckedAt": "2026-10-17T03:40:10.314Z",
-      "detailFailures": 24,
+      "detailFailures": 25,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "实时火车地图与延误信息",
@@ -259390,10 +259195,10 @@
           "total_tokens": 1548
         }
       },
-      "detailNextAttemptAt": "2026-12-05T03:38:54.274Z",
+      "detailNextAttemptAt": "2026-12-08T07:21:09.763Z",
       "detailError": {
-        "at": "2026-12-04T03:38:54.274Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-07T07:21:09.763Z",
+        "message": "Redirected to another plugin; keeping previous record"
       },
       "lastMissingAt": "2026-12-07T06:59:00.631Z"
     },
@@ -259443,7 +259248,7 @@
       ],
       "extractionMethod": "rendered-description-metadata-match",
       "detailCheckedAt": "2026-10-17T03:40:11.931Z",
-      "detailFailures": 24,
+      "detailFailures": 25,
       "translationAttemptRun": "42566096142:1",
       "translation": {
         "summary": "无人机注册与规则",
@@ -259459,10 +259264,10 @@
           "total_tokens": 1837
         }
       },
-      "detailNextAttemptAt": "2026-12-05T03:39:14.907Z",
+      "detailNextAttemptAt": "2026-12-08T07:21:47.233Z",
       "detailError": {
-        "at": "2026-12-04T03:39:14.907Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-07T07:21:47.233Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6abd708f54f0819187d7d86e131a57c1": {
@@ -259511,7 +259316,7 @@
       ],
       "extractionMethod": "rendered-description-metadata-match",
       "detailCheckedAt": "2026-10-17T03:40:13.545Z",
-      "detailFailures": 24,
+      "detailFailures": 25,
       "translationAttemptRun": "37968692385:1",
       "translation": {
         "summary": "寻找高尔夫球场。规划您的比赛。",
@@ -259527,10 +259332,10 @@
           "total_tokens": 1786
         }
       },
-      "detailNextAttemptAt": "2026-12-05T03:39:34.437Z",
+      "detailNextAttemptAt": "2026-12-08T07:22:54.513Z",
       "detailError": {
-        "at": "2026-12-04T03:39:34.437Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-07T07:22:54.513Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6ac3e127a21c819198d8367561cc7737": {
@@ -259579,7 +259384,7 @@
       ],
       "extractionMethod": "rendered-description-metadata-match",
       "detailCheckedAt": "2026-10-17T03:40:15.202Z",
-      "detailFailures": 24,
+      "detailFailures": 25,
       "translationAttemptRun": "38044451518:1",
       "translation": {
         "summary": "在阿尔巴尼亚寻找租车服务",
@@ -259595,10 +259400,10 @@
           "total_tokens": 2441
         }
       },
-      "detailNextAttemptAt": "2026-12-05T03:39:58.814Z",
+      "detailNextAttemptAt": "2026-12-08T07:24:01.806Z",
       "detailError": {
-        "at": "2026-12-04T03:39:58.814Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-07T07:24:01.806Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6ac0b8553fb08191b2f78ab6c5a62773": {
@@ -560885,24 +560690,24 @@
     "runId": "47767631424",
     "runAttempt": "1",
     "startedAt": "2026-12-07T06:57:01.465Z",
-    "updatedAt": "2026-12-07T07:19:31.770Z",
+    "updatedAt": "2026-12-07T07:24:34.089Z",
     "mode": "incremental",
-    "detailRequests": 555,
+    "detailRequests": 598,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6173,
       "details": 6171,
-      "translated": 4051,
+      "translated": 4043,
       "missing": 12,
       "removed": 1423,
-      "pendingDetails": 4042,
-      "pendingTranslations": 2122
+      "pendingDetails": 4003,
+      "pendingTranslations": 2130
     }
   }
 }
