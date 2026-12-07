@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-06T12:52:30.647Z",
-  "total": 6186,
-  "details": 5835,
-  "translated": 4106,
-  "missing": 28,
-  "removed": 1401,
-  "pendingDetails": 4602,
+  "generatedAt": "2026-12-07T06:59:01.241Z",
+  "total": 6173,
+  "details": 5821,
+  "translated": 4093,
+  "missing": 12,
+  "removed": 1423,
+  "pendingDetails": 4597,
   "pendingTranslations": 2080,
   "lastRun": {
-    "runId": "47651183225",
+    "runId": "47767631424",
     "runAttempt": "1",
-    "startedAt": "2026-12-06T12:49:32.845Z",
-    "updatedAt": "2026-12-06T12:52:24.192Z",
-    "mode": "translate",
+    "startedAt": "2026-12-07T06:57:01.465Z",
+    "updatedAt": "2026-12-07T06:59:00.653Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
     "blocked": false,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 0,
     "stats": {
-      "total": 6186,
-      "details": 5835,
-      "translated": 4106,
-      "missing": 28,
-      "removed": 1401,
-      "pendingDetails": 4602,
+      "total": 6173,
+      "details": 5821,
+      "translated": 4093,
+      "missing": 12,
+      "removed": 1423,
+      "pendingDetails": 4597,
       "pendingTranslations": 2080
     }
   },
   "lastScan": {
-    "id": "47617901315",
-    "at": "2026-12-06T06:29:50.521Z",
+    "id": "47767631424",
+    "at": "2026-12-07T06:59:00.631Z",
     "complete": true,
-    "seen": 6158,
-    "previous": 6207,
+    "seen": 6161,
+    "previous": 6186,
     "categories": [
       {
         "category": "featured",
@@ -55,7 +55,7 @@
       },
       {
         "category": "productivity",
-        "count": 592,
+        "count": 591,
         "status": "stable-observed"
       },
       {
@@ -65,7 +65,7 @@
       },
       {
         "category": "developer-tools",
-        "count": 448,
+        "count": 450,
         "status": "stable-observed"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "category": "communication",
-        "count": 299,
+        "count": 298,
         "status": "stable-observed"
       },
       {
@@ -90,7 +90,7 @@
       },
       {
         "category": "scientific-research",
-        "count": 61,
+        "count": 62,
         "status": "stable-observed"
       },
       {
@@ -115,7 +115,7 @@
       },
       {
         "category": "other",
-        "count": 649,
+        "count": 651,
         "status": "stable-observed"
       }
     ]
