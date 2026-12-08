@@ -15581,7 +15581,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查询 D-Tools Cloud 数据",
       "legacySummaryOriginal": "Query D-Tools Cloud data",
@@ -15613,7 +15613,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T03:58:22.967Z",
+      "detailCheckedAt": "2026-12-08T10:33:02.133Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查询 D-Tools Cloud 数据",
@@ -15625,12 +15625,7 @@
         "reviewedAt": "2026-12-07T14:32:43.173Z",
         "translatedAt": "2026-12-07T14:32:43.173Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:14.802Z",
-      "detailError": {
-        "at": "2026-12-01T18:12:14.802Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d": {
       "id": "plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d",
@@ -15644,14 +15639,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "与 Hevy 数据互动",
       "legacySummaryOriginal": "Interact with your Hevy data",
       "legacyDescriptionSource": "Hevy's ChatGPT app let's you build workout plans and save them directly to your Hevy account. You can also analyse your workout data (e.g. \"@hevy build my a 4 day split to get jacked this summer\", \"@hevy based on my my past 20 workouts what tips can you give me to improve?\")",
       "lastSeenAt": "2026-12-08T10:17:34.155Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Hevy's ChatGPT app let's you build workout plans and save them directly to your Hevy account. You can also analyse your workout data (e.g. \"@hevy build my a 4 day split to get jacked this summer\", \"@hevy based on my my past 20 workouts what tips can you give me to improve?\")",
+      "description": "Hevy's ChatGPT app lets you build workout plans and save them directly to your Hevy account. You can also analyse your workout data (e.g., \"@hevy, build me a 4-day split to get jacked this summer\" or \"@hevy, based on my past 20 workouts, what tips can you give me to improve?\").",
       "information": [
         {
           "label": "Developer",
@@ -15660,24 +15655,24 @@
         },
         {
           "label": "Category",
-          "value": "Productivity",
+          "value": "Healthcare",
           "links": []
         },
         {
           "label": "Website",
           "value": "",
           "links": [
-            "https://hevyapp.com/"
+            "https://www.hevyapp.com/"
           ]
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T03:58:24.663Z",
+      "detailCheckedAt": "2026-12-08T10:33:04.092Z",
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "健身训练计划与洞察",
@@ -15693,12 +15688,7 @@
           "total_tokens": 1776
         }
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:18.039Z",
-      "detailError": {
-        "at": "2026-12-01T18:12:18.039Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a740ab82d5c8191a2946bb5fff44316": {
       "id": "plugin_asdk_app_6a740ab82d5c8191a2946bb5fff44316",
@@ -15755,11 +15745,11 @@
         "reviewedAt": "2026-12-07T14:32:43.282Z",
         "translatedAt": "2026-12-07T14:32:43.282Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:21.288Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-09T10:33:07.649Z",
       "detailError": {
-        "at": "2026-12-01T18:12:21.288Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-08T10:33:07.649Z",
+        "message": "Redirected to another plugin; keeping previous record"
       },
       "lastMissingAt": "2026-12-08T10:17:34.155Z"
     },
@@ -15818,11 +15808,11 @@
         "reviewedAt": "2026-12-07T14:32:43.378Z",
         "translatedAt": "2026-12-07T14:32:43.378Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:24.474Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-09T10:33:44.840Z",
       "detailError": {
-        "at": "2026-12-01T18:12:24.474Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-08T10:33:44.840Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6949dd4e2608819189e651a8086079cb": {
@@ -15881,11 +15871,11 @@
         "reviewedAt": "2026-12-07T14:32:43.145Z",
         "translatedAt": "2026-12-07T14:32:43.145Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:27.705Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-09T10:34:51.965Z",
       "detailError": {
-        "at": "2026-12-01T18:12:27.705Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-08T10:34:51.965Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6a27d8c19cd0819192c024710ccd05fc": {
@@ -15943,11 +15933,11 @@
         "reviewedAt": "2026-12-07T14:32:43.271Z",
         "translatedAt": "2026-12-07T14:32:43.271Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-02T18:12:30.948Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-09T10:35:59.083Z",
       "detailError": {
-        "at": "2026-12-01T18:12:30.948Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-08T10:35:59.083Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6a26e97eb2fc8191b15ee022314a29f3": {
@@ -563396,24 +563386,24 @@
     "runId": "48037618749",
     "runAttempt": "1",
     "startedAt": "2026-12-08T10:15:31.212Z",
-    "updatedAt": "2026-12-08T10:32:54.632Z",
+    "updatedAt": "2026-12-08T10:36:31.227Z",
     "mode": "incremental",
-    "detailRequests": 441,
+    "detailRequests": 447,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6242,
       "details": 6242,
-      "translated": 3938,
+      "translated": 3937,
       "missing": 17,
       "removed": 1430,
-      "pendingDetails": 3657,
-      "pendingTranslations": 2304
+      "pendingDetails": 3655,
+      "pendingTranslations": 2305
     }
   }
 }
