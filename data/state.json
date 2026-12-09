@@ -171636,7 +171636,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索并预订航班",
       "legacySummaryOriginal": "Search and book flights",
@@ -171669,7 +171669,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:46.959Z",
+      "detailCheckedAt": "2026-12-09T11:41:24.966Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索并预订航班",
@@ -171681,12 +171681,7 @@
         "reviewedAt": "2026-12-08T15:04:59.707Z",
         "translatedAt": "2026-12-08T15:04:59.707Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:22.976Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:22.976Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69d5132eaa908191a79e4ea0cee15425": {
       "id": "plugin_asdk_app_69d5132eaa908191a79e4ea0cee15425",
@@ -171699,7 +171694,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找/探索各地地点",
       "legacySummaryOriginal": "Find/Explore Places+Locations",
@@ -171732,7 +171727,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:48.610Z",
+      "detailCheckedAt": "2026-12-09T11:41:27.127Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找和探索地点与位置",
@@ -171744,12 +171739,7 @@
         "reviewedAt": "2026-12-08T15:04:59.611Z",
         "translatedAt": "2026-12-08T15:04:59.611Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:25.351Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:25.351Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_connector_68e004f14af881919eb50893d3d9f523": {
       "id": "plugin_connector_68e004f14af881919eb50893d3d9f523",
@@ -171762,7 +171752,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "规划旅行、机票和酒店",
       "legacySummaryOriginal": "Plan travel, flights & hotels",
@@ -171794,7 +171784,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:50.295Z",
+      "detailCheckedAt": "2026-12-09T11:41:29.283Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划旅行、航班和酒店",
@@ -171806,12 +171796,7 @@
         "reviewedAt": "2026-12-08T15:04:59.703Z",
         "translatedAt": "2026-12-08T15:04:59.703Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:27.724Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:27.724Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69272cb413a081919685ec3c88d1744e": {
       "id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
@@ -171825,14 +171810,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找到最佳住宿及更多",
       "legacySummaryOriginal": "Find all best stays and more.",
       "legacyDescriptionSource": "Explore millions of stays, unforgettable attractions and find the ideal rental car for your next getaway, directly with Booking.com on ChatGPT.\n\n  * Discover hotels, homes, and everything in between.\n  * Get great cars at great prices.\n  * Find must-see attractions and experiences.\nSomething caught your eye? Tap \"View on Booking.com\" to book your stay, rental car or attraction today.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Explore millions of stays, unforgettable attractions and find the ideal rental car for your next getaway, directly with Booking.com on ChatGPT.\n\n- Discover hotels, homes, and everything in between.\n- Get great cars at great prices.\n- Find must-see attractions and experiences.\n\nSomething caught your eye? Tap \"View on Booking.com\" to book your stay, rental car or attraction today.",
+      "description": "Explore millions of stays, unforgettable attractions and find the ideal rental car for your next getaway, directly with Booking.com on ChatGPT.\n\nDiscover hotels, homes, and everything in between.\nGet great cars at great prices.\nBook the right flight by comparing airlines and prices, all in one place.\nFind must-see attractions and experiences.\n\nSomething caught your eye? Tap \"View on Booking.com\" to book your stay, rental car, flight or attraction today.",
       "information": [
         {
           "label": "Developer",
@@ -171853,12 +171838,12 @@
         },
         {
           "label": "Version",
-          "value": "5.0.0",
+          "value": "5.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:52.075Z",
+      "detailCheckedAt": "2026-12-09T11:41:31.503Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "寻找最佳住宿等选项",
@@ -171870,12 +171855,7 @@
         "reviewedAt": "2026-12-08T15:04:59.587Z",
         "translatedAt": "2026-12-08T15:04:59.587Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:30.272Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:30.272Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c1784c29208191a35b4ddef3c7e6d5": {
       "id": "plugin_asdk_app_69c1784c29208191a35b4ddef3c7e6d5",
@@ -171888,7 +171868,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "你的完美路线，一问即得",
       "legacySummaryOriginal": "Your perfect trail. Just ask.",
@@ -171921,7 +171901,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:54.010Z",
+      "detailCheckedAt": "2026-12-09T11:41:33.627Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "只需开口，找到理想路线",
@@ -171933,12 +171913,7 @@
         "reviewedAt": "2026-12-08T15:04:59.810Z",
         "translatedAt": "2026-12-08T15:04:59.810Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:32.588Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:32.588Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_697889aa44408191a672657ce9a3dde1": {
       "id": "plugin_asdk_app_697889aa44408191a672657ce9a3dde1",
@@ -171951,7 +171926,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找航班、酒店和出租车",
       "legacySummaryOriginal": "Find Flights, hotels & cabs",
@@ -171984,7 +171959,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:55.691Z",
+      "detailCheckedAt": "2026-12-09T11:41:35.826Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班、酒店和出租车",
@@ -171996,12 +171971,7 @@
         "reviewedAt": "2026-12-08T15:04:59.744Z",
         "translatedAt": "2026-12-08T15:04:59.744Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:35.047Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:35.047Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699f4c39cd908191bf68865e0aa1aa4a": {
       "id": "plugin_asdk_app_699f4c39cd908191bf68865e0aa1aa4a",
@@ -172014,15 +171984,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "规划多日旅行行程",
       "legacySummaryOriginal": "Get multi-day trips planned",
       "legacyDescriptionSource": "Travel 101 helps you plan trips by turning your preferences into full itineraries. Get a day-by-day plan with flights, accommodation, activities, budget, maps, and more. Save and edit your itinerary in Scratchpad, and share it with travel buddies. No forms or rigid templates, just describe your vibe and get a ready-to-use plan.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Travel 101 helps you plan trips by turning your preferences into full itineraries. Get a day-by-day plan with flights, accommodation, activities, budget, maps, and more. Save and edit your itinerary in Scratchpad, and share it with travel buddies. No forms or rigid templates, just describe your vibe and get a ready-to-use plan.",
+      "description": "Turn your trip planning request into a day-by-day itinerary, shown at a glance in the neatly organized Travel Vibes Scratchpad widget while the planning continues in the chat.\n\nUse it when you need a travel plan, an itinerary, a day-by-day schedule, or things to do in a place: a city break, weekend getaway, long weekend, sightseeing, layover, trip with kids, road trip, day trip, multi-day travel, multi-city route, multi-country trip, Euro trip, vacation, holiday, honeymoon, multi-generational and family trip, group trip, solo trip, health and wellness trip, sport or festival trip, business meeting travel or business trip.\n\nShare your trip plan with your travel companions by link, or download it as a PDF or an image. Get an email for all your travel planning confirmations. Use Travel Vibes to understand what to do each day, places to see, local tips, food and restaurants, and where to stay. Find hotels and flights, build a budget and keep track of travel finances, keep an event and activity calendar, choose dates, and build travel routes and flight routes. Get help on the level of a high-class travel agent or travel guide.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "AI trip planner and travel planner, Travel itinerary and trip itinerary planning, Personalized day-by-day itineraries, Editable and shareable trip plans with interactive maps, Find flights, compare fares and plan flight routes, Multi-city and multi-country trip planning, Hotels, accommodation and where-to-stay planning, Things to do and places to visit, Food, restaurants and local recommendations, Vacation and holiday planning, City trips, city breaks and weekend getaways, Road trip planning and road trip itineraries, Europe trips and Euro trip itineraries, Family vacations and trips with kids, Couples trips and honeymoon planning, Solo, group and friends trip planning, Day trips, layovers and stopover itineraries, Business trip planning and itineraries, Sightseeing and attraction planning, Travel budgets and trip expense planning",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Travel Vibes",
@@ -172037,17 +172012,17 @@
           "label": "Website",
           "value": "",
           "links": [
-            "https://gpt.travelvibes.ai/"
+            "https://travelvibes.ai/"
           ]
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "6.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:57.594Z",
+      "detailCheckedAt": "2026-12-09T11:41:38.420Z",
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "规划和组织多日行程",
@@ -172063,12 +172038,7 @@
           "total_tokens": 1453
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:37.584Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:37.584Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69e078610464819191c8114e51f49029": {
       "id": "plugin_asdk_app_69e078610464819191c8114e51f49029",
@@ -172081,7 +172051,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订日本高级餐厅",
       "legacySummaryOriginal": "Reserve fine dining in Japan",
@@ -172114,7 +172084,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:13:59.261Z",
+      "detailCheckedAt": "2026-12-09T11:41:40.533Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订日本高级餐厅",
@@ -172126,12 +172096,7 @@
         "reviewedAt": "2026-12-08T15:04:59.671Z",
         "translatedAt": "2026-12-08T15:04:59.671Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:40.020Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:40.020Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a42b085385c81919aa4244be59d5887": {
       "id": "plugin_asdk_app_6a42b085385c81919aa4244be59d5887",
@@ -172144,7 +172109,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索并预订旅行",
       "legacySummaryOriginal": "Search and book travel",
@@ -172177,7 +172142,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:01.389Z",
+      "detailCheckedAt": "2026-12-09T11:41:42.729Z",
       "translationAttemptRun": "39196340485:1",
       "translation": {
         "summary": "搜索并预订旅行",
@@ -172193,12 +172158,7 @@
           "total_tokens": 1363
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:42.368Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:42.368Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a21c822e22c819194e65ec16411cb29": {
       "id": "plugin_asdk_app_6a21c822e22c819194e65ec16411cb29",
@@ -172211,7 +172171,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "规划、简报并记录航班",
       "legacySummaryOriginal": "Plan, brief, and log flights",
@@ -172244,7 +172204,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:03.068Z",
+      "detailCheckedAt": "2026-12-09T11:41:44.906Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划、简报并记录飞行",
@@ -172256,12 +172216,7 @@
         "reviewedAt": "2026-12-08T15:04:59.709Z",
         "translatedAt": "2026-12-08T15:04:59.709Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:44.830Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:44.830Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a85fe44a188191a43c7dbc80186d70": {
       "id": "plugin_asdk_app_69a85fe44a188191a43c7dbc80186d70",
@@ -172274,15 +172229,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票和酒店",
       "legacySummaryOriginal": "Find flights and hotels",
       "legacyDescriptionSource": "Skip the hassle of comparing dozens of tabs. eDreams helps you search and compare flights and hotels in one place, but through a simple conversation.\nJust tell it where and when you want to travel, and it quickly shows the cheapest and best options so you can decide faster.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Skip the hassle of comparing dozens of tabs. eDreams helps you search and compare flights and hotels in one place, but through a simple conversation.\nJust tell it where and when you want to travel, and it quickly shows the cheapest and best options so you can decide faster.",
+      "description": "Search and compare flight prices for specific routes and dates, and find accommodation for a destination and stay dates. Results come from the eDreams search tools. Booking and payment are not available through this plugin.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "eDreams ODIGEO SL",
@@ -172302,12 +172262,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.1",
+          "value": "3.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:05.354Z",
+      "detailCheckedAt": "2026-12-09T11:41:47.190Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班和酒店",
@@ -172319,12 +172279,7 @@
         "reviewedAt": "2026-12-08T15:04:59.701Z",
         "translatedAt": "2026-12-08T15:04:59.701Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:47.096Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:47.096Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6943b1ccb3ec81918f2e8ed24986f6b0": {
       "id": "plugin_asdk_app_6943b1ccb3ec81918f2e8ed24986f6b0",
@@ -172337,7 +172292,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "灵活的机票搜索",
       "legacySummaryOriginal": "Flexible flight search",
@@ -172369,7 +172324,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:07.087Z",
+      "detailCheckedAt": "2026-12-09T11:41:49.333Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "灵活搜索航班",
@@ -172381,12 +172336,7 @@
         "reviewedAt": "2026-12-08T15:04:59.736Z",
         "translatedAt": "2026-12-08T15:04:59.736Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:49.524Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:49.524Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699d77ab2460819190ca206f109541ca": {
       "id": "plugin_asdk_app_699d77ab2460819190ca206f109541ca",
@@ -172399,7 +172349,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找便宜机票和酒店",
       "legacySummaryOriginal": "Find cheap flights & hotels",
@@ -172432,7 +172382,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:08.744Z",
+      "detailCheckedAt": "2026-12-09T11:41:51.488Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找低价机票和酒店",
@@ -172444,12 +172394,7 @@
         "reviewedAt": "2026-12-08T15:04:59.809Z",
         "translatedAt": "2026-12-08T15:04:59.809Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:52.125Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:52.125Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69b33963f0d8819192549e28a2d30896": {
       "id": "plugin_asdk_app_69b33963f0d8819192549e28a2d30896",
@@ -172462,7 +172407,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "直接预订低价机票",
       "legacySummaryOriginal": "Book low fares direct",
@@ -172494,7 +172439,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:11.119Z",
+      "detailCheckedAt": "2026-12-09T11:41:53.580Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "直接预订低价机票",
@@ -172506,12 +172451,7 @@
         "reviewedAt": "2026-12-08T15:04:59.663Z",
         "translatedAt": "2026-12-08T15:04:59.663Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:54.586Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:54.586Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69fb11d13c4c8191b6ed5cd9d3d7a7c7": {
       "id": "plugin_asdk_app_69fb11d13c4c8191b6ed5cd9d3d7a7c7",
@@ -172524,7 +172464,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索航班，点一下就预订",
       "legacySummaryOriginal": "Search flights, tap to book",
@@ -172556,7 +172496,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:12.831Z",
+      "detailCheckedAt": "2026-12-09T11:41:55.785Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索航班，点击即可预订",
@@ -172568,12 +172508,7 @@
         "reviewedAt": "2026-12-08T15:04:59.813Z",
         "translatedAt": "2026-12-08T15:04:59.813Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:56.886Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:56.886Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a59d51795608191990f53924d5a1e81": {
       "id": "plugin_asdk_app_6a59d51795608191990f53924d5a1e81",
@@ -172586,7 +172521,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "网约车，轻松搞定",
       "legacySummaryOriginal": "Ride-hailing made easy!",
@@ -172619,7 +172554,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:14.522Z",
+      "detailCheckedAt": "2026-12-09T11:41:57.941Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "轻松叫车！",
@@ -172631,12 +172566,7 @@
         "reviewedAt": "2026-12-08T15:04:59.581Z",
         "translatedAt": "2026-12-08T15:04:59.581Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:16:59.952Z",
-      "detailError": {
-        "at": "2026-11-30T09:16:59.952Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a63af40f7608191a4ab4d6e7927cc7a": {
       "id": "plugin_asdk_app_6a63af40f7608191a4ab4d6e7927cc7a",
@@ -172649,7 +172579,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找并预订导览和门票",
       "legacySummaryOriginal": "Find and book tours & ticket",
@@ -172682,7 +172612,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:16.309Z",
+      "detailCheckedAt": "2026-12-09T11:42:00.120Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找并预订旅行团与门票",
@@ -172694,12 +172624,7 @@
         "reviewedAt": "2026-12-08T15:04:59.716Z",
         "translatedAt": "2026-12-08T15:04:59.716Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:02.234Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:02.234Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69050bf6de9c8191b3968f2cc08d33d6": {
       "id": "plugin_asdk_app_69050bf6de9c8191b3968f2cc08d33d6",
@@ -172712,7 +172637,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订高评分酒店",
       "legacySummaryOriginal": "Book top-rated hotels",
@@ -172744,7 +172669,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:18.199Z",
+      "detailCheckedAt": "2026-12-09T11:42:02.281Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订高评分酒店",
@@ -172756,12 +172681,7 @@
         "reviewedAt": "2026-12-08T15:04:59.801Z",
         "translatedAt": "2026-12-08T15:04:59.801Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:04.640Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:04.640Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_697b2e34df7481919271077bd5342384": {
       "id": "plugin_asdk_app_697b2e34df7481919271077bd5342384",
@@ -172774,7 +172694,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订导览和体验活动",
       "legacySummaryOriginal": "Book Tours & Activities",
@@ -172807,7 +172727,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:19.830Z",
+      "detailCheckedAt": "2026-12-09T11:42:04.421Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订旅行团和活动",
@@ -172819,12 +172739,7 @@
         "reviewedAt": "2026-12-08T15:04:59.712Z",
         "translatedAt": "2026-12-08T15:04:59.712Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:07.046Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:07.046Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c6cca3418c8191b1d5f0c56c2174e8": {
       "id": "plugin_asdk_app_69c6cca3418c8191b1d5f0c56c2174e8",
@@ -172837,7 +172752,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "生成内容丰富的定制地图",
       "legacySummaryOriginal": "Create rich, custom maps",
@@ -172870,7 +172785,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:21.594Z",
+      "detailCheckedAt": "2026-12-09T11:42:06.550Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "创建内容丰富的自定义地图",
@@ -172882,12 +172797,7 @@
         "reviewedAt": "2026-12-08T15:04:59.599Z",
         "translatedAt": "2026-12-08T15:04:59.599Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:09.439Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:09.439Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a27ca53538c81918da5d84df130f4b4": {
       "id": "plugin_asdk_app_6a27ca53538c81918da5d84df130f4b4",
@@ -172900,7 +172810,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店及房态",
       "legacySummaryOriginal": "Find hotels and availability",
@@ -172932,7 +172842,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:23.416Z",
+      "detailCheckedAt": "2026-12-09T11:42:09.148Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店与可订情况",
@@ -172944,12 +172854,7 @@
         "reviewedAt": "2026-12-08T15:04:59.579Z",
         "translatedAt": "2026-12-08T15:04:59.579Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:12.321Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:12.321Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69b16ad2c988819182d82a4649ed0449": {
       "id": "plugin_asdk_app_69b16ad2c988819182d82a4649ed0449",
@@ -172962,7 +172867,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找火车班次和票价",
       "legacySummaryOriginal": "Find trains and prices",
@@ -172995,7 +172900,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:25.126Z",
+      "detailCheckedAt": "2026-12-09T11:42:11.325Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查询火车及票价",
@@ -173007,12 +172912,7 @@
         "reviewedAt": "2026-12-08T15:04:59.799Z",
         "translatedAt": "2026-12-08T15:04:59.799Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:14.711Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:14.711Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69bab08b707c8191bd48df7c58cc688b": {
       "id": "plugin_asdk_app_69bab08b707c8191bd48df7c58cc688b",
@@ -173025,7 +172925,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票和酒店",
       "legacySummaryOriginal": "Find flights and hotels.",
@@ -173058,7 +172958,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:26.960Z",
+      "detailCheckedAt": "2026-12-09T11:42:13.432Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班和酒店",
@@ -173070,12 +172970,7 @@
         "reviewedAt": "2026-12-08T15:04:59.738Z",
         "translatedAt": "2026-12-08T15:04:59.738Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:17.203Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:17.203Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6943ea2205bc819197978fd17e22f5c1": {
       "id": "plugin_asdk_app_6943ea2205bc819197978fd17e22f5c1",
@@ -173088,7 +172983,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订酒店和旅行优惠",
       "legacySummaryOriginal": "Booking hotels & travel deals",
@@ -173121,7 +173016,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:28.852Z",
+      "detailCheckedAt": "2026-12-09T11:42:15.621Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "酒店预订与旅行优惠",
@@ -173133,12 +173028,7 @@
         "reviewedAt": "2026-12-08T15:04:59.806Z",
         "translatedAt": "2026-12-08T15:04:59.806Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:19.681Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:19.681Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694502d7182881919a9119bb086d5191": {
       "id": "plugin_asdk_app_694502d7182881919a9119bb086d5191",
@@ -173151,7 +173041,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店官方直销价",
       "legacySummaryOriginal": "Find direct hotel rates",
@@ -173184,7 +173074,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:30.560Z",
+      "detailCheckedAt": "2026-12-09T11:42:17.790Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "获取酒店直订价格",
@@ -173196,12 +173086,7 @@
         "reviewedAt": "2026-12-08T15:04:59.796Z",
         "translatedAt": "2026-12-08T15:04:59.796Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:22.113Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:22.113Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3e6f8666948191bbb4af07bb4a7f0a": {
       "id": "plugin_asdk_app_6a3e6f8666948191bbb4af07bb4a7f0a",
@@ -173214,7 +173099,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "为你的行程找到最优航班",
       "legacySummaryOriginal": "The best flight for your plan",
@@ -173242,12 +173127,12 @@
         },
         {
           "label": "Version",
-          "value": "5.0.0",
+          "value": "6.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:32.249Z",
+      "detailCheckedAt": "2026-12-09T11:42:19.966Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "为你的行程找到最合适的航班",
@@ -173259,12 +173144,7 @@
         "reviewedAt": "2026-12-08T15:04:59.707Z",
         "translatedAt": "2026-12-08T15:04:59.707Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:24.542Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:24.542Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69452c927b948191b2ea4515d84601ea": {
       "id": "plugin_asdk_app_69452c927b948191b2ea4515d84601ea",
@@ -173277,7 +173157,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订火车、巴士和航班",
       "legacySummaryOriginal": "Book trains, buses & flights",
@@ -173310,7 +173190,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:34.504Z",
+      "detailCheckedAt": "2026-12-09T11:42:22.070Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订火车、巴士与航班",
@@ -173322,12 +173202,7 @@
         "reviewedAt": "2026-12-08T15:04:59.756Z",
         "translatedAt": "2026-12-08T15:04:59.756Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:26.904Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:26.904Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_697a07e2c2b8819196dc75fb56fd02e6": {
       "id": "plugin_asdk_app_697a07e2c2b8819196dc75fb56fd02e6",
@@ -173340,7 +173215,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找多日游线路和套餐",
       "legacySummaryOriginal": "Find multiday tours & packages",
@@ -173367,12 +173242,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "4.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:36.422Z",
+      "detailCheckedAt": "2026-12-09T11:42:24.244Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找多日旅行团和套餐",
@@ -173384,12 +173259,7 @@
         "reviewedAt": "2026-12-08T15:04:59.797Z",
         "translatedAt": "2026-12-08T15:04:59.797Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:29.269Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:29.269Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695156e9130c819180904adc4f839fd5": {
       "id": "plugin_asdk_app_695156e9130c819180904adc4f839fd5",
@@ -173402,7 +173272,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在对话中直接预订酒店",
       "legacySummaryOriginal": "Book hotels directly in chat",
@@ -173435,7 +173305,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:38.098Z",
+      "detailCheckedAt": "2026-12-09T11:42:26.408Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "直接在聊天中预订酒店",
@@ -173447,12 +173317,7 @@
         "reviewedAt": "2026-12-08T15:04:59.782Z",
         "translatedAt": "2026-12-08T15:04:59.782Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:31.762Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:31.762Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6964b9f1c11c81919eefdc73903ad657": {
       "id": "plugin_asdk_app_6964b9f1c11c81919eefdc73903ad657",
@@ -173524,7 +173389,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找巴士",
       "legacySummaryOriginal": "Find Buses",
@@ -173556,7 +173421,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:39.914Z",
+      "detailCheckedAt": "2026-12-09T11:42:28.551Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找巴士",
@@ -173568,12 +173433,7 @@
         "reviewedAt": "2026-12-08T15:04:59.585Z",
         "translatedAt": "2026-12-08T15:04:59.585Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:34.154Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:34.154Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6985bcfea1dc8191a6125b4efbf6d17e": {
       "id": "plugin_asdk_app_6985bcfea1dc8191a6125b4efbf6d17e",
@@ -173586,7 +173446,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "城际巴士搜索",
       "legacySummaryOriginal": "Inter-city Bus Search",
@@ -173618,7 +173478,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:41.621Z",
+      "detailCheckedAt": "2026-12-09T11:42:30.671Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "城际巴士搜索",
@@ -173630,12 +173490,7 @@
         "reviewedAt": "2026-12-08T15:04:59.771Z",
         "translatedAt": "2026-12-08T15:04:59.771Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:36.477Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:36.477Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69434d007214819191b98d7845245443": {
       "id": "plugin_asdk_app_69434d007214819191b98d7845245443",
@@ -173648,7 +173503,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "探索如何到达任何地方",
       "legacySummaryOriginal": "Discover how to get anywhere",
@@ -173681,7 +173536,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:43.599Z",
+      "detailCheckedAt": "2026-12-09T11:42:32.859Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "探索如何前往任何地方",
@@ -173693,12 +173548,7 @@
         "reviewedAt": "2026-12-08T15:04:59.777Z",
         "translatedAt": "2026-12-08T15:04:59.777Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:39.426Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:39.426Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6943e2a0ea28819185694558e59000c3": {
       "id": "plugin_asdk_app_6943e2a0ea28819185694558e59000c3",
@@ -173711,7 +173561,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店和旅行体验",
       "legacySummaryOriginal": "Find hotels and experiences",
@@ -173743,7 +173593,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:45.353Z",
+      "detailCheckedAt": "2026-12-09T11:42:34.972Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店和体验活动",
@@ -173755,12 +173605,7 @@
         "reviewedAt": "2026-12-08T15:04:59.802Z",
         "translatedAt": "2026-12-08T15:04:59.802Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:41.995Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:41.995Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69fce3fd9d548191ada96b149653941d": {
       "id": "plugin_asdk_app_69fce3fd9d548191ada96b149653941d",
@@ -173773,7 +173618,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索全球 7000+ 家酒店",
       "legacySummaryOriginal": "Search 7,000+ hotels worldwide",
@@ -173806,7 +173651,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:47.203Z",
+      "detailCheckedAt": "2026-12-09T11:42:37.135Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索全球 7000 多家酒店",
@@ -173818,12 +173663,7 @@
         "reviewedAt": "2026-12-08T15:04:59.639Z",
         "translatedAt": "2026-12-08T15:04:59.639Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:44.411Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:44.411Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69efa581fa3481919d8813a90e91c03e": {
       "id": "plugin_asdk_app_69efa581fa3481919d8813a90e91c03e",
@@ -173836,7 +173676,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找希尔顿酒店",
       "legacySummaryOriginal": "Find Hilton hotels",
@@ -173869,7 +173709,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:48.966Z",
+      "detailCheckedAt": "2026-12-09T11:42:42.324Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找 Hilton 酒店",
@@ -173881,12 +173721,7 @@
         "reviewedAt": "2026-12-08T15:04:59.718Z",
         "translatedAt": "2026-12-08T15:04:59.718Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:46.842Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:46.842Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3a01fa73688191bf6a30e2c810f20e": {
       "id": "plugin_asdk_app_6a3a01fa73688191bf6a30e2c810f20e",
@@ -173899,14 +173734,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在 Traveloka 上查找航班",
       "legacySummaryOriginal": "Find flights on Traveloka",
       "legacyDescriptionSource": "Search for flights on Traveloka directly in ChatGPT. Tell it where and when you want to fly — round-trip or one-way, for one traveler or many — and get available routes, schedules, and prices, covering Southeast Asia and destinations worldwide. Sort and filter the results to quickly find the flight that fits you best.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Search for flights on Traveloka directly in ChatGPT. Tell it where and when you want to fly — round-trip or one-way, for one traveler or many — and get available routes, schedules, and prices, covering Southeast Asia and destinations worldwide. Sort and filter the results to quickly find the flight that fits you best.",
+      "description": "Search for flights and hotels worldwide, and discover attraction tickets, sightseeing experiences, local activities, SIM/eSIM plans, transport cards, and passes with Traveloka, directly in ChatGPT. Tell us your destination and travel dates to find flights, places to stay, and travel essentials, or explore things to do at your destination. Traveloka offers a strong selection of travel options across Asia-Pacific.",
       "information": [
         {
           "label": "Developer",
@@ -173927,12 +173762,12 @@
         },
         {
           "label": "Version",
-          "value": "4.0.0",
+          "value": "5.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:50.727Z",
+      "detailCheckedAt": "2026-12-09T11:42:48.661Z",
       "translationAttemptRun": "44035784975:1",
       "translation": {
         "summary": "航班、酒店及活动",
@@ -173948,12 +173783,7 @@
           "total_tokens": 1474
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:49.345Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:49.345Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69449934c13081918bb35ad91b14439d": {
       "id": "plugin_asdk_app_69449934c13081918bb35ad91b14439d",
@@ -173966,7 +173796,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "引导式机票搜索",
       "legacySummaryOriginal": "Guided flight search",
@@ -173998,7 +173828,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:52.477Z",
+      "detailCheckedAt": "2026-12-09T11:42:54.528Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "引导式航班搜索",
@@ -174010,12 +173840,7 @@
         "reviewedAt": "2026-12-08T15:04:59.770Z",
         "translatedAt": "2026-12-08T15:04:59.770Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:51.804Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:51.804Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694c08abbb5481918f814ea25c49a9d6": {
       "id": "plugin_asdk_app_694c08abbb5481918f814ea25c49a9d6",
@@ -174028,7 +173853,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店和旅行优惠",
       "legacySummaryOriginal": "Find hotel and travel deals",
@@ -174061,7 +173886,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:54.159Z",
+      "detailCheckedAt": "2026-12-09T11:43:01.029Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店与旅行优惠",
@@ -174073,12 +173898,7 @@
         "reviewedAt": "2026-12-08T15:04:59.766Z",
         "translatedAt": "2026-12-08T15:04:59.766Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:54.316Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:54.316Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6943f0b8a1a48191b930d537a16d4766": {
       "id": "plugin_asdk_app_6943f0b8a1a48191b930d537a16d4766",
@@ -174091,7 +173911,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索机票和酒店",
       "legacySummaryOriginal": "Search flights and hotels",
@@ -174124,7 +173944,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:55.826Z",
+      "detailCheckedAt": "2026-12-09T11:43:09.821Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索航班和酒店",
@@ -174136,12 +173956,7 @@
         "reviewedAt": "2026-12-08T15:04:59.701Z",
         "translatedAt": "2026-12-08T15:04:59.701Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:56.805Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:56.805Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_698c7a3a75848191957a5c9258d3a5e4": {
       "id": "plugin_asdk_app_698c7a3a75848191957a5c9258d3a5e4",
@@ -174154,7 +173969,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "飞马航空：便宜机票",
       "legacySummaryOriginal": "Pegasus: Cheap Flight Tickets",
@@ -174186,7 +174001,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:57.511Z",
+      "detailCheckedAt": "2026-12-09T11:43:11.861Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "Pegasus：低价机票",
@@ -174198,12 +174013,7 @@
         "reviewedAt": "2026-12-08T15:04:59.760Z",
         "translatedAt": "2026-12-08T15:04:59.760Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:17:59.265Z",
-      "detailError": {
-        "at": "2026-11-30T09:17:59.265Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a736035c5608191904a2398aaadeab7": {
       "id": "plugin_asdk_app_6a736035c5608191904a2398aaadeab7",
@@ -174216,7 +174026,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索 10000+ 家酒店",
       "legacySummaryOriginal": "Search over 10,000 hotels",
@@ -174248,7 +174058,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:14:59.217Z",
+      "detailCheckedAt": "2026-12-09T11:43:13.985Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索 10,000 多家酒店",
@@ -174260,12 +174070,7 @@
         "reviewedAt": "2026-12-08T15:04:59.648Z",
         "translatedAt": "2026-12-08T15:04:59.648Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:01.632Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:01.632Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_698b770bca888191ab46ce45ead2ef00": {
       "id": "plugin_asdk_app_698b770bca888191ab46ce45ead2ef00",
@@ -174278,7 +174083,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "旅行安全、预警与贴士",
       "legacySummaryOriginal": "Travel Safety, Alerts & Tips",
@@ -174310,7 +174115,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:00.972Z",
+      "detailCheckedAt": "2026-12-09T11:43:15.967Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "旅行安全、警报与提示",
@@ -174322,12 +174127,7 @@
         "reviewedAt": "2026-12-08T15:04:59.675Z",
         "translatedAt": "2026-12-08T15:04:59.675Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:04.115Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:04.115Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a182c6f2bf481919272e9af644f209e": {
       "id": "plugin_asdk_app_6a182c6f2bf481919272e9af644f209e",
@@ -174340,7 +174140,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "探索你的下一段旅程",
       "legacySummaryOriginal": "Explore your next trip",
@@ -174373,7 +174173,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:02.702Z",
+      "detailCheckedAt": "2026-12-09T11:43:18.056Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划下一次旅行",
@@ -174385,12 +174185,7 @@
         "reviewedAt": "2026-12-08T15:04:59.720Z",
         "translatedAt": "2026-12-08T15:04:59.720Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:06.502Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:06.502Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cbdba270288191b7815a464959de9f": {
       "id": "plugin_asdk_app_69cbdba270288191b7815a464959de9f",
@@ -174403,7 +174198,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票、酒店及更多",
       "legacySummaryOriginal": "Find Flights, Hotels and more",
@@ -174436,7 +174231,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:04.431Z",
+      "detailCheckedAt": "2026-12-09T11:43:20.101Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班、酒店等",
@@ -174448,12 +174243,7 @@
         "reviewedAt": "2026-12-08T15:04:59.725Z",
         "translatedAt": "2026-12-08T15:04:59.725Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:09.053Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:09.053Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69bbc3ff60d88191b03352464918e00f": {
       "id": "plugin_asdk_app_69bbc3ff60d88191b03352464918e00f",
@@ -174466,7 +174256,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找巴士和火车班次",
       "legacySummaryOriginal": "Find bus and train connections",
@@ -174499,7 +174289,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:06.470Z",
+      "detailCheckedAt": "2026-12-09T11:43:22.094Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找巴士和火车路线",
@@ -174511,12 +174301,7 @@
         "reviewedAt": "2026-12-08T15:04:59.707Z",
         "translatedAt": "2026-12-08T15:04:59.707Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:11.656Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:11.656Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2ba758dd7881919240f2d7823ec65e": {
       "id": "plugin_asdk_app_6a2ba758dd7881919240f2d7823ec65e",
@@ -174529,14 +174314,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索机票和酒店",
       "legacySummaryOriginal": "Search flights & hotels",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "The CheapOair app allows users to search and compare airline flight options based on their origin, destination, travel dates, passenger details and cabin preference, and to search and compare hotel stays based on destination, check-in and check-out dates, guest occupancy and stay filters. The app does not collect payment or complete bookings within ChatGPT. When a user selects “Book on CheapOair,” they are redirected to Cheapoair.com, where fare or rate validation, traveller information, payment, ticketing, cancellations and refunds are handled.",
+      "description": "The CheapOair app allows users to search and compare airline flight options based on their origin, destination, travel dates, passenger details and cabin preference; hotel stays based on destination, check-in and check-out dates, guest occupancy and stay filters; and rental cars based on pickup and drop-off location, dates, times, and search filters. The app does not collect payment or complete bookings within ChatGPT. When a user selects \"Book on CheapOair,\" they are redirected to www.cheapoair.com, where fare or rate validation, traveller information, payment, ticketing, cancellations and refunds are handled.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search flights, Filter flights, Search hotels, Filter hotels, Search cars, Resolve car locations, Filter cars",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Fareportal, Inc",
@@ -174556,12 +174346,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "4.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:08.193Z",
+      "detailCheckedAt": "2026-12-09T11:43:24.081Z",
       "translationAttemptRun": "41975658742:1",
       "translation": {
         "summary": "搜索航班、酒店及租车服务",
@@ -174577,12 +174367,7 @@
           "total_tokens": 1472
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:14.081Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:14.081Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69602a0b457c81918fe9a56cfcdc1906": {
       "id": "plugin_asdk_app_69602a0b457c81918fe9a56cfcdc1906",
@@ -174595,7 +174380,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找邮轮假期",
       "legacySummaryOriginal": "Find cruise vacations",
@@ -174627,7 +174412,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:10.244Z",
+      "detailCheckedAt": "2026-12-09T11:43:26.071Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "寻找邮轮假期",
@@ -174639,12 +174424,7 @@
         "reviewedAt": "2026-12-08T15:04:59.693Z",
         "translatedAt": "2026-12-08T15:04:59.693Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:16.559Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:16.559Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69433857037c8191874b4c3b35bb3468": {
       "id": "plugin_asdk_app_69433857037c8191874b4c3b35bb3468",
@@ -174657,7 +174437,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店和度假村",
       "legacySummaryOriginal": "Find hotels and resorts",
@@ -174690,7 +174470,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:11.943Z",
+      "detailCheckedAt": "2026-12-09T11:43:28.103Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店和度假村",
@@ -174702,12 +174482,7 @@
         "reviewedAt": "2026-12-08T15:04:59.720Z",
         "translatedAt": "2026-12-08T15:04:59.720Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:18.963Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:18.963Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69455b41a68c8191b0735d27366ac254": {
       "id": "plugin_asdk_app_69455b41a68c8191b0735d27366ac254",
@@ -174720,7 +174495,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订租车并管理订单",
       "legacySummaryOriginal": "Book cars and manage rentals",
@@ -174753,7 +174528,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:13.725Z",
+      "detailCheckedAt": "2026-12-09T11:43:30.387Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订车辆并管理租车",
@@ -174765,12 +174540,7 @@
         "reviewedAt": "2026-12-08T15:04:59.783Z",
         "translatedAt": "2026-12-08T15:04:59.783Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:21.471Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:21.471Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1ed002cd148191919d0737ae494f9c": {
       "id": "plugin_asdk_app_6a1ed002cd148191919d0737ae494f9c",
@@ -174783,7 +174553,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "国际铁路出行",
       "legacySummaryOriginal": "International rail travel",
@@ -174816,7 +174586,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:15.968Z",
+      "detailCheckedAt": "2026-12-09T11:43:32.425Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "国际铁路旅行",
@@ -174828,12 +174598,7 @@
         "reviewedAt": "2026-12-08T15:04:59.703Z",
         "translatedAt": "2026-12-08T15:04:59.703Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:24.431Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:24.431Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6943d8c716c08191bb9a3ef0358147e2": {
       "id": "plugin_asdk_app_6943d8c716c08191bb9a3ef0358147e2",
@@ -174846,7 +174611,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发现旅行体验",
       "legacySummaryOriginal": "Find travel experiences",
@@ -174878,7 +174643,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:17.678Z",
+      "detailCheckedAt": "2026-12-09T11:43:34.472Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "发现旅行体验",
@@ -174890,12 +174655,7 @@
         "reviewedAt": "2026-12-08T15:04:59.806Z",
         "translatedAt": "2026-12-08T15:04:59.806Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:26.684Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:26.684Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695e7c4731d4819185471e24b5d8a3f9": {
       "id": "plugin_asdk_app_695e7c4731d4819185471e24b5d8a3f9",
@@ -174908,7 +174668,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "直接预订意大利住宿",
       "legacySummaryOriginal": "Book Italian stays direct",
@@ -174941,7 +174701,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:20.740Z",
+      "detailCheckedAt": "2026-12-09T11:43:36.419Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "直接预订意大利住宿",
@@ -174953,12 +174713,7 @@
         "reviewedAt": "2026-12-08T15:04:59.609Z",
         "translatedAt": "2026-12-08T15:04:59.609Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:29.101Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:29.101Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cec72d82948191b3d3b7550fdd2e8c": {
       "id": "plugin_asdk_app_69cec72d82948191b3d3b7550fdd2e8c",
@@ -174971,7 +174726,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "一起规划旅行",
       "legacySummaryOriginal": "Plan trips together",
@@ -175004,7 +174759,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:22.447Z",
+      "detailCheckedAt": "2026-12-09T11:43:38.447Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "一起规划旅行",
@@ -175016,12 +174771,7 @@
         "reviewedAt": "2026-12-08T15:04:59.737Z",
         "translatedAt": "2026-12-08T15:04:59.737Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:32.103Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:32.103Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694b31eb6ac4819198feceab4b644ac1": {
       "id": "plugin_asdk_app_694b31eb6ac4819198feceab4b644ac1",
@@ -175034,7 +174784,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找到好酒店，直接预订",
       "legacySummaryOriginal": "Find great hotels, book direct",
@@ -175066,7 +174816,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:24.113Z",
+      "detailCheckedAt": "2026-12-09T11:43:40.461Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找优质酒店并直接预订",
@@ -175078,12 +174828,7 @@
         "reviewedAt": "2026-12-08T15:04:59.697Z",
         "translatedAt": "2026-12-08T15:04:59.697Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:34.523Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:34.523Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2ae7cbada08191a52942161653e43a": {
       "id": "plugin_asdk_app_6a2ae7cbada08191a52942161653e43a",
@@ -175096,7 +174841,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找并预订度假租赁",
       "legacySummaryOriginal": "Find and book vacation rentals",
@@ -175129,7 +174874,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:25.834Z",
+      "detailCheckedAt": "2026-12-09T11:43:42.564Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找并预订度假租赁",
@@ -175141,12 +174886,7 @@
         "reviewedAt": "2026-12-08T15:04:59.644Z",
         "translatedAt": "2026-12-08T15:04:59.644Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:36.984Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:36.984Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69835ac4865c8191bd0801e59efea5f8": {
       "id": "plugin_asdk_app_69835ac4865c8191bd0801e59efea5f8",
@@ -175159,7 +174899,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "生成旅行行程",
       "legacySummaryOriginal": "Create travel itineraries",
@@ -175191,7 +174931,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:27.747Z",
+      "detailCheckedAt": "2026-12-09T11:43:44.799Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "创建旅行行程",
@@ -175203,12 +174943,7 @@
         "reviewedAt": "2026-12-08T15:04:59.800Z",
         "translatedAt": "2026-12-08T15:04:59.800Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:39.435Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:39.435Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_696606411be08191a1757fc8597b8c3d": {
       "id": "plugin_asdk_app_696606411be08191a1757fc8597b8c3d",
@@ -175221,7 +174956,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "比较机票",
       "legacySummaryOriginal": "Compare flights",
@@ -175254,7 +174989,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:29.520Z",
+      "detailCheckedAt": "2026-12-09T11:43:46.791Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "比较航班",
@@ -175266,12 +175001,7 @@
         "reviewedAt": "2026-12-08T15:04:59.708Z",
         "translatedAt": "2026-12-08T15:04:59.708Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:41.858Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:41.858Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a749de17d108191a74ab570120cd27e": {
       "id": "plugin_asdk_app_6a749de17d108191a74ab570120cd27e",
@@ -175284,7 +175014,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发现并收藏好去处",
       "legacySummaryOriginal": "Find and save great places",
@@ -175316,7 +175046,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:31.283Z",
+      "detailCheckedAt": "2026-12-09T11:43:48.780Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找并收藏好去处",
@@ -175328,12 +175058,7 @@
         "reviewedAt": "2026-12-08T15:04:59.792Z",
         "translatedAt": "2026-12-08T15:04:59.792Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:44.290Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:44.290Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6962f22632708191ac37920ed65e5392": {
       "id": "plugin_asdk_app_6962f22632708191ac37920ed65e5392",
@@ -175346,7 +175071,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索 Turo 租车",
       "legacySummaryOriginal": "Search Turo car rentals",
@@ -175378,7 +175103,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:33.019Z",
+      "detailCheckedAt": "2026-12-09T11:43:50.809Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索 Turo 租车",
@@ -175390,12 +175115,7 @@
         "reviewedAt": "2026-12-08T15:04:59.802Z",
         "translatedAt": "2026-12-08T15:04:59.802Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:46.730Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:46.730Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a55535a8d28819193108b2763a77cc0": {
       "id": "plugin_asdk_app_6a55535a8d28819193108b2763a77cc0",
@@ -175408,7 +175128,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票、酒店和旅行团",
       "legacySummaryOriginal": "Find flights, hotels & tours",
@@ -175441,7 +175161,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:34.902Z",
+      "detailCheckedAt": "2026-12-09T11:43:52.831Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班、酒店和旅行团",
@@ -175453,12 +175173,7 @@
         "reviewedAt": "2026-12-08T15:04:59.613Z",
         "translatedAt": "2026-12-08T15:04:59.613Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:49.164Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:49.164Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694527b6431c8191856a50b7bc009a9a": {
       "id": "plugin_asdk_app_694527b6431c8191856a50b7bc009a9a",
@@ -175471,7 +175186,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "租车比价平台",
       "legacySummaryOriginal": "Car rental comparison platform",
@@ -175503,7 +175218,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:37.182Z",
+      "detailCheckedAt": "2026-12-09T11:43:54.831Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "租车比价平台",
@@ -175515,12 +175230,7 @@
         "reviewedAt": "2026-12-08T15:04:59.697Z",
         "translatedAt": "2026-12-08T15:04:59.697Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:51.625Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:51.625Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a27ded46d78819196420bdd82b71aea": {
       "id": "plugin_asdk_app_6a27ded46d78819196420bdd82b71aea",
@@ -175533,7 +175243,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "beOne 酒店与旅行",
       "legacySummaryOriginal": "beOne Hotels & Travel",
@@ -175565,7 +175275,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:38.861Z",
+      "detailCheckedAt": "2026-12-09T11:43:56.813Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "beOne 酒店与旅行",
@@ -175577,12 +175287,7 @@
         "reviewedAt": "2026-12-08T15:04:59.650Z",
         "translatedAt": "2026-12-08T15:04:59.650Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:54.068Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:54.068Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69844bec10008191a229927d3b721d9d": {
       "id": "plugin_asdk_app_69844bec10008191a229927d3b721d9d",
@@ -175595,7 +175300,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票、酒店及更多",
       "legacySummaryOriginal": "Find flights, hotels and more",
@@ -175628,7 +175333,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:40.551Z",
+      "detailCheckedAt": "2026-12-09T11:43:58.843Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班、酒店等",
@@ -175640,12 +175345,7 @@
         "reviewedAt": "2026-12-08T15:04:59.585Z",
         "translatedAt": "2026-12-08T15:04:59.585Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:56.411Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:56.411Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a494061c53081918a581394e604573a": {
       "id": "plugin_asdk_app_6a494061c53081918a581394e604573a",
@@ -175658,7 +175358,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找支持实时追踪的车辆",
       "legacySummaryOriginal": "find the live tracking vehicle",
@@ -175690,7 +175390,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:42.257Z",
+      "detailCheckedAt": "2026-12-09T11:44:00.831Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找实时跟踪车辆",
@@ -175702,12 +175402,7 @@
         "reviewedAt": "2026-12-08T15:04:59.814Z",
         "translatedAt": "2026-12-08T15:04:59.814Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:18:58.795Z",
-      "detailError": {
-        "at": "2026-11-30T09:18:58.795Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f47105a4f0819197705839eeebce42": {
       "id": "plugin_asdk_app_69f47105a4f0819197705839eeebce42",
@@ -175778,7 +175473,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "比较旅行 eSIM",
       "legacySummaryOriginal": "Compare travel eSIMs",
@@ -175810,7 +175505,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:44.100Z",
+      "detailCheckedAt": "2026-12-09T11:44:02.797Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "比较旅行 eSIM 套餐",
@@ -175822,12 +175517,7 @@
         "reviewedAt": "2026-12-08T15:04:59.712Z",
         "translatedAt": "2026-12-08T15:04:59.712Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:01.115Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:01.115Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a1ebb020848191a8ad8f0169064847": {
       "id": "plugin_asdk_app_69a1ebb020848191a8ad8f0169064847",
@@ -175840,7 +175530,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订数千家酒店",
       "legacySummaryOriginal": "Book thousands of hotels",
@@ -175873,7 +175563,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:45.845Z",
+      "detailCheckedAt": "2026-12-09T11:44:04.830Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订数千家酒店",
@@ -175885,12 +175575,7 @@
         "reviewedAt": "2026-12-08T15:04:59.680Z",
         "translatedAt": "2026-12-08T15:04:59.680Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:03.503Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:03.503Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3ca55bb5f481919748072641d45853": {
       "id": "plugin_asdk_app_6a3ca55bb5f481919748072641d45853",
@@ -175903,7 +175588,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订你的下一单赫兹租车",
       "legacySummaryOriginal": "Book your next Hertz rental",
@@ -175935,7 +175620,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:47.702Z",
+      "detailCheckedAt": "2026-12-09T11:44:06.856Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订下一次 Hertz 租车",
@@ -175947,12 +175632,7 @@
         "reviewedAt": "2026-12-08T15:04:59.717Z",
         "translatedAt": "2026-12-08T15:04:59.717Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:05.944Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:05.944Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69959256cac48191902ac0fb8991a26c": {
       "id": "plugin_asdk_app_69959256cac48191902ac0fb8991a26c",
@@ -175965,7 +175645,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票和酒店",
       "legacySummaryOriginal": "Find flights and hotels",
@@ -175997,7 +175677,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:49.556Z",
+      "detailCheckedAt": "2026-12-09T11:44:09.038Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班和酒店",
@@ -176009,12 +175689,7 @@
         "reviewedAt": "2026-12-08T15:04:59.674Z",
         "translatedAt": "2026-12-08T15:04:59.674Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:09.079Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:09.079Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3e7083a03481919ca6d1236ecb45db": {
       "id": "plugin_asdk_app_6a3e7083a03481919ca6d1236ecb45db",
@@ -176027,7 +175702,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "获取完整的自驾行程规划",
       "legacySummaryOriginal": "Get a full road trip itinerary",
@@ -176054,12 +175729,12 @@
         },
         {
           "label": "Version",
-          "value": "5.0.0",
+          "value": "6.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:51.260Z",
+      "detailCheckedAt": "2026-12-09T11:44:11.466Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "生成完整自驾游行程",
@@ -176071,12 +175746,7 @@
         "reviewedAt": "2026-12-08T15:04:59.798Z",
         "translatedAt": "2026-12-08T15:04:59.798Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:11.541Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:11.541Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cf72ca79288191be4f0ae99359ff67": {
       "id": "plugin_asdk_app_69cf72ca79288191be4f0ae99359ff67",
@@ -176089,7 +175759,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "AI 旅行规划师",
       "legacySummaryOriginal": "AI travel planner",
@@ -176122,7 +175792,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:57.026Z",
+      "detailCheckedAt": "2026-12-09T11:44:13.445Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "AI 旅行规划助手",
@@ -176134,12 +175804,7 @@
         "reviewedAt": "2026-12-08T15:04:59.726Z",
         "translatedAt": "2026-12-08T15:04:59.726Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:13.971Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:13.971Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6938d5bb48248191b1b755e4b79b4cda": {
       "id": "plugin_asdk_app_6938d5bb48248191b1b755e4b79b4cda",
@@ -176152,7 +175817,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "打车价格与预计到达时间估算",
       "legacySummaryOriginal": "Ride price and ETA estimates",
@@ -176178,7 +175843,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:15:58.721Z",
+      "detailCheckedAt": "2026-12-09T11:44:18.328Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "行程价格与预计到达时间",
@@ -176190,12 +175855,7 @@
         "reviewedAt": "2026-12-08T15:04:59.802Z",
         "translatedAt": "2026-12-08T15:04:59.802Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:16.213Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:16.213Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6985d45803d08191bc0f0e9051ce2154": {
       "id": "plugin_asdk_app_6985d45803d08191bc0f0e9051ce2154",
@@ -176208,17 +175868,17 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "每人最高可获赔 €600",
       "legacySummaryOriginal": "Get up to €600 per person",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Was your flight delayed, cancelled, or were you denied boarding? \n\nAirHelp tells you in seconds when you're owed compensation — and how much. Just fill in your flight details and we’ll estimate your payout. Connecting journeys with missed connections are covered too. \n\nWhen you're eligible, you can start your claim right away.\n\nAirHelp has checked over 25 million claims under EU, UK, Turkish and Brazilian laws. We can get you the compensation you’re owed, but we can’t assist with flight refunds, baggage or travel insurance claims. \neal-time flight status, hotel or car rental bookings, or general trip planning.",
+      "description": "Was your flight delayed, cancelled, or were you denied boarding?\n\nAirHelp tells you in seconds when you're owed compensation — and how much. Just fill in your flight details and we'll estimate your payout. Connecting journeys with missed connections are covered too.\n\nWhen you're eligible, you can start your claim right away.\n\nAirHelp has checked over 25 million claims under EU, UK, Turkish and Brazilian laws. We can get you the compensation you're owed, but we can't assist with flight refunds, baggage or travel insurance claims, real-time flight status, hotel or car rental bookings, or general trip planning.",
       "information": [
         {
           "label": "Developer",
-          "value": "AirHelp",
+          "value": "Alpic",
           "links": []
         },
         {
@@ -176230,17 +175890,17 @@
           "label": "Website",
           "value": "",
           "links": [
-            "https://airhelp.com/"
+            "https://www.airhelp.com/"
           ]
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:00.589Z",
+      "detailCheckedAt": "2026-12-09T11:44:20.352Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "每人最高可获€600赔偿",
@@ -176252,12 +175912,7 @@
         "reviewedAt": "2026-12-08T15:04:59.586Z",
         "translatedAt": "2026-12-08T15:04:59.586Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:18.665Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:18.665Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a561b226d8c8191a8deba8442076a77": {
       "id": "plugin_asdk_app_6a561b226d8c8191a8deba8442076a77",
@@ -176270,7 +175925,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票、酒店和租车",
       "legacySummaryOriginal": "Find flights, hotels and cars",
@@ -176297,12 +175952,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:04.647Z",
+      "detailCheckedAt": "2026-12-09T11:44:22.410Z",
       "translationAttemptRun": "44251549049:1",
       "translation": {
         "summary": "比较旅行价格",
@@ -176318,12 +175973,7 @@
           "total_tokens": 3594
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:21.636Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:21.636Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cba500bd708191b4505f2b7365e056": {
       "id": "plugin_asdk_app_69cba500bd708191b4505f2b7365e056",
@@ -176336,7 +175986,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "全球火车票预订",
       "legacySummaryOriginal": "Book train tickets worldwide",
@@ -176368,7 +176018,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:06.390Z",
+      "detailCheckedAt": "2026-12-09T11:44:24.535Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订全球火车票",
@@ -176380,12 +176030,7 @@
         "reviewedAt": "2026-12-08T15:04:59.769Z",
         "translatedAt": "2026-12-08T15:04:59.769Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:24.043Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:24.043Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2872ba07708191bff1c8c7fdfa820d": {
       "id": "plugin_asdk_app_6a2872ba07708191bff1c8c7fdfa820d",
@@ -176398,7 +176043,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "无论身在何处，找到猫咪",
       "legacySummaryOriginal": "Find cats wherever you are",
@@ -176430,7 +176075,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:08.341Z",
+      "detailCheckedAt": "2026-12-09T11:44:26.516Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "随时随地寻找猫咪",
@@ -176442,12 +176087,7 @@
         "reviewedAt": "2026-12-08T15:04:59.747Z",
         "translatedAt": "2026-12-08T15:04:59.747Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:26.670Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:26.670Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69dd13dc49808191a25222005c9d7544": {
       "id": "plugin_asdk_app_69dd13dc49808191a25222005c9d7544",
@@ -176460,15 +176100,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订酒店住宿",
       "legacySummaryOriginal": "Book hotel stays",
       "legacyDescriptionSource": "Hotels Booking helps users discover configured hotels, create private booking sessions, search rooms and extras, manage a booking basket, review quotes, and submit guest contact details to complete hotel reservations through ChatGPT.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Hotels Booking helps users discover configured hotels, create private booking sessions, search rooms and extras, manage a booking basket, review quotes, and submit guest contact details to complete hotel reservations through ChatGPT.",
+      "description": "Recherchez une chambre, comparez les tarifs et préparez une réservation dans les hôtels partenaires de MASK. Consultez le détail de votre panier et les conditions du devis avant de confirmer. Selon le tarif, le prestataire peut vous rediriger vers sa page de paiement.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Recherche de chambres, Gestion du panier, Devis et réservation",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Agence WEBCOM",
@@ -176488,12 +176133,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:10.010Z",
+      "detailCheckedAt": "2026-12-09T11:44:28.565Z",
       "translationAttemptRun": "47026824776:1",
       "translation": {
         "summary": "预订酒店住宿",
@@ -176505,12 +176150,7 @@
         "reviewedAt": "2026-11-30T14:47:10.148Z",
         "translatedAt": "2026-11-30T14:47:10.148Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:29.315Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:29.315Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-03T03:24:15.801Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -176528,7 +176168,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索火车票",
       "legacySummaryOriginal": "Search train tickets",
@@ -176561,7 +176201,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:11.863Z",
+      "detailCheckedAt": "2026-12-09T11:44:30.681Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索火车票",
@@ -176573,12 +176213,7 @@
         "reviewedAt": "2026-12-08T15:04:59.799Z",
         "translatedAt": "2026-12-08T15:04:59.799Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:31.546Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:31.546Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0f0c6600ac8191adc1d94ee67bafc4": {
       "id": "plugin_asdk_app_6a0f0c6600ac8191adc1d94ee67bafc4",
@@ -176591,7 +176226,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在对话中查找并预订机票",
       "legacySummaryOriginal": "find & book flights in chats",
@@ -176623,7 +176258,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:13.585Z",
+      "detailCheckedAt": "2026-12-09T11:44:32.705Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "在聊天中查找和预订航班",
@@ -176635,12 +176270,7 @@
         "reviewedAt": "2026-12-08T15:04:59.599Z",
         "translatedAt": "2026-12-08T15:04:59.599Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:34.422Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:34.422Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69bcffc2ad208191aa7054e2f9ad460e": {
       "id": "plugin_asdk_app_69bcffc2ad208191aa7054e2f9ad460e",
@@ -176653,7 +176283,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发现附近的废弃之地",
       "legacySummaryOriginal": "Find abandoned places near you",
@@ -176686,7 +176316,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:15.265Z",
+      "detailCheckedAt": "2026-12-09T11:44:34.649Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找附近的废弃地点",
@@ -176698,12 +176328,7 @@
         "reviewedAt": "2026-12-08T15:04:59.600Z",
         "translatedAt": "2026-12-08T15:04:59.600Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:36.857Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:36.857Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a167c2a1048191bad1e0ccadf42599": {
       "id": "plugin_asdk_app_69a167c2a1048191bad1e0ccadf42599",
@@ -176780,7 +176405,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "便宜机票：搜索、比较",
       "legacySummaryOriginal": "Cheap Flights -Search, Compare",
@@ -176812,7 +176437,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:18.781Z",
+      "detailCheckedAt": "2026-12-09T11:44:36.647Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "便宜机票——搜索与比较",
@@ -176824,12 +176449,7 @@
         "reviewedAt": "2026-12-08T15:04:59.705Z",
         "translatedAt": "2026-12-08T15:04:59.705Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:41.688Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:41.688Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a02fad225b08191a6b3728fae704bba": {
       "id": "plugin_asdk_app_6a02fad225b08191a6b3728fae704bba",
@@ -176842,14 +176462,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "全球租车搜索",
       "legacySummaryOriginal": "Search car rentals worldwide",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "EconomyBookings helps travelers easily search and compare rental cars worldwide. Find available vehicles by pickup location, travel dates, driver age, and preferences like car category, transmission type, supplier, model, and total rental price, all through natural conversation.\n\nWhat you can do:\n\n- Search for rental cars by city, airport, or pickup location\n- Filter results by vehicle type, transmission, supplier, price range, fuel policy, and more\n- Compare car hire options with pricing, supplier ratings, included features, and rental conditions\n- Browse vehicle details including luggage capacity, passenger limits, and transmission type\n- Get direct booking links to continue your reservation with EconomyBookings.\n\nResults include trusted rental suppliers, transparent pricing, and key rental terms to help you compare options confidently before booking.",
+      "description": "EconomyBookings finds and compares rental cars anywhere in the world and hands you a direct link to book the deal you pick.\n\nAsk for a car the way you would ask a person: \"cheapest automatic at Malaga airport for a week in June\", \"7-seater in Faro under 300 euros total\", \"one-way from Venice to Verona\", \"SUV with unlimited mileage in Denver\", or \"rental car for a 23-year-old driver in Dublin\". It understands city names and IATA airport codes, one-way and round-trip rentals, specific pickup and drop-off times, and works in 17 languages.\n\nEach result shows the all-in price in your local currency and the per-day cost, the deposit and balance split, fuel policy, mileage limit, included insurance such as collision damage waiver and theft protection, the free-cancellation deadline, and the supplier's name and customer rating. Inventory is aggregated from rental companies including Avis, Hertz, Europcar, SIXT, GoldCar and many others across 200+ countries.\n\nYou can narrow results by vehicle category, transmission, supplier, specific model, or a maximum total price, and if nothing matches every filter the app tells you which constraint it relaxed instead of returning an empty list. The app searches and compares only: it never takes payment or holds a reservation. When you choose a car, it opens that exact deal on economybookings.com to complete the booking.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search rental cars worldwide, Compare prices, suppliers and rental terms",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Economy Bookings",
@@ -176869,12 +176494,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:20.701Z",
+      "detailCheckedAt": "2026-12-09T11:44:38.676Z",
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "查找并比较租车服务",
@@ -176890,12 +176515,7 @@
           "total_tokens": 1811
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:44.084Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:44.084Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f2ea69a7988191b90c874d39eb9cf9": {
       "id": "plugin_asdk_app_69f2ea69a7988191b90c874d39eb9cf9",
@@ -176908,7 +176528,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "以最优价格预订机票",
       "legacySummaryOriginal": "Book flights at best prices",
@@ -176940,7 +176560,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:22.547Z",
+      "detailCheckedAt": "2026-12-09T11:44:40.788Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "以优惠价格预订航班",
@@ -176952,12 +176572,7 @@
         "reviewedAt": "2026-12-08T15:04:59.688Z",
         "translatedAt": "2026-12-08T15:04:59.688Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:46.911Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:46.911Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f0bbcd7fe08191a8d6b83d9c752003": {
       "id": "plugin_asdk_app_69f0bbcd7fe08191a8d6b83d9c752003",
@@ -176970,14 +176585,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订机场接送和出租车",
       "legacySummaryOriginal": "Book airport transfers & taxis",
       "legacyDescriptionSource": "Search, compare, and book airport transfers, airport taxis, ride-hailing, shuttles and ski transfers across Europe, the Americas, Asia, Oceania, and Africa. With real-time access to a network of 70,000+ vetted local providers, @hoppa ensures reliable fixed-price travel tailored to every journey and budget. Trusted by the world’s leading payment networks, including Mastercard, Visa, UnionPay, and Alipay, we simplify last-mile travel for every traveller. How to use @hoppa: Ask the @hoppa app to compare routes or find the most cost-effective way to reach your destination. You can filter by vehicle type, price, or travel time to ensure your arrival is as smooth as your flight. Key Features: 1: Compare & Save: Instant access to private transfers, shared shuttles, and taxis. 2: Global Reach: Coverage in 182+ countries and 2,600+ airports. 3: Fixed Pricing: No hidden fees; know what you pay before you book. 4: Vetted Providers: 70,000+ reliable local fleets. Useful for: 1: Planning stress-free transport before you land. 2: Comparing ride-hailing vs private transfers in real-time. 3: Securing reliable transport for large groups or solo holiday travel. Conversation Starters (Try asking) “@hoppa, find a private transfer from Barcelona Airport to the City Centre.” “@hoppa, what are the cheapest shuttle options",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Search, compare, and book airport transfers, airport taxis, ride-hailing, shuttles and ski transfers across Europe, the Americas, Asia, Oceania, and Africa.\n\n@hoppa is a global mobility platform offering seamless door-to-door ground transportation across 182+ countries, 2,600+ airports, and thousands of resorts. We empower 40 million+ customers to instantly compare and book the best fares for airport transfers, private taxis, ride-hailing, and shared shuttles in one place.\n\nWith real-time access to a network of 70,000+ vetted local providers, @hoppa ensures reliable fixed-price travel tailored to every journey and budget. Trusted by the world’s leading payment networks, including Mastercard, Visa, UnionPay, and Alipay, we simplify last-mile travel for every traveller.\nHow to use @hoppa: Ask the @hoppa app to compare routes or find the most cost-effective way to reach your destination. You can filter by vehicle type, price, or travel time to ensure your arrival is as smooth as your flight.\n\nKey Features:\n1: Compare & Save: Instant access to private transfers, shared shuttles, and taxis.\n2: Global Reach: Coverage in 182+ countries and 2,600+ airports.\n3: Fixed Pricing: No hidden fees; know what you pay before you book.\n4: Vetted Providers: 70,000+ reliable local fleets.\n\nUseful for:\n1: Planning stress-free transport before you land.\n2: Comparing ride-hailing vs private transfers in real-time.\n3: Securing reliable transport for large groups or solo holiday travel.\n\nConversation Starters (Try asking)\n“@hoppa, find a private transfer from Barcelona Airport to the City Centre.”\n“@hoppa, what are the cheapest shuttle options from Malaga Airport?”\n“@hoppa, book a taxi from Heathrow to Central London for 4 people.”\n“@hoppa, show me airport transportation options in Miami airport.”",
+      "description": "Search, compare, and book airport transfers, airport taxis, ride-hailing, shuttles and ski transfers across Europe, the Americas, Asia, Oceania, and Africa.\n\n@hoppa is a global mobility platform offering seamless door-to-door ground transportation across 182+ countries, 2,600+ airports, and thousands of resorts. We empower 40 million+ customers to instantly compare and book the best fares for airport transfers, private taxis, ride-hailing, and shared shuttles in one place.\n\nWith real-time access to a network of 70,000+ vetted local providers, @hoppa ensures reliable fixed-price travel tailored to every journey and budget. Trusted by the world’s leading payment networks, including Mastercard and UnionPay, we simplify last-mile travel for every traveller.\nHow to use @hoppa: Ask the @hoppa app to compare routes or find the most cost-effective way to reach your destination. You can filter by vehicle type, price, or travel time to ensure your arrival is as smooth as your flight.\n\nKey Features:\n1: Compare & Save: Instant access to private transfers, shared shuttles, and taxis.\n2: Global Reach: Coverage in 182+ countries and 2,600+ airports & resorts.\n3: Fixed Pricing: No hidden fees; know what you pay before you book.\n4: Vetted Providers: 70,000+ reliable local fleets.\n\nUseful for:\n1: Planning stress-free transport before you land.\n2: Comparing ride-hailing vs private transfers in real-time.\n3: Securing reliable transport for large groups or solo holiday travel.\n\nConversation Starters (Try asking)\n“@hoppa, find a private transfer from Barcelona Airport to the City Centre.”\n“@hoppa, what are the cheapest shuttle options from Malaga Airport?”\n“@hoppa, book a taxi from Heathrow to Central London for 4 people.”\n“@hoppa, show me airport transportation options in Miami airport.”",
       "information": [
         {
           "label": "Developer",
@@ -176998,12 +176613,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:24.466Z",
+      "detailCheckedAt": "2026-12-09T11:44:42.878Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预约机场接送和出租车。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。1。2。182。600。3。4。70。000",
@@ -177015,12 +176630,7 @@
         "reviewedAt": "2026-12-08T15:04:59.637Z",
         "translatedAt": "2026-12-08T15:04:59.637Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:49.499Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:49.499Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694d544b38b88191b47f75df30430d8a": {
       "id": "plugin_asdk_app_694d544b38b88191b47f75df30430d8a",
@@ -177033,7 +176643,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "获取打车价格和详情",
       "legacySummaryOriginal": "Get ride price & details",
@@ -177065,7 +176675,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:26.191Z",
+      "detailCheckedAt": "2026-12-09T11:44:44.961Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "获取行程价格与详情",
@@ -177077,12 +176687,7 @@
         "reviewedAt": "2026-12-08T15:04:59.680Z",
         "translatedAt": "2026-12-08T15:04:59.680Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:52.080Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:52.080Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3a858e7cf88191bac24532dbd5619a": {
       "id": "plugin_asdk_app_6a3a858e7cf88191bac24532dbd5619a",
@@ -177095,7 +176700,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "预订旅行活动",
       "legacySummaryOriginal": "Book travel activities",
@@ -177127,7 +176732,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:27.866Z",
+      "detailCheckedAt": "2026-12-09T11:44:47.141Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订旅行活动",
@@ -177139,12 +176744,7 @@
         "reviewedAt": "2026-12-08T15:04:59.688Z",
         "translatedAt": "2026-12-08T15:04:59.688Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:54.480Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:54.480Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a5fc3e54f88191ab164622ae663861": {
       "id": "plugin_asdk_app_69a5fc3e54f88191ab164622ae663861",
@@ -177157,7 +176757,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "旅行后勤帮手",
       "legacySummaryOriginal": "Get help with travel logistic",
@@ -177190,7 +176790,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:29.560Z",
+      "detailCheckedAt": "2026-12-09T11:44:49.211Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "获取旅行安排帮助",
@@ -177202,12 +176802,7 @@
         "reviewedAt": "2026-12-08T15:04:59.800Z",
         "translatedAt": "2026-12-08T15:04:59.800Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:56.994Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:56.994Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f26a2ae6b48191b312f5c5f53ade07": {
       "id": "plugin_asdk_app_69f26a2ae6b48191b312f5c5f53ade07",
@@ -177220,7 +176815,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索和探索露营地",
       "legacySummaryOriginal": "Search and explore campsites",
@@ -177252,7 +176847,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:31.487Z",
+      "detailCheckedAt": "2026-12-09T11:44:51.278Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索并浏览露营地",
@@ -177264,12 +176859,7 @@
         "reviewedAt": "2026-12-08T15:04:59.771Z",
         "translatedAt": "2026-12-08T15:04:59.771Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:19:59.427Z",
-      "detailError": {
-        "at": "2026-11-30T09:19:59.427Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69fd7f74d13481919360da072b871129": {
       "id": "plugin_asdk_app_69fd7f74d13481919360da072b871129",
@@ -177282,14 +176872,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "购买并管理 eSIM",
       "legacySummaryOriginal": "Buy and manage eSIMs",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "eSIM Copilot helps users find mobile plans for home and abroad.  Use ChatGPT to help you create an account, buy and install eSIMs that save you money, manage plans, troubleshoot your network connect and analyse your account activity.",
+      "description": "Find mobile data plans for home and abroad, then buy, install and manage your eSIMs in one place. Compare plans by destination, create an account, place an order and follow step-by-step install instructions. Check data usage, renew or cancel plans, top up your wallet, troubleshoot your network connection and review your account spending.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Mindszi Technologies Ltd",
@@ -177309,12 +176904,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:33.279Z",
+      "detailCheckedAt": "2026-12-09T11:44:53.333Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "购买和管理 eSIM",
@@ -177326,12 +176921,7 @@
         "reviewedAt": "2026-12-08T15:04:59.627Z",
         "translatedAt": "2026-12-08T15:04:59.627Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:02.347Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:02.347Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69440c363f808191a94d338e3e9a363c": {
       "id": "plugin_asdk_app_69440c363f808191a94d338e3e9a363c",
@@ -177344,15 +176934,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索并比较邮轮",
       "legacySummaryOriginal": "Search and compare cruises",
       "legacyDescriptionSource": "Cruisebound makes it easy to search, compare, and book cruises online.\nCruisebound is an accredited travel agency that works directly with all major cruise lines. We search and compare all promotions and automatically filter onto the lowest prices. We also offer unique features like short term Hold for Free, No Deposit bookings, loyalty benefits as part of the Cruisebound Rewards program, and no booking fees.\n\nWe are backed by top-rated customer service.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Cruisebound makes it easy to search, compare, and book cruises online. \n\nCruisebound is an accredited travel agency that works directly with all major cruise lines. We search and compare all promotions and automatically filter onto the lowest prices. We also offer unique features like short term Hold for Free, No Deposit bookings, loyalty benefits as part of the Cruisebound Rewards program, and no booking fees. \n\nWe are backed by top-rated customer service.",
+      "description": "Search and compare cruises with Cruisebound, then book on cruisebound.com.\n\nCruisebound is an accredited travel agency that works directly with the major cruise lines. Ask for ocean or river cruises by destination, river, departure port, cruise line, ship, dates or length of trip. Compare sailings side by side, with the price per person for each.\n\nWhen you have picked a sailing, tell ChatGPT who is travelling and the cabin type you want. You get a link to that sailing on cruisebound.com with your details filled in. You complete the booking on cruisebound.com.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search ocean and river cruises by place, line, ship, dates and length, Compare sailings and prices per person, Get a booking link for a chosen sailing",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Cruisebound",
@@ -177372,12 +176967,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:35.097Z",
+      "detailCheckedAt": "2026-12-09T11:44:55.429Z",
       "translationAttemptRun": "47269973620:1",
       "translation": {
         "summary": "搜索并比较邮轮",
@@ -177389,12 +176984,7 @@
         "reviewedAt": "2026-11-21T18:35:04.029Z",
         "translatedAt": "2026-11-21T18:35:04.029Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:04.810Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:04.810Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T04:58:59.671Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -177412,7 +177002,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发现英国度假小屋",
       "legacySummaryOriginal": "Discover UK holiday cottages",
@@ -177444,7 +177034,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:36.774Z",
+      "detailCheckedAt": "2026-12-09T11:44:57.658Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "探索英国度假小屋",
@@ -177456,12 +177046,7 @@
         "reviewedAt": "2026-12-08T15:04:59.692Z",
         "translatedAt": "2026-12-08T15:04:59.692Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:07.215Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:07.215Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a4f50013d9481918845d1ffc2c1e21b": {
       "id": "plugin_asdk_app_6a4f50013d9481918845d1ffc2c1e21b",
@@ -177474,7 +177059,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票和巴士",
       "legacySummaryOriginal": "Find flights and buses",
@@ -177506,7 +177091,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:38.460Z",
+      "detailCheckedAt": "2026-12-09T11:44:59.717Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班与巴士",
@@ -177518,12 +177103,7 @@
         "reviewedAt": "2026-12-08T15:04:59.760Z",
         "translatedAt": "2026-12-08T15:04:59.760Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:09.821Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:09.821Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a228f4108f881919f8331ccad45c385": {
       "id": "plugin_asdk_app_6a228f4108f881919f8331ccad45c385",
@@ -177599,17 +177179,17 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找机票和假期",
       "legacySummaryOriginal": "Find flights and vacations",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Search Israir flights, vacation packages, organized tours, available travel dates, and official passenger service links. Compare returned options, prices, and booking links. Find official links for baggage, check-in, cancellations, accessibility, emergency updates, and Eilat flight programs.",
+      "description": "Israir (israir.co.il), an Israeli airline and tour operator, in real time. Search flights to and from Tel Aviv, flight-and-hotel vacation packages and guided group tours, check which dates flights run, and ask about Israir's policies and passenger services: baggage, check-in, cancellations, accessibility, the SuperFly club and Eilat subsidised flights.",
       "information": [
         {
           "label": "Developer",
-          "value": "Bazak AI Innovation Ltd",
+          "value": "Bazak AI",
           "links": []
         },
         {
@@ -177626,12 +177206,12 @@
         },
         {
           "label": "Version",
-          "value": "4.0.0",
+          "value": "4.1.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:41.905Z",
+      "detailCheckedAt": "2026-12-09T11:45:02.715Z",
       "translationAttemptRun": "38112457322:1",
       "translation": {
         "summary": "查找航班和度假产品",
@@ -177647,12 +177227,7 @@
           "total_tokens": 1656
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:12.267Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:12.267Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6972e587a38481919bf17f2f45ac81f0": {
       "id": "plugin_asdk_app_6972e587a38481919bf17f2f45ac81f0",
@@ -177665,7 +177240,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找巴士、渡轮及更多",
       "legacySummaryOriginal": "Find buses, ferries and more",
@@ -177697,7 +177272,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:43.753Z",
+      "detailCheckedAt": "2026-12-09T11:45:04.750Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找巴士、渡轮等交通方式",
@@ -177709,12 +177284,7 @@
         "reviewedAt": "2026-12-08T15:04:59.592Z",
         "translatedAt": "2026-12-08T15:04:59.592Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:14.680Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:14.680Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69781f1401008191af257cc1fdf085fa": {
       "id": "plugin_asdk_app_69781f1401008191af257cc1fdf085fa",
@@ -177727,7 +177297,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "像当地人一样规划行程",
       "legacySummaryOriginal": "Plan trips like a local",
@@ -177759,7 +177329,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:45.625Z",
+      "detailCheckedAt": "2026-12-09T11:45:06.775Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "像当地人一样规划旅行",
@@ -177771,12 +177341,7 @@
         "reviewedAt": "2026-12-08T15:04:59.736Z",
         "translatedAt": "2026-12-08T15:04:59.736Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:17.032Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:17.032Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3ce33ce0d4819199b2d26072fe0287": {
       "id": "plugin_asdk_app_6a3ce33ce0d4819199b2d26072fe0287",
@@ -177789,7 +177354,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "酒店预订助手",
       "legacySummaryOriginal": "Hotel Booking Assistant",
@@ -177821,7 +177386,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:47.776Z",
+      "detailCheckedAt": "2026-12-09T11:45:08.897Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "酒店预订助手",
@@ -177833,12 +177398,7 @@
         "reviewedAt": "2026-12-08T15:04:59.703Z",
         "translatedAt": "2026-12-08T15:04:59.703Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:19.376Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:19.376Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a434332b1cc81918d75188a90ed8348": {
       "id": "plugin_asdk_app_6a434332b1cc81918d75188a90ed8348",
@@ -177851,7 +177411,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找并比较旅行 eSIM",
       "legacySummaryOriginal": "Find and compare travel eSIMs",
@@ -177883,7 +177443,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:49.427Z",
+      "detailCheckedAt": "2026-12-09T11:45:10.939Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找并比较旅行 eSIM",
@@ -177895,12 +177455,7 @@
         "reviewedAt": "2026-12-08T15:04:59.627Z",
         "translatedAt": "2026-12-08T15:04:59.627Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:21.793Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:21.793Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695ce16201208191be7ae2d9a41411d8": {
       "id": "plugin_asdk_app_695ce16201208191be7ae2d9a41411d8",
@@ -177913,7 +177468,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找导览和活动",
       "legacySummaryOriginal": "Find tours and activities",
@@ -177946,7 +177501,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:51.091Z",
+      "detailCheckedAt": "2026-12-09T11:45:12.975Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找旅游和活动",
@@ -177958,12 +177513,7 @@
         "reviewedAt": "2026-12-08T15:04:59.705Z",
         "translatedAt": "2026-12-08T15:04:59.705Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:24.100Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:24.100Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_696356c0cddc819194a1087c44ac98df": {
       "id": "plugin_asdk_app_696356c0cddc819194a1087c44ac98df",
@@ -177976,7 +177526,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "酒店无佣金优惠，直接预订",
       "legacySummaryOriginal": "No commission deals for hotels",
@@ -178008,7 +177558,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:52.775Z",
+      "detailCheckedAt": "2026-12-09T11:45:14.964Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "酒店免佣金预订优惠",
@@ -178020,12 +177570,7 @@
         "reviewedAt": "2026-12-08T15:04:59.610Z",
         "translatedAt": "2026-12-08T15:04:59.610Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:26.545Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:26.545Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a9760e77e88191b1fb86183f095859": {
       "id": "plugin_asdk_app_69a9760e77e88191b1fb86183f095859",
@@ -178062,7 +177607,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店官方预订网站",
       "legacySummaryOriginal": "Find direct booking websites",
@@ -178094,7 +177639,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:54.455Z",
+      "detailCheckedAt": "2026-12-09T11:45:17.092Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店直订网站",
@@ -178106,12 +177651,7 @@
         "reviewedAt": "2026-12-08T15:04:59.697Z",
         "translatedAt": "2026-12-08T15:04:59.697Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:29.007Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:29.007Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695b033d7c888191a792484bc36b35ef": {
       "id": "plugin_asdk_app_695b033d7c888191a792484bc36b35ef",
@@ -178124,13 +177664,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "免费的实时旅行安全评级",
       "legacySummaryOriginal": "Free real-time travel ratings",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Get instant safety ratings for 200+ countries and major cities worldwide. Combines US State Department advisories, UK Foreign Office warnings, live conflict data (ACLED), and global news monitoring (GDELT) into one comprehensive safety score. Search any destination to see current threat levels, recent incidents, safety trends, and nearby city comparisons. All data updates in real-time from official government sources and verified news feeds—completely free with no limits.",
+      "description": "Look up destination travel advisories and follow links to their official sources. Search a country or a supported city to view available UK FCDO advice and US State Department information when the source responds. Source availability and coverage vary. Country-level advice may contain regional exceptions; a city search is not a city-specific safety assessment. Missing information is shown as unavailable. The plugin does not guarantee safety, book travel, or provide emergency assistance.",
       "information": [
         {
           "label": "Developer",
@@ -178143,13 +177683,20 @@
           "links": []
         },
         {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://travelsafety-un15.onrender.com/"
+          ]
+        },
+        {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:56.314Z",
+      "detailCheckedAt": "2026-12-09T11:45:19.113Z",
       "translationAttemptRun": "41585993185:1",
       "translation": {
         "summary": "查看官方旅行建议",
@@ -178165,12 +177712,7 @@
           "total_tokens": 1483
         }
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:31.384Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:31.384Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6945a0c33d448191bd121973efe850fa": {
       "id": "plugin_asdk_app_6945a0c33d448191bd121973efe850fa",
@@ -178183,7 +177725,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找巴士和火车票",
       "legacySummaryOriginal": "Find bus and train tickets",
@@ -178215,7 +177757,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:57.998Z",
+      "detailCheckedAt": "2026-12-09T11:45:21.143Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找巴士和火车票",
@@ -178227,12 +177769,7 @@
         "reviewedAt": "2026-12-08T15:04:59.682Z",
         "translatedAt": "2026-12-08T15:04:59.682Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:33.982Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:33.982Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69df44f6514c81918347a9fe6e8567ab": {
       "id": "plugin_asdk_app_69df44f6514c81918347a9fe6e8567ab",
@@ -178245,7 +177782,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "便宜机票",
       "legacySummaryOriginal": "Cheap Flight Ticket",
@@ -178277,7 +177814,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:16:59.734Z",
+      "detailCheckedAt": "2026-12-09T11:45:23.210Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "低价机票",
@@ -178289,12 +177826,7 @@
         "reviewedAt": "2026-12-08T15:04:59.800Z",
         "translatedAt": "2026-12-08T15:04:59.800Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:36.390Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:36.390Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695be379655c8191b45fc0747b70eae4": {
       "id": "plugin_asdk_app_695be379655c8191b45fc0747b70eae4",
@@ -178307,7 +177839,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "按时拿到签证",
       "legacySummaryOriginal": "Get Your Visa on Time",
@@ -178339,7 +177871,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:01.391Z",
+      "detailCheckedAt": "2026-12-09T11:45:25.402Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "按时取得签证",
@@ -178351,12 +177883,7 @@
         "reviewedAt": "2026-12-08T15:04:59.605Z",
         "translatedAt": "2026-12-08T15:04:59.605Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:38.743Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:38.743Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69610ef30e448191aed57cd6074249a3": {
       "id": "plugin_asdk_app_69610ef30e448191aed57cd6074249a3",
@@ -178369,7 +177896,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找到最合心意的住宿",
       "legacySummaryOriginal": "Find your exact accommodation",
@@ -178396,12 +177923,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "4.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:03.081Z",
+      "detailCheckedAt": "2026-12-09T11:45:27.452Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "精准查找合适的住宿",
@@ -178413,12 +177940,7 @@
         "reviewedAt": "2026-12-08T15:04:59.761Z",
         "translatedAt": "2026-12-08T15:04:59.761Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:41.115Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:41.115Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694332c5be2c81919d04be7cb9143a05": {
       "id": "plugin_asdk_app_694332c5be2c81919d04be7cb9143a05",
@@ -178618,7 +178140,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找旅行保险",
       "legacySummaryOriginal": "Find travel insurance",
@@ -178651,7 +178173,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:06.766Z",
+      "detailCheckedAt": "2026-12-09T11:45:29.473Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "寻找旅行保险",
@@ -178663,12 +178185,7 @@
         "reviewedAt": "2026-12-08T15:04:59.686Z",
         "translatedAt": "2026-12-08T15:04:59.686Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:43.476Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:43.476Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69987069dd688191a5aad075549baac9": {
       "id": "plugin_asdk_app_69987069dd688191a5aad075549baac9",
@@ -178681,7 +178198,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "伦敦出行全攻略",
       "legacySummaryOriginal": "Get around London",
@@ -178713,7 +178230,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:08.577Z",
+      "detailCheckedAt": "2026-12-09T11:45:31.676Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "畅行伦敦",
@@ -178725,12 +178242,7 @@
         "reviewedAt": "2026-12-08T15:04:59.612Z",
         "translatedAt": "2026-12-08T15:04:59.612Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:45.858Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:45.858Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2fd9b36ae48191ad8e816f640b773f": {
       "id": "plugin_asdk_app_6a2fd9b36ae48191ad8e816f640b773f",
@@ -178743,7 +178255,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找并预订香格里拉酒店",
       "legacySummaryOriginal": "Find & book Shangri-La hotels",
@@ -178775,7 +178287,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:10.512Z",
+      "detailCheckedAt": "2026-12-09T11:45:33.732Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找并预订香格里拉酒店",
@@ -178787,12 +178299,7 @@
         "reviewedAt": "2026-12-08T15:04:59.666Z",
         "translatedAt": "2026-12-08T15:04:59.666Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:48.856Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:48.856Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c018134d508191b3a46476b0440d51": {
       "id": "plugin_asdk_app_69c018134d508191b3a46476b0440d51",
@@ -178805,13 +178312,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "管理你的短租",
       "legacySummaryOriginal": "Manage your short term rental",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Nowistay helps vacation rental hosts manage daily operations in ChatGPT. Check bookings, availability, prices, guest records and messages, tasks, welcome guides, and private property knowledge for eligible Nowistay properties, then make approved updates without switching tools.",
+      "description": "Nowistay helps vacation rental hosts manage daily operations in ChatGPT. Check bookings, availability, prices, guest records and messages, guest reviews, tasks, welcome guides, and private property knowledge for eligible Nowistay properties, then make approved updates without switching tools.",
       "information": [
         {
           "label": "Developer",
@@ -178832,12 +178339,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "3.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:12.337Z",
+      "detailCheckedAt": "2026-12-09T11:45:35.776Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "管理短租房源",
@@ -178849,12 +178356,7 @@
         "reviewedAt": "2026-12-08T15:04:59.755Z",
         "translatedAt": "2026-12-08T15:04:59.755Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:52.017Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:52.017Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2fd8c910708191a05e3e6979fb94bc": {
       "id": "plugin_asdk_app_6a2fd8c910708191a05e3e6979fb94bc",
@@ -178867,7 +178369,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找酒店、机票、租车",
       "legacySummaryOriginal": "Find hotels, flights, cars",
@@ -178899,7 +178401,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:14.156Z",
+      "detailCheckedAt": "2026-12-09T11:45:37.833Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找酒店、航班和汽车",
@@ -178911,12 +178413,7 @@
         "reviewedAt": "2026-12-08T15:04:59.777Z",
         "translatedAt": "2026-12-08T15:04:59.777Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:54.470Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:54.470Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a200e742bb48191bf0d78b73f6ca4e9": {
       "id": "plugin_asdk_app_6a200e742bb48191bf0d78b73f6ca4e9",
@@ -178929,7 +178426,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索欧洲度假屋",
       "legacySummaryOriginal": "Search holiday homes in Europe",
@@ -178961,7 +178458,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:15.831Z",
+      "detailCheckedAt": "2026-12-09T11:45:39.850Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索欧洲度假屋",
@@ -178973,12 +178470,7 @@
         "reviewedAt": "2026-12-08T15:04:59.651Z",
         "translatedAt": "2026-12-08T15:04:59.651Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:57.068Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:57.068Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f076da6cb881918619a90d11852785": {
       "id": "plugin_asdk_app_69f076da6cb881918619a90d11852785",
@@ -178991,15 +178483,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "比较旅行保险",
       "legacySummaryOriginal": "Compare travel insurance",
       "legacyDescriptionSource": "HelloSafe Travel Insurance Comparator helps you find and compare travel insurance plans from licensed providers, directly within your ChatGPT conversation.\nEnter your destination, travel dates, and traveler details to receive personalized quotes with coverage information displayed side by side.\nThe app supports multiple countries, languages, and currencies, making it easy to compare options wherever you are traveling from.\nWhether you need medical coverage, Schengen visa-compliant insurance, trip cancellation protection, or annual multi-trip plans, HelloSafe helps you quickly identify suitable options.\nYou can then continue on the HelloSafe website to view full details, refine your selection, and complete your purchase.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "HelloSafe Travel Insurance Comparator helps you find and compare travel insurance plans from licensed providers, directly within your ChatGPT conversation.\nEnter your destination, travel dates, and traveler details to receive personalized quotes with coverage information displayed side by side.\nThe app supports multiple countries, languages, and currencies, making it easy to compare options wherever you are traveling from.\nWhether you need medical coverage, Schengen visa-compliant insurance, trip cancellation protection, or annual multi-trip plans, HelloSafe helps you quickly identify suitable options.\nYou can then continue on the HelloSafe website to view full details, refine your selection, and complete your purchase.",
+      "description": "HelloSafe compares 70+ travel insurance plans from 20+ licensed insurers, directly within your ChatGPT conversation.\n\nShare your destination, travel dates and the travellers' ages: you get personalised quotes, the guarantees side by side, and the offer HelloSafe recommends for this trip, with the reasons why.\n\nCounting on your credit card's travel insurance? Ask \"What does my Visa Premier cover?\": HelloSafe reads your card's actual terms across 490+ bank cards, shows what it does not cover or covers too little, and suggests insurance that fills exactly those gaps.\n\nMedical cover, Schengen visa insurance, cancellation-only or annual multi-trip cover: the app covers every destination country and adapts to your language and currency.\n\nYou then complete your purchase on the HelloSafe website.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Compare travel insurance quotes from licensed insurers, Recommend the best-fit policy for a trip, with reasons, Check what a credit card's travel insurance covers, Spot gaps in credit card travel cover and fill them, Find Schengen visa-compliant insurance, Compare medical, cancellation, and annual multi-trip cover",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "HelloSafe",
@@ -179019,12 +178516,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "2.3.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:17.469Z",
+      "detailCheckedAt": "2026-12-09T11:45:41.877Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "比较旅行保险",
@@ -179036,12 +178533,7 @@
         "reviewedAt": "2026-12-08T15:04:59.717Z",
         "translatedAt": "2026-12-08T15:04:59.717Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:20:59.536Z",
-      "detailError": {
-        "at": "2026-11-30T09:20:59.536Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69849432c7e88191b025ef564c8cb4bf": {
       "id": "plugin_asdk_app_69849432c7e88191b025ef564c8cb4bf",
@@ -179054,7 +178546,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发现旅行体验",
       "legacySummaryOriginal": "Discover travel experiences",
@@ -179087,7 +178579,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:19.409Z",
+      "detailCheckedAt": "2026-12-09T11:45:43.899Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "发现旅行体验",
@@ -179099,12 +178591,7 @@
         "reviewedAt": "2026-12-08T15:04:59.716Z",
         "translatedAt": "2026-12-08T15:04:59.716Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:02.004Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:02.004Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0af108ffd08191ad1543ad0945e10b": {
       "id": "plugin_asdk_app_6a0af108ffd08191ad1543ad0945e10b",
@@ -179117,7 +178604,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "AI 让机票预订更轻松",
       "legacySummaryOriginal": "AI Flight Booking Made Easy",
@@ -179149,7 +178636,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:23.118Z",
+      "detailCheckedAt": "2026-12-09T11:45:45.915Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "轻松预订 AI 航班",
@@ -179161,12 +178648,7 @@
         "reviewedAt": "2026-12-08T15:04:59.716Z",
         "translatedAt": "2026-12-08T15:04:59.716Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:04.670Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:04.670Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a4e564b06508191a9f03ec6bcd7b49a": {
       "id": "plugin_asdk_app_6a4e564b06508191a9f03ec6bcd7b49a",
@@ -179179,7 +178661,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "管理海滩日预订",
       "legacySummaryOriginal": "Manage beach day bookings",
@@ -179206,12 +178688,12 @@
         },
         {
           "label": "Version",
-          "value": "1.1.0",
+          "value": "1.1.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:24.964Z",
+      "detailCheckedAt": "2026-12-09T11:45:47.922Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "管理海滩一日游预订",
@@ -179223,12 +178705,7 @@
         "reviewedAt": "2026-12-08T15:04:59.759Z",
         "translatedAt": "2026-12-08T15:04:59.759Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:07.757Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:07.757Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694405167c1c8191bf5f785c92c27df9": {
       "id": "plugin_asdk_app_694405167c1c8191bf5f785c92c27df9",
@@ -179241,7 +178718,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "搜索酒店并直接预订住宿",
       "legacySummaryOriginal": "Search hotels & book stays",
@@ -179274,7 +178751,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:26.632Z",
+      "detailCheckedAt": "2026-12-09T11:45:49.909Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索酒店并预订住宿",
@@ -179286,12 +178763,7 @@
         "reviewedAt": "2026-12-08T15:04:59.637Z",
         "translatedAt": "2026-12-08T15:04:59.637Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:10.182Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:10.182Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c1338cff18819180f063482095ef31": {
       "id": "plugin_asdk_app_69c1338cff18819180f063482095ef31",
@@ -179304,7 +178776,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在对话中搜索航班",
       "legacySummaryOriginal": "Search flights in chat",
@@ -179336,7 +178808,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:28.332Z",
+      "detailCheckedAt": "2026-12-09T11:45:51.925Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "在聊天中搜索航班",
@@ -179348,12 +178820,7 @@
         "reviewedAt": "2026-12-08T15:04:59.806Z",
         "translatedAt": "2026-12-08T15:04:59.806Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:12.612Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:12.612Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a957610170819189c91507fa3ed4b7": {
       "id": "plugin_asdk_app_69a957610170819189c91507fa3ed4b7",
@@ -179366,7 +178833,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "开 FINN 就对了",
       "legacySummaryOriginal": "Just drive FINN",
@@ -179398,7 +178865,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:29.985Z",
+      "detailCheckedAt": "2026-12-09T11:45:53.975Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "轻松驾驶 FINN",
@@ -179410,12 +178877,7 @@
         "reviewedAt": "2026-12-08T15:04:59.706Z",
         "translatedAt": "2026-12-08T15:04:59.706Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:14.962Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:14.962Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69ea47b12e148191b170d295c4f98ba4": {
       "id": "plugin_asdk_app_69ea47b12e148191b170d295c4f98ba4",
@@ -179428,7 +178890,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "比较并预订渡轮票",
       "legacySummaryOriginal": "Compare and book ferry tickets",
@@ -179461,7 +178923,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:31.974Z",
+      "detailCheckedAt": "2026-12-09T11:45:56.045Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "比较并预订渡轮票",
@@ -179473,12 +178935,7 @@
         "reviewedAt": "2026-12-08T15:04:59.697Z",
         "translatedAt": "2026-12-08T15:04:59.697Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:17.291Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:17.291Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_698f3719bfa48191b7a7a4aa8c1bbab3": {
       "id": "plugin_asdk_app_698f3719bfa48191b7a7a4aa8c1bbab3",
@@ -179491,7 +178948,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "规划并预订地道旅行",
       "legacySummaryOriginal": "Plan and book authentic trips",
@@ -179523,7 +178980,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:33.702Z",
+      "detailCheckedAt": "2026-12-09T11:45:58.069Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划并预订地道旅行",
@@ -179535,12 +178992,7 @@
         "reviewedAt": "2026-12-08T15:04:59.808Z",
         "translatedAt": "2026-12-08T15:04:59.808Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:20.245Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:20.245Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a033a6b479881919607ad7932d4816d": {
       "id": "plugin_asdk_app_6a033a6b479881919607ad7932d4816d",
@@ -179616,7 +179068,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找营地住宿",
       "legacySummaryOriginal": "Find campground stays",
@@ -179648,7 +179100,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:37.072Z",
+      "detailCheckedAt": "2026-12-09T11:46:00.094Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找露营地住宿",
@@ -179660,12 +179112,7 @@
         "reviewedAt": "2026-12-08T15:04:59.776Z",
         "translatedAt": "2026-12-08T15:04:59.776Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:22.693Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:22.693Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a50a1b40c6081919f4fe2da37db0f70": {
       "id": "plugin_asdk_app_6a50a1b40c6081919f4fe2da37db0f70",
@@ -179678,7 +179125,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "餐饮与即兴预订",
       "legacySummaryOriginal": "Dining & Spontaneous Bookings",
@@ -179710,7 +179157,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:38.773Z",
+      "detailCheckedAt": "2026-12-09T11:46:02.087Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "餐饮与即时预订",
@@ -179722,12 +179169,7 @@
         "reviewedAt": "2026-12-08T15:04:59.631Z",
         "translatedAt": "2026-12-08T15:04:59.631Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:29.311Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:29.311Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69e216be26608191960a26af7e9f320d": {
       "id": "plugin_asdk_app_69e216be26608191960a26af7e9f320d",
@@ -179740,7 +179182,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "酒店官方价格与促销",
       "legacySummaryOriginal": "Direct hotel rates & promos",
@@ -179765,7 +179207,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:40.770Z",
+      "detailCheckedAt": "2026-12-09T11:46:04.071Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "酒店直订价格与优惠",
@@ -179777,12 +179219,7 @@
         "reviewedAt": "2026-12-08T15:04:59.697Z",
         "translatedAt": "2026-12-08T15:04:59.697Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:31.767Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:31.767Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f9ff092e488191add3e7259caa51de": {
       "id": "plugin_asdk_app_69f9ff092e488191add3e7259caa51de",
@@ -179795,7 +179232,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "常旅客问答",
       "legacySummaryOriginal": "frequent flyer answers",
@@ -179827,7 +179264,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:42.427Z",
+      "detailCheckedAt": "2026-12-09T11:46:06.093Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "常旅客问题解答",
@@ -179839,12 +179276,7 @@
         "reviewedAt": "2026-12-08T15:04:59.749Z",
         "translatedAt": "2026-12-08T15:04:59.749Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:34.232Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:34.232Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f750c8f36481918f2927d6dc93c30a": {
       "id": "plugin_asdk_app_69f750c8f36481918f2927d6dc93c30a",
@@ -179857,7 +179289,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找旅行 eSIM 套餐",
       "legacySummaryOriginal": "Find travel eSIM plans",
@@ -179890,7 +179322,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:44.100Z",
+      "detailCheckedAt": "2026-12-09T11:46:08.093Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找旅行 eSIM 套餐",
@@ -179902,12 +179334,7 @@
         "reviewedAt": "2026-12-08T15:04:59.666Z",
         "translatedAt": "2026-12-08T15:04:59.666Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:37.152Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:37.152Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69e9c67943c08191a37c464b803ebdbe": {
       "id": "plugin_asdk_app_69e9c67943c08191a37c464b803ebdbe",
@@ -179920,14 +179347,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "探索美国国家公园",
       "legacySummaryOriginal": "Explore US national parks",
       "legacyDescriptionSource": "TrailVerse brings national parks exploration into ChatGPT.\nLive data for 470+ U.S. national parks, monuments, and historic sites — plus day-by-day trip planning. Tell Trailie you’re a beginner with kids visiting Zion in July, and it can build a pace-matched itinerary using live NPS alerts and weather, with hike limits and family-friendly pacing when you ask. Always confirm safety-critical details on NPS.gov before you go.\n\nFive focused capabilities:\n• Plan a trip — Constraint-aware day-by-day itineraries (dates, hike difficulty/distance, pace). Revise the plan in the same chat. Best for NPS parks; also useful for broader U.S. trip ideas.\n\n• Park details — Live weather, alerts, entrance fees, and top activities for NPS sites.\n\n• Compare parks — Side-by-side 2–4 NPS parks with clear highlights.\n\n• Search parks — Find NPS sites by state, activity, or name across the full catalog.\n• Find events — Upcoming ranger programs, guided tours, and park-hosted events.\n\nRead tools use the National Park Service API and live weather. Campground and permit inventory are not guaranteed live — confirm on Recreation.gov or NPS before booking. Free to use in ChatGPT. For saved trips, PDF export, and full Trailie history, continue at nationalparksexplorerusa.com/plan-ai.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "TrailVerse brings national parks exploration into ChatGPT.\n\nLive data for 470+ U.S. national parks, monuments, and historic sites — plus day-by-day trip planning. Tell Trailie you’re a beginner with kids visiting Zion in July, and it can build a pace-matched itinerary using live NPS alerts and weather, with hike limits and family-friendly pacing when you ask. Always confirm safety-critical details on NPS.gov before you go.\n\nFive focused capabilities:\n\n• Plan a trip — Constraint-aware day-by-day itineraries (dates, hike difficulty/distance, pace). Revise the plan in the same chat. Best for NPS parks; also useful for broader U.S. trip ideas.\n\n• Park details — Live weather, alerts, entrance fees, and top activities for NPS sites.\n\n• Compare parks — Side-by-side 2–4 NPS parks with clear highlights.\n\n• Search parks — Find NPS sites by state, activity, or name across the full catalog.\n\n• Find events — Upcoming ranger programs, guided tours, and park-hosted events.\n\nRead tools use the National Park Service API and live weather. Campground and permit inventory are not guaranteed live — confirm on Recreation.gov or NPS before booking. Free to use in ChatGPT. For saved trips, PDF export, and full Trailie history, continue at nationalparksexplorerusa.com/plan-ai.",
+      "description": "TrailVerse brings U.S. national park exploration into ChatGPT.\n\nExplore national parks, monuments, and historic sites with park information, weather, and National Park Service alerts. Ask Trailie to plan a relaxed weekend, a family trip, or a day-by-day U.S. itinerary shaped around destinations, trip length, walking preferences, and pace. You can ask to revise the trip in the same conversation.\n\nFive capabilities:\n\n• Plan a trip — Build or revise a day-by-day itinerary with traveler preferences and practical pacing.\n• Park details — Look up NPS alerts, weather, entrance fees, and activities.\n• Compare parks — Compare two to four U.S. national parks.\n• Search parks — Find NPS destinations by name, state, or activity.\n• Find events — Discover park events and ranger-led programs where data is available.\n\nConditions, closures, shuttle schedules, permits, and prices may change. Verify time-sensitive details with official sources before traveling. TrailVerse does not book lodging, campsites, permits, or tickets, and does not guarantee availability.\n\nTo manage saved trips and use the full planning workspace, visit https://www.nationalparksexplorerusa.com/plan-ai.",
       "information": [
         {
           "label": "Developer",
@@ -179948,12 +179375,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:45.796Z",
+      "detailCheckedAt": "2026-12-09T11:46:10.116Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "探索美国国家公园",
@@ -179965,12 +179392,7 @@
         "reviewedAt": "2026-12-08T15:04:59.798Z",
         "translatedAt": "2026-12-08T15:04:59.798Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:39.526Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:39.526Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a55316d0c488191abdc21d086fdddb0": {
       "id": "plugin_asdk_app_6a55316d0c488191abdc21d086fdddb0",
@@ -179983,7 +179405,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "全球 184,900 个游泳胜地",
       "legacySummaryOriginal": "184,900 swim spots worldwide",
@@ -180015,7 +179437,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:47.511Z",
+      "detailCheckedAt": "2026-12-09T11:46:12.122Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "全球 184,900 个游泳地点",
@@ -180027,12 +179449,7 @@
         "reviewedAt": "2026-12-08T15:04:59.605Z",
         "translatedAt": "2026-12-08T15:04:59.605Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:42.020Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:42.020Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69ef573311908191975c1bfb3baa12fc": {
       "id": "plugin_asdk_app_69ef573311908191975c1bfb3baa12fc",
@@ -180045,7 +179462,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查询航班详情和动态",
       "legacySummaryOriginal": "Find flight details and status",
@@ -180077,7 +179494,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:49.174Z",
+      "detailCheckedAt": "2026-12-09T11:46:14.169Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找航班详情和状态",
@@ -180089,12 +179506,7 @@
         "reviewedAt": "2026-12-08T15:04:59.588Z",
         "translatedAt": "2026-12-08T15:04:59.588Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:44.533Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:44.533Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2f175866808191a86932c78e6cc8b3": {
       "id": "plugin_asdk_app_6a2f175866808191a86932c78e6cc8b3",
@@ -180107,7 +179519,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "规划、预订并管理旅行",
       "legacySummaryOriginal": "Plan, book, and manage travel.",
@@ -180139,7 +179551,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:50.962Z",
+      "detailCheckedAt": "2026-12-09T11:46:16.130Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划、预订和管理旅行",
@@ -180151,12 +179563,7 @@
         "reviewedAt": "2026-12-08T15:04:59.653Z",
         "translatedAt": "2026-12-08T15:04:59.653Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:47.251Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:47.251Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69e45ac95a488191a97fe25f2f0dc612": {
       "id": "plugin_asdk_app_69e45ac95a488191a97fe25f2f0dc612",
@@ -180169,7 +179576,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找露营地和房车营地",
       "legacySummaryOriginal": "Find Campgrounds & RV Parks",
@@ -180201,7 +179608,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:53.401Z",
+      "detailCheckedAt": "2026-12-09T11:46:18.626Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找露营地与房车营地",
@@ -180213,12 +179620,7 @@
         "reviewedAt": "2026-12-08T15:04:59.758Z",
         "translatedAt": "2026-12-08T15:04:59.758Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:49.732Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:49.732Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0611ef7c2881919dfce58a0ef83726": {
       "id": "plugin_asdk_app_6a0611ef7c2881919dfce58a0ef83726",
@@ -180231,7 +179633,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "选购度假村住宿",
       "legacySummaryOriginal": "Shop resort stays",
@@ -180263,7 +179665,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:55.142Z",
+      "detailCheckedAt": "2026-12-09T11:46:20.852Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "预订度假村住宿",
@@ -180275,12 +179677,7 @@
         "reviewedAt": "2026-12-08T15:04:59.704Z",
         "translatedAt": "2026-12-08T15:04:59.704Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:52.341Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:52.341Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699e258094bc819189e7028faa25de9f": {
       "id": "plugin_asdk_app_699e258094bc819189e7028faa25de9f",
@@ -180293,7 +179690,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "获取旅行保险报价",
       "legacySummaryOriginal": "Get Travel Insurance Quotes",
@@ -180325,7 +179722,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:17:56.812Z",
+      "detailCheckedAt": "2026-12-09T11:46:22.964Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "获取旅行保险报价",
@@ -180337,12 +179734,7 @@
         "reviewedAt": "2026-12-08T15:04:59.806Z",
         "translatedAt": "2026-12-08T15:04:59.806Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-01T09:21:54.780Z",
-      "detailError": {
-        "at": "2026-11-30T09:21:54.780Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a57f46306a08191b1a5b9a21b88d989": {
       "id": "plugin_asdk_app_6a57f46306a08191b1a5b9a21b88d989",
@@ -555710,9 +555102,9 @@
     "runId": "48279317173",
     "runAttempt": "1",
     "startedAt": "2026-12-09T10:17:24.168Z",
-    "updatedAt": "2026-12-09T11:41:17.016Z",
+    "updatedAt": "2026-12-09T11:46:22.964Z",
     "mode": "incremental",
-    "detailRequests": 2183,
+    "detailRequests": 2314,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
@@ -555723,11 +555115,11 @@
     "stats": {
       "total": 6258,
       "details": 6258,
-      "translated": 3567,
+      "translated": 3553,
       "missing": 16,
       "removed": 1443,
-      "pendingDetails": 1501,
-      "pendingTranslations": 2691
+      "pendingDetails": 1370,
+      "pendingTranslations": 2705
     }
   }
 }
