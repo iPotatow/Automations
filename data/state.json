@@ -68534,7 +68534,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "WordPress MCP 服务器",
       "legacySummaryOriginal": "Securely manage your WordPress",
@@ -68567,7 +68567,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:43.151Z",
+      "detailCheckedAt": "2026-12-09T10:45:05.976Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "安全管理你的 WordPress",
@@ -68579,12 +68579,7 @@
         "reviewedAt": "2026-12-08T15:04:59.746Z",
         "translatedAt": "2026-12-08T15:04:59.746Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:44.256Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:44.256Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a4252575f388191b53f59b232cd07be": {
       "id": "plugin_asdk_app_6a4252575f388191b53f59b232cd07be",
@@ -68597,15 +68592,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Facebook 广告分析",
       "legacySummaryOriginal": "Analyze Meta ads",
       "legacyDescriptionSource": "Windsor.ai Facebook Ads helps marketers analyze live Facebook Ads and Meta Ads performance in ChatGPT. Users can discover connected ad accounts, inspect valid fields and attribution options, query campaign, ad set, and ad metrics, connect the Facebook connector, and safely run supported Meta Ads actions such as creating, pausing, enabling, or changing budgets after confirmation.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Windsor.ai Facebook Ads helps marketers analyze live Facebook Ads and Meta Ads performance in ChatGPT. Users can discover connected ad accounts, inspect valid fields and attribution options, query campaign, ad set, and ad metrics, connect the Facebook connector, and safely run supported Meta Ads actions such as creating, pausing, enabling, or changing budgets after confirmation.",
+      "description": "Windsor.ai Facebook Ads connects your Meta Ads (Facebook and Instagram Ads) data to your AI assistant, so you can analyze performance and manage campaigns in plain English. Query campaign, ad set, and ad metrics (spend, impressions, reach, frequency, clicks, CTR, CPC, CPM, leads, cost per lead, purchases, ROAS, and conversions). It can also create campaigns, ad sets, and image or video ads, edit ads and targeting, pause or enable them, set budgets, and boost an organic post.\n\nReporting examples:\n- Compare spend, ROAS, and conversions by campaign for the last 30 days\n- See which campaigns, ad sets and ads are running, with their status, budget and objective\n- See why Meta rejected an ad, with each policy it broke and the reason\n- Check an ad account's change history: what changed, who changed it and when\n- Track purchases, purchase value, add to carts, landing page views and conversations started from Click-to-Message ads\n- Show leads and cost per lead by campaign, ad set and ad\n- Track CPM, CPC, CTR, reach and frequency by campaign or by day\n- Find the campaigns, ad sets and ads that spend the most without converting\n- Compare Facebook and Instagram ad performance, and placements such as Feed, Stories and Reels, by campaign, ad set, ad and date range\n\nChanges it can make:\n- Create a campaign, its ad sets and its ads from a brief, including Click-to-Message ads for Messenger or Instagram and the welcome message they open with\n- Change an ad set's targeting, bid, optimization goal and end date\n- Pause or enable campaigns, ad sets and ads\n- Edit an ad's text, headline, link, image, call-to-action button and URL tags\n- Upload images from the chat to the ad account for use in ads\n- Set daily or lifetime budgets on campaigns and ad sets, and a campaign spending limit\n- Duplicate an ad set, with or without its ads\n- Create video ads from a video link, or turn an existing Instagram Reel or video into an ad\n- Search interests, behaviors, job titles and locations, create website custom audiences from your Meta pixel and lookalike audiences, and use them in an ad set's targeting\n- Boost an existing Facebook or Instagram post\n- Create an Instant Form (lead form) for lead ads, and archive forms you no longer use\n- Archive or permanently delete campaigns, ad sets and ads you no longer need\n\nCommon workflows:\n- Find your worst-performing campaign and pause it\n- Turn your best Instagram Reel into a new ad, created paused\n- Build a Meta Ads campaign from a brief and review it before it spends\n- Create a lead form and use it in a new lead ad\n\nNew campaigns, ad sets, ads, boosted posts and duplicated ad sets are created paused, so nothing spends until you turn them on.\n\nNot included: designing ad images or videos, and organic Facebook Page posts.\n\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Analyze Meta Ads and Facebook Ads spend, impressions, clicks, conversions, CPA and ROAS, Compare Facebook and Instagram ad performance by campaign, ad set, ad and date range, Inspect Meta Ads reporting fields and attribution options, Create, pause, enable, archive or delete Meta Ads campaigns, ad sets and ads, and duplicate ad sets, Set Meta Ads budgets and spending limits and boost organic posts, Edit Meta Ads ad text, links, images, targeting and bids, Create Meta Instant Forms (lead forms) for lead ads, Create Meta video ads, or turn an existing Instagram Reel or video into an ad, Upload images from the chat to a Meta Ads ad account for use in ads",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Windsor.ai",
@@ -68625,12 +68625,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.0.12",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:44.919Z",
+      "detailCheckedAt": "2026-12-09T10:45:08.366Z",
       "translationAttemptRun": "44035784975:1",
       "translation": {
         "summary": "管理并分析Meta广告",
@@ -68646,12 +68646,7 @@
           "total_tokens": 1522
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:46.644Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:46.644Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a6b2a7035c08191914a7c6ead20af80": {
       "id": "plugin_asdk_app_6a6b2a7035c08191914a7c6ead20af80",
@@ -68664,7 +68659,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "邮件营销",
       "legacySummaryOriginal": "Manage email marketing",
@@ -68696,7 +68691,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:46.700Z",
+      "detailCheckedAt": "2026-12-09T10:45:10.551Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理电子邮件营销",
@@ -68708,12 +68703,7 @@
         "reviewedAt": "2026-12-08T15:04:59.648Z",
         "translatedAt": "2026-12-08T15:04:59.648Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:49.033Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:49.033Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a468a78894081919919e148c11638cf": {
       "id": "plugin_asdk_app_6a468a78894081919919e148c11638cf",
@@ -68726,15 +68716,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找联系方式",
       "legacySummaryOriginal": "Reach the right decision-maker",
       "legacyDescriptionSource": "Connect RocketReach so you can find and verify professional contact data from a single conversation. Search across 700M+ professionals worldwide to surface key decision makers, then look them up to reveal verified emails, phone numbers, and social profiles. Enrich contacts and companies with details like funding, headcount, growth, and tech stack, and build targeted lists for sales, marketing, and recruiting, all without leaving the chat.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Connect RocketReach so you can find and verify professional contact data from a single conversation. Search across 700M+ professionals worldwide to surface key decision makers, then look them up to reveal verified emails, phone numbers, and social profiles. Enrich contacts and companies with details like funding, headcount, growth, and tech stack, and build targeted lists for sales, marketing, and recruiting, all without leaving the chat.",
+      "description": "Find verified work emails, phone numbers and company data without leaving the conversation. RocketReach searches 700M+ professional profiles and 60M companies powering sales prospecting, lead generation, recruiting, enrichment, and research.\n\nUse it to:\n- Find the right person at a company and get their email address and phone number\n- Build prospect and lead lists by title, seniority, department, location, skills, years of experience, and company size, revenue and industry\n- Find companies that match your ideal customer profile by industry, headcount, revenue, funding, growth, location and tech stack\n- Prospect on signals: companies hiring for specific roles, company news such as funding, people who recently changed jobs or were promoted, and buyer intent (intent depth depends on your plan)\n- Enrich an existing list from LinkedIn URLs, names and employers, email addresses or NPI numbers\n- Source candidates for recruiting by title, skills, experience, education and location\n- Get company profiles with description, industry, employee count, revenue, founded year, tech stack and social links\n- Check whether an email address is verified and can receive mail",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "RocketReach",
@@ -68754,12 +68749,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "0.3.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:48.417Z",
+      "detailCheckedAt": "2026-12-09T10:45:12.978Z",
       "translationAttemptRun": "41778881938:1",
       "translation": {
         "summary": "验证的电子邮件和电话",
@@ -68775,12 +68770,7 @@
           "total_tokens": 1495
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:51.337Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:51.337Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a67827c2ec481919f58308e03e3fb03": {
       "id": "plugin_asdk_app_6a67827c2ec481919f58308e03e3fb03",
@@ -68793,7 +68783,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "音乐数据分析",
       "legacySummaryOriginal": "Music performance analytics",
@@ -68826,7 +68816,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:50.424Z",
+      "detailCheckedAt": "2026-12-09T10:45:15.258Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "音乐表现分析",
@@ -68838,12 +68828,7 @@
         "reviewedAt": "2026-12-08T15:04:59.668Z",
         "translatedAt": "2026-12-08T15:04:59.668Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:53.652Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:53.652Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d": {
       "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
@@ -68987,7 +68972,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "邮件营销",
       "legacySummaryOriginal": "Create marketing campaigns",
@@ -69020,7 +69005,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:54.603Z",
+      "detailCheckedAt": "2026-12-09T10:45:17.427Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "创建营销活动",
@@ -69032,12 +69017,7 @@
         "reviewedAt": "2026-12-08T15:04:59.642Z",
         "translatedAt": "2026-12-08T15:04:59.642Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:07:58.422Z",
-      "detailError": {
-        "at": "2026-11-29T09:07:58.422Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0c111db3e081918e05f333267f98ef": {
       "id": "plugin_asdk_app_6a0c111db3e081918e05f333267f98ef",
@@ -69050,7 +69030,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "陌生邮件外联",
       "legacySummaryOriginal": "Find leads Instantly",
@@ -69083,7 +69063,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:56.252Z",
+      "detailCheckedAt": "2026-12-09T10:45:19.606Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "即时寻找潜在客户",
@@ -69095,12 +69075,7 @@
         "reviewedAt": "2026-12-08T15:04:59.723Z",
         "translatedAt": "2026-12-08T15:04:59.723Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:00.846Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:00.846Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89": {
       "id": "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
@@ -69113,18 +69088,23 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "CRM",
       "legacySummaryOriginal": "Manage your CRM with ChatGPT",
       "legacyDescriptionSource": "Attio connects ChatGPT directly to your CRM workspace, letting you manage customer relationships through natural conversation.\nSearch and filter contacts, companies, and deals with flexible queries. Create, update, and organize records without switching between screens. Add notes, manage tasks, and track your sales pipeline—all through simple requests.\n\nKey capabilities:\n  * Search records using powerful filters (find companies by size, industry, last contact date)\n  * Create and update people, companies, and deal records\n  * Manage notes attached to any record\n  * Track and complete tasks\n  * Navigate lists and organize your data\n\nWhether you're preparing for a meeting, updating deal stages, or researching prospects, Attio brings your CRM data into your conversation — no manual data entry required.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Attio connects ChatGPT directly to your CRM workspace, letting you manage customer relationships through natural conversation. \n\nSearch and filter contacts, companies, and deals with flexible queries. Create, update, and organize records without switching between screens. Add notes, manage tasks, and track your sales pipeline—all through simple requests. \n\nKey capabilities: \n- Search records using powerful filters (find companies by size, industry, last contact date) \n- Create and update people, companies, and deal records \n- Manage notes attached to any record \n- Track and complete tasks \n- Navigate lists and organize your data \n\nWhether you're preparing for a meeting, updating deal stages, or researching prospects, Attio brings your CRM data into your conversation — no manual data entry required.",
+      "description": "Attio is the CRM for agentic revenue. Access your revenue context and run sales directly from ChatGPT, working with live data to keep your pipeline moving.\n\nThe Attio plugin comes with pre-built sales skills for your key workflows like meeting prep, forecasting, pipeline review, and follow-ups.\n\n- Start in the sidebar to browse open tasks, today’s meetings, and starter prompts\n- Run the end-of-day skill to check your pipeline, update deals, and action next steps\n- Bring any company or person into the chat with @ mentions so the chat is up to speed",
       "information": [
         {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
           "label": "Developer",
-          "value": "Attio Ltd",
+          "value": "Attio",
           "links": []
         },
         {
@@ -69141,12 +69121,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.27",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:57.909Z",
+      "detailCheckedAt": "2026-12-09T10:45:21.769Z",
       "translationAttemptRun": "47490048652:1",
       "translation": {
         "summary": "构建销售管道，增长客户账户",
@@ -69162,12 +69142,7 @@
           "total_tokens": 1803
         }
       },
-      "detailFailures": 13,
-      "detailNextAttemptAt": "2026-11-18T08:17:04.349Z",
-      "detailError": {
-        "at": "2026-11-17T08:17:04.349Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-19T06:32:36.058Z",
       "translationError": {
         "at": "2026-12-05T06:57:50.465Z",
@@ -69186,14 +69161,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "销售 CRM",
       "legacySummaryOriginal": "Close CRM for ChatGPT",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Close stores every call, email, SMS, and meeting your team touches, not just contact records. Connect it to ChatGPT and your conversation history becomes something you can actually work from.\n\nAsk ChatGPT to catch you up on a deal, summarize recent calls, draft follow-ups, update records, or build outreach workflows without bouncing between tools. Close is built around communication. Calls, emails, SMS, and meetings are all logged and searchable, giving ChatGPT far more context than traditional CRMs built mostly for record-keeping.\n\nClose also includes Chloe, a built-in AI sales teammate embedded directly into your workflows. Together, ChatGPT and Chloe help teams stay on top of follow-up, prioritize outreach, and keep deals moving.",
+      "description": "Close brings your leads, contacts, deals, calls, emails, SMS, and meetings together in one CRM. Connect Close to ChatGPT to work with your sales data and conversation history.\n\nAsk ChatGPT to catch you up on a deal, summarize recent calls, prepare for a meeting, draft follow-ups, update records, or create outreach workflows. With your team's conversations and CRM data as context, ChatGPT can help you prioritize follow-up and keep deals moving.\n\nClose also includes AI agents that can handle any task in Close, including sending texts and emails and making phone calls. Use ChatGPT to manage agent instructions, observe their activity, and evaluate their performance.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search and analyze CRM data, Update leads, contacts, and deals, Draft or send email & SMS, Manage and evaluate AI agents",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Elastic, Inc.",
@@ -69213,12 +69193,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.1",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:22:59.582Z",
+      "detailCheckedAt": "2026-12-09T10:45:24.460Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "通过 ChatGPT 使用 Close CRM",
@@ -69230,12 +69210,7 @@
         "reviewedAt": "2026-12-08T15:04:59.689Z",
         "translatedAt": "2026-12-08T15:04:59.689Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:03.198Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:03.198Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a75165ed2d8819182548553aa4cb6d5": {
       "id": "plugin_asdk_app_6a75165ed2d8819182548553aa4cb6d5",
@@ -69320,7 +69295,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "营销自动化",
       "legacySummaryOriginal": "Autonomous marketing",
@@ -69352,7 +69327,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:03.268Z",
+      "detailCheckedAt": "2026-12-09T10:45:28.655Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "自主营销",
@@ -69364,12 +69339,7 @@
         "reviewedAt": "2026-12-08T15:04:59.592Z",
         "translatedAt": "2026-12-08T15:04:59.592Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:06.143Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:06.143Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0b262d5c0c8191953dd94ba05412e2": {
       "id": "plugin_asdk_app_6a0b262d5c0c8191953dd94ba05412e2",
@@ -69382,7 +69352,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "SEO 工具",
       "legacySummaryOriginal": "SEO data & rank tracking",
@@ -69408,7 +69378,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:05.048Z",
+      "detailCheckedAt": "2026-12-09T10:45:35.039Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "SEO 数据与排名追踪",
@@ -69420,12 +69390,7 @@
         "reviewedAt": "2026-12-08T15:04:59.780Z",
         "translatedAt": "2026-12-08T15:04:59.780Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:08.578Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:08.578Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a7c329c161c8191a8df623446a34000": {
       "id": "plugin_asdk_app_6a7c329c161c8191a8df623446a34000",
@@ -69439,7 +69404,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "客户管理",
       "legacySummaryOriginal": "Book clients, get paid",
@@ -69472,7 +69437,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:06.764Z",
+      "detailCheckedAt": "2026-12-09T10:45:41.344Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "承接客户业务并收款",
@@ -69484,12 +69449,7 @@
         "reviewedAt": "2026-12-08T15:04:59.817Z",
         "translatedAt": "2026-12-08T15:04:59.817Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:10.921Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:10.921Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69ceae6d8d78819192e59f76b8e170b5": {
       "id": "plugin_asdk_app_69ceae6d8d78819192e59f76b8e170b5",
@@ -69502,7 +69462,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "内容平台",
       "legacySummaryOriginal": "Create and manage content",
@@ -69535,7 +69495,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:08.620Z",
+      "detailCheckedAt": "2026-12-09T10:45:47.029Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "创建和管理内容",
@@ -69547,12 +69507,7 @@
         "reviewedAt": "2026-12-08T15:04:59.779Z",
         "translatedAt": "2026-12-08T15:04:59.779Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:13.345Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:13.345Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a31848e72408191abad3ee216d63940": {
       "id": "plugin_asdk_app_6a31848e72408191abad3ee216d63940",
@@ -69565,7 +69520,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "教会管理",
       "legacySummaryOriginal": "Interact with your church data",
@@ -69598,7 +69553,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:10.263Z",
+      "detailCheckedAt": "2026-12-09T10:45:52.804Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "与教会数据交互",
@@ -69610,12 +69565,7 @@
         "reviewedAt": "2026-12-08T15:04:59.762Z",
         "translatedAt": "2026-12-08T15:04:59.762Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:15.665Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:15.665Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a566480e04081918043d497d3680a74": {
       "id": "plugin_asdk_app_6a566480e04081918043d497d3680a74",
@@ -69628,15 +69578,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Google Ads 广告分析",
       "legacySummaryOriginal": "Analyze Google Ads",
       "legacyDescriptionSource": "Windsor.ai Google Ads helps marketers analyze live Google Ads performance. Users can discover connected ad accounts, inspect valid fields and segmentation options, query campaign, ad group, and keyword metrics, connect the Google Ads connector, and safely run supported Google Ads actions such as creating, pausing, enabling, and updating campaigns, ad groups, ads, and keywords, setting budgets, managing bidding, and managing Customer Match audience lists, after confirmation.\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Windsor.ai Google Ads helps marketers analyze live Google Ads performance. Users can discover connected ad accounts, inspect valid fields and segmentation options, query campaign, ad group, and keyword metrics, connect the Google Ads connector, and safely run supported Google Ads actions such as creating, pausing, enabling, and updating campaigns, ad groups, ads, and keywords, setting budgets, managing bidding, and managing Customer Match audience lists, after confirmation. Windsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
+      "description": "Google Ads by Windsor.ai connects your Google Ads accounts to your AI assistant, so you can report on performance and make changes in plain English.\n\nReporting examples:\n- Compare Google Ads cost, impressions, clicks, CTR, CPC, conversions, CPA and ROAS by campaign, ad group or keyword.\n- Find the campaigns, ad groups, keywords and search terms that spend the most without converting.\n- Report on Performance Max campaigns and their asset groups next to Search and Display campaigns.\n- Review budgets and conversion results before you decide on a change.\n- Research keywords before you add them: average monthly searches, searches per month, competition and the top-of-page bid range.\n\nChanges it can make, always after you confirm:\n- Create Search and Display campaigns with a daily budget, ad groups and responsive search ads.\n- Edit the headlines, descriptions, final URL and display path of an existing responsive search ad. The ad keeps its ID and its performance history.\n- Create a Performance Max campaign with its budget, bidding and first asset group: your headlines and descriptions, with images and logos from your Google Ads asset library. Add more asset groups later, and add or remove their headlines, descriptions, images, logos and videos.\n- Upload JPEG or PNG images from the chat to your Google Ads asset library, for Performance Max asset groups or image extensions.\n- Add sitelink, callout, structured snippet, call and image extensions to a campaign or ad group.\n- Pause or enable campaigns, ad groups and ads, and rename campaigns and ad groups.\n- Add keywords and negative keywords, and update or remove them.\n- Set campaign budgets, bidding strategies, target CPA, target ROAS and maximum CPC bids.\n- Create shared portfolio bidding strategies (target CPA, target ROAS or maximize clicks) with bid limits, change their targets, and move campaigns onto them.\n- Set the tracking template and final URL suffix, for example UTM parameters, on a campaign, ad group or ad.\n- Set location and language targeting, ad schedules, and the networks a campaign serves on (Google Search, search partners, Display Network).\n- Create Customer Match lists, upload members, attach the lists to ad groups or remove them, and delete lists you no longer need.\n\nNew campaigns, ad groups and ads are created paused, so nothing spends until you turn it on.\n\nNot included: Shopping campaigns and retail Performance Max campaigns that need a Merchant Center feed, Performance Max audience signals, video campaigns, and designing ad images.\n\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Analyze Google Ads campaign, ad group and keyword performance, Compare Google Ads cost, clicks, conversions, CPA and ROAS across date ranges, Set Google Ads budgets, bidding strategies and portfolio bidding strategies after you confirm, Manage supported Google Ads Customer Match audience lists after confirmation, Discover connected Google Ads accounts, reporting fields and segmentation options, Edit Google Ads responsive search ads and tracking templates after you confirm",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Windsor.ai",
@@ -69656,12 +69611,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.10",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:11.930Z",
+      "detailCheckedAt": "2026-12-09T10:45:59.342Z",
       "translationAttemptRun": "44035784975:1",
       "translation": {
         "summary": "管理与分析Google广告",
@@ -69677,12 +69632,7 @@
           "total_tokens": 1568
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:18.097Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:18.097Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6975f7792ec08191934df92968f7d804": {
       "id": "plugin_asdk_app_6975f7792ec08191934df92968f7d804",
@@ -69695,7 +69645,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "构建商业战略",
       "legacySummaryOriginal": "Step-by-step business plan",
@@ -69721,7 +69671,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:13.946Z",
+      "detailCheckedAt": "2026-12-09T10:46:05.011Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分步制定商业计划",
@@ -69733,12 +69683,7 @@
         "reviewedAt": "2026-12-08T15:04:59.614Z",
         "translatedAt": "2026-12-08T15:04:59.614Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:20.492Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:20.492Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a5739bd6f2481919731e4986c928868": {
       "id": "plugin_asdk_app_6a5739bd6f2481919731e4986c928868",
@@ -69751,15 +69696,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Search Console 数据分析",
       "legacySummaryOriginal": "Analyze Search Console",
       "legacyDescriptionSource": "Windsor.ai Google Search Console helps SEOs and marketers explore live Search Console data. Users can discover connected Search Console sites, inspect valid dimensions and metrics, and query organic search performance — clicks, impressions, CTR, and average position by query, page, country, device, and date — over any date range, and connect the Search Console connector. It provides read-only analytics: it does not run write actions, submit or change sitemaps, or modify any Search Console settings.\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Windsor.ai Google Search Console helps SEOs and marketers explore live Search Console data. Users can discover connected Search Console sites, inspect valid dimensions and metrics, and query organic search performance — clicks, impressions, CTR, and average position by query, page, country, device, and date — over any date range, and connect the Search Console connector. It provides read-only analytics: it does not run write actions, submit or change sitemaps, or modify any Search Console settings. Windsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
+      "description": "Google Search Console reports and SEO analysis through Windsor.ai. Connect your site and analyze organic clicks, impressions, click-through rate (CTR), average search position, search queries and landing pages in ChatGPT. Compare traffic and ranking trends by date, country, device and site section. Split queries with Google's own branded and non-branded classification (from 21 February 2026, for the properties Google classifies), and report Discover, Google News and Google Lens / Circle to Search traffic next to web search.\n\nCommon workflows:\n- Report top queries and pages, and compare organic search performance across equal date ranges.\n- Find pages losing clicks and queries with high impressions but low CTR; prioritize SEO opportunities to investigate.\n- Review queries ranking in positions 5 to 20 and possible keyword cannibalization where several pages appear for one query.\n- Analyze branded and non-branded queries, review possible brand misspellings, and group long-tail questions.\n- Compare web search with Discover, Google News and Lens / Circle to Search clicks and impressions by page; Google gives no query data for these three.\n- Suggest title tags and meta descriptions from your query data and the page text you provide.\n- Check sitemap submitted URLs, errors, warnings and last download.\n\nDiscover connected properties or follow a setup link to connect Google Search Console. Reports use available Search Console data; recent dates may be incomplete. Positions are averages, and query rows may omit private or truncated data.\n\nRead-only: it does not run write actions, edit pages, submit sitemaps or change settings. It does not provide backlinks, keyword search volumes or live rank tracking. Low CTR and conversational wording cannot identify AI traffic or prove AI Overview click losses. Windsor.ai is independent and is not affiliated with or endorsed by Google. Google Search Console is a trademark of Google LLC.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Analyze Google Search Console clicks, impressions, CTR and average search position, Compare Google Search Console traffic by query, page, date, country and device, Connect Google Search Console sites and discover available fields and options, Find Search Console pages losing clicks and low-CTR SEO opportunities, Review possible keyword cannibalization using Search Console query and page data, Analyze branded and long-tail queries in Google Search Console, Suggest page titles and meta descriptions using Search Console queries and supplied page text, Read Google Search Console sitemap submissions, errors, warnings and last download",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Windsor.ai",
@@ -69779,12 +69729,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.8",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:15.759Z",
+      "detailCheckedAt": "2026-12-09T10:46:10.155Z",
       "translationAttemptRun": "44251549049:1",
       "translation": {
         "summary": "搜索控制台报告及SEO",
@@ -69800,12 +69750,7 @@
           "total_tokens": 1792
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:22.804Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:22.804Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694417d9e4b08191a8ae13c391c70a0f": {
       "id": "plugin_asdk_app_694417d9e4b08191a8ae13c391c70a0f",
@@ -69818,7 +69763,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "查找 B2B 服务商",
       "legacySummaryOriginal": "Find the perfect B2B partner",
@@ -69850,7 +69795,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:17.405Z",
+      "detailCheckedAt": "2026-12-09T10:46:16.963Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "寻找理想的 B2B 合作伙伴",
@@ -69862,12 +69807,7 @@
         "reviewedAt": "2026-12-08T15:04:59.618Z",
         "translatedAt": "2026-12-08T15:04:59.618Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:25.200Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:25.200Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a22c7a4ffe08191a19866c3f76fb0c7": {
       "id": "plugin_asdk_app_6a22c7a4ffe08191a19866c3f76fb0c7",
@@ -69880,7 +69820,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "车队追踪",
       "legacySummaryOriginal": "Ask your fleet anything",
@@ -69912,7 +69852,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:19.482Z",
+      "detailCheckedAt": "2026-12-09T10:46:23.596Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "随时询问你的车队情况",
@@ -69924,12 +69864,7 @@
         "reviewedAt": "2026-12-08T15:04:59.810Z",
         "translatedAt": "2026-12-08T15:04:59.810Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:27.540Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:27.540Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1fed02ff5c8191b4060c5807221f26": {
       "id": "plugin_asdk_app_6a1fed02ff5c8191b4060c5807221f26",
@@ -69942,15 +69877,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "社交发布",
       "legacySummaryOriginal": "Manage social posts",
       "legacyDescriptionSource": "Upload-Post helps users publish, schedule, analyze, and manage social media posts from ChatGPT. It supports video, photo, text, and document publishing; scheduling and queue management; analytics; profile management; Instagram comments and DMs; browser-based media staging; and FFmpeg media processing across connected social platforms.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Upload-Post helps users publish, schedule, analyze, and manage social media posts from ChatGPT. It supports video, photo, text, and document publishing; scheduling and queue management; analytics; profile management; Instagram comments and DMs; browser-based media staging; and FFmpeg media processing across connected social platforms.",
+      "description": "Upload-Post is a social media scheduler and publishing tool. Upload, auto-post, schedule, and analyze your content across 14 social networks from one conversation: Instagram (Reels, posts, carousels, Stories), TikTok, YouTube (videos and Shorts), Facebook (Pages, Reels, Stories), X (Twitter), Threads, Pinterest, LinkedIn (profiles and Pages), Bluesky, Google Business Profile, Telegram, Discord, Mastodon, and WordPress.\nAvailable skills:\nPublish a video: Post one video to Instagram Reels, TikTok, YouTube Shorts and more at once, even straight from your computer.\nSchedule social posts: Plan and schedule photos, carousels, text posts, and documents across every network, with per-platform captions.\nContent calendar: Plan a week or a month of posts and drip them out through a posting queue.\nSocial media analytics: See views, reach, followers, and your best and worst posts, with one concrete next move.\nReply to comments: Read, reply to, and moderate comments, and answer Google Business reviews.\nInstagram auto-DM: Send a DM automatically to everyone who comments a keyword on your post.\nVideo to shorts: Cut a long video into short clips with FFmpeg and schedule them as Reels, Shorts, and TikToks.\nConnect accounts: Get set up and connect your social accounts in a couple of clicks.\nOnce installed, describe what you want in plain language or invoke Upload-Post directly with @Upload-Post.\nTry prompts like:\n- @Upload-Post, post this video to Instagram Reels, TikTok and YouTube Shorts tomorrow at 9am.\n- @Upload-Post, schedule a week of posts to LinkedIn, X and Facebook.\n- @Upload-Post, how did my posts perform this month?\n- @Upload-Post, reply to the latest comments on my last Instagram post.\n\nRequirements: an Upload-Post account and the social accounts you want to post to, connected once at app.upload-post.com. Publishing goes through Upload-Post's official platform integrations, so ChatGPT never sees your social media passwords.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Publish and schedule social media posts, Upload videos from your computer, Read social media analytics, Reply to and moderate comments, Send Instagram DMs and auto-DMs",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Upload-Post",
@@ -69970,12 +69910,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.3",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:21.128Z",
+      "detailCheckedAt": "2026-12-09T10:46:30.108Z",
       "translationAttemptRun": "40300276517:1",
       "translation": {
         "summary": "社交媒体帖子调度器",
@@ -69991,12 +69931,7 @@
           "total_tokens": 1531
         }
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-11-30T09:08:29.898Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:29.898Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a6a4c69950c8191b9ae80cbe1ab5e00": {
       "id": "plugin_asdk_app_6a6a4c69950c8191b9ae80cbe1ab5e00",
@@ -70009,14 +69944,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "社交定时发布",
       "legacySummaryOriginal": "Create & plan Pinterest Pins",
       "legacyDescriptionSource": "Tailwind helps users generate Pinterest Pin drafts from webpages, browse connected accounts, boards, board lists and board sections, create and manage boards, research public Pinterest group boards by topic, review drafts and recommended posting times, check an account's subscription status, manage a saved keywords list, schedule Pins, edit the copy on drafts and scheduled Pins, and delete unpublished Pins through ChatGPT.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Tailwind helps users generate Pinterest Pin drafts from webpages, browse connected accounts, boards, board lists and board sections, create and manage boards, research public Pinterest group boards by topic, review drafts and recommended posting times, check an account's subscription status, manage a saved keywords list, schedule Pins, edit the copy on drafts and scheduled Pins, and delete unpublished Pins through ChatGPT.",
+      "description": "Tailwind plans, creates and schedules Pinterest Pins for the Pinterest accounts connected to your Tailwind account.\n\nCreate Pins from an image, a file you attach or a webpage. Write titles and descriptions yourself or with Tailwind's Ghostwriter in your saved brand voice, or have Tailwind's AI design the Pin image. Edit a Pin's design by changing its overlay text, colors or image, picking another variation, asking for a new design, or going back to the original photo.\n\nSchedule Pins at the next open time slot on your Tailwind smart schedule or at a time you choose, and publish one Pin to several Boards spaced out over time. Edit the title, description, link, Board or section of drafts and scheduled Pins. Add, change or remove the weekly posting times on your schedule.\n\nPins show as cards with their image, status and publish time. A calendar of your scheduled, publishing and published Pins, with weekly, 3-day and monthly views and a switcher between accounts, opens from the ChatGPT sidebar or from a chat.\n\nCreate, rename and delete Boards and Board sections, and get ideas for Pins to add to a Board. See how your account performed over time, which Pins did best, and day-by-day numbers for a single Pin. Connect a blog or RSS feed so Tailwind drafts a Pin for each new post. Research public group Boards for a topic, keep a saved keywords list, and check how well a Board covers a keyword.\n\nAfter you install it, a short setup walkthrough confirms which Pinterest account to use, shows what is scheduled, and explains how to pin the calendar to the sidebar.\n\nTailwind is for people and businesses who market on Pinterest with Tailwind. It needs a Tailwind account with a Pinterest account connected from the Tailwind dashboard. Scheduling Pins, Pin drafts from a webpage, AI Pin designs and redesigns, Ghostwriter copy, Board keyword scoring and Pins drafted from RSS feeds use your Tailwind plan's credits or post allowance. Tailwind works with Pinterest only. Published Pins cannot be edited or deleted through Tailwind. Analytics need a Pinterest business account and reach back at most 90 days.",
       "information": [
         {
           "label": "Developer",
@@ -70037,12 +69972,12 @@
         },
         {
           "label": "Version",
-          "value": "0.2.0",
+          "value": "0.5.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:22.855Z",
+      "detailCheckedAt": "2026-12-09T10:46:35.952Z",
       "translationAttemptRun": "44472552596:1",
       "translation": {
         "summary": "创建和规划Pinterest贴图",
@@ -70058,12 +69993,7 @@
           "total_tokens": 1597
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:32.233Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:32.233Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1e848decdc8191a4974b315c51661f": {
       "id": "plugin_asdk_app_6a1e848decdc8191a4974b315c51661f",
@@ -70076,14 +70006,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "管理广告",
       "legacySummaryOriginal": "Meta, Google & LinkedIn ads",
       "legacyDescriptionSource": "AdKit connects your ad accounts to ChatGPT so you can manage advertising in plain language.\nAnalyze campaign performance, create campaign drafts, research competitor ads, and generate ad creatives across Google Ads, Meta Ads, TikTok Ads, and Reddit Ads workflows.\n\nChanges stay draft-first for review and only publish after explicit approval, so ChatGPT can help you move faster without silently changing live campaigns.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "AdKit connects your ad accounts to ChatGPT so you can manage advertising in plain language. \n\nAnalyze campaign performance, create campaign drafts, research competitor ads, and generate ad creatives across Google Ads, Meta Ads, TikTok Ads, and Reddit Ads workflows. \n\nChanges stay draft-first for review and only publish after explicit approval, so ChatGPT can help you move faster without silently changing live campaigns.",
+      "description": "Run all your advertising from one ChatGPT chat, in plain language. AdKit connects your ad accounts on Meta (Facebook & Instagram), Google, TikTok, LinkedIn, Reddit, Microsoft (Bing), and X (Twitter) Ads, so you stop switching between ad managers.\n\nAsk a question and ChatGPT answers from your real account data. \"Which campaigns wasted budget last week?\" \"What's my ROAS on Meta this month, by placement?\" You get performance reporting, ROAS reports, and ad analytics with date, placement, and demographic breakdowns. Track spend, conversions, CPA and cost per result, or audit your PPC budgets and budget pacing.\n\nAsk for a change and ChatGPT prepares it as a draft. Create or edit campaigns, ad sets, ad groups, ads, keywords, audiences, and budgets. Write the ad copy, upload your own images and videos, or generate new ad creatives. \"Pause every ad with a CPA over $50.\"\n\nYou decide how much ChatGPT can do. Keep it read-only, let it prepare drafts that you review and approve in the AdKit dashboard, or let it publish for you. Admins set the access level for each agent, in each project.\n\nTo see what your competitors run, search a library of 1M+ ads.\n\nBuilt for agencies and in-house marketing teams running paid social and paid search. Live chat support 7 days a week, usually answered within 24 hours.\n\nYou need an AdKit account. To manage campaigns, connect at least one ad platform. AdKit only sees the ad accounts you connect.",
       "information": [
         {
           "label": "Developer",
@@ -70104,12 +70034,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "2.1.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:24.561Z",
+      "detailCheckedAt": "2026-12-09T10:46:41.691Z",
       "translationAttemptRun": "41005286066:1",
       "translation": {
         "summary": "Meta与Google广告管理工具",
@@ -70125,12 +70055,7 @@
           "total_tokens": 1605
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:34.552Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:34.552Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0ac8d7e28c8191a58ea65bb0ca3d5c": {
       "id": "plugin_asdk_app_6a0ac8d7e28c8191a58ea65bb0ca3d5c",
@@ -70143,7 +70068,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "CRM",
       "legacySummaryOriginal": "CRM workspace tools",
@@ -70175,7 +70100,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:26.394Z",
+      "detailCheckedAt": "2026-12-09T10:46:47.460Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "CRM 工作区工具",
@@ -70187,12 +70112,7 @@
         "reviewedAt": "2026-12-08T15:04:59.802Z",
         "translatedAt": "2026-12-08T15:04:59.802Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:37.044Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:37.044Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a73e4d5bcf0819198829ebfccd0b014": {
       "id": "plugin_asdk_app_6a73e4d5bcf0819198829ebfccd0b014",
@@ -70205,7 +70125,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "对话中运行的工作中枢",
       "legacySummaryOriginal": "Manage your reselling business",
@@ -70232,12 +70152,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "5.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:28.368Z",
+      "detailCheckedAt": "2026-12-09T10:46:53.898Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理转售业务",
@@ -70249,12 +70169,7 @@
         "reviewedAt": "2026-12-08T15:04:59.651Z",
         "translatedAt": "2026-12-08T15:04:59.651Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:39.390Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:39.390Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c3f942260c8191b27411bd57ece14d": {
       "id": "plugin_asdk_app_69c3f942260c8191b27411bd57ece14d",
@@ -70267,7 +70182,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "数据丰富化",
       "legacySummaryOriginal": "Find B2B contacts & companies",
@@ -70299,7 +70214,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:30.002Z",
+      "detailCheckedAt": "2026-12-09T10:47:00.225Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "查找 B2B 联系人和公司",
@@ -70311,12 +70226,7 @@
         "reviewedAt": "2026-12-08T15:04:59.711Z",
         "translatedAt": "2026-12-08T15:04:59.711Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:41.743Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:41.743Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69e795096e888191b3908a4dd48a323d": {
       "id": "plugin_asdk_app_69e795096e888191b3908a4dd48a323d",
@@ -70329,15 +70239,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "广告分析",
       "legacySummaryOriginal": "Run Google Ads, Meta + 50 More",
       "legacyDescriptionSource": "Markifact is a marketing automation and advertising management connector for ChatGPT. Built for marketers, agencies, media buyers, PPC specialists, growth teams, and in-house marketing teams who need cross-channel reporting, paid media analysis, and campaign management without switching between ad dashboards. Ad platforms: Google Ads, Meta Ads (Facebook and Instagram), Microsoft Ads, TikTok Ads, LinkedIn Ads, Reddit Ads, Snapchat Ads, Pinterest Ads, Amazon Ads, Apple Search Ads, OpenAI Ads (ChatGPT ads), Display & Video 360 (DV360), Spotify Ads, Data Manager. Analytics and data: Google Analytics 4 (GA4), Google Search Console, Google Tag Manager (GTM), Google Trends, Google Search, BigQuery, SEMrush, Adjust, Bing Webmaster Tools, PageSpeed Insights. E-commerce and CRM: Shopify, HubSpot, Klaviyo, and Google Merchant Center. Workspace and reporting: Google Sheets, Google Slides, Google Docs, Google Drive, Microsoft SharePoint (OneDrive), Dropbox, Google Business Profile, and Google Maps. Social and messaging: Facebook, Instagram, LinkedIn, Slack, Pinterest, YouTube, TikTok, WhatsApp. Use Markifact for cross-channel advertising reports, PPC reporting, campaign audits, account monitoring, budget pacing, search term and keyword analysis, creative performance analysis, marketing data extraction, and campaign optimization. ChatGPT can retrieve campaigns, ad groups, ads, keywords, audiences, budgets, conversions, performance metrics, dimensions, and account structures from any connected account. Markifact also supports advertising",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Markifact is a marketing automation and advertising management connector for ChatGPT. Built for marketers, agencies, media buyers, PPC specialists, growth teams, and in-house marketing teams who need cross-channel reporting, paid media analysis, and campaign management without switching between ad dashboards.\n\nAd platforms: Google Ads, Meta Ads (Facebook and Instagram), Microsoft Ads, TikTok Ads, LinkedIn Ads, Reddit Ads, Snapchat Ads, Pinterest Ads, Amazon Ads, Apple Search Ads, OpenAI Ads (ChatGPT ads), Display & Video 360 (DV360), Spotify Ads, Data Manager.\n\nAnalytics and data: Google Analytics 4 (GA4), Google Search Console, Google Tag Manager (GTM), Google Trends, Google Search, BigQuery, SEMrush, Adjust, Bing Webmaster Tools, PageSpeed Insights.\n\nE-commerce and CRM: Shopify, HubSpot, Klaviyo, and Google Merchant Center.\n\nWorkspace and reporting: Google Sheets, Google Slides, Google Docs, Google Drive, Microsoft SharePoint (OneDrive), Dropbox, Google Business Profile, and Google Maps.\n\nSocial and messaging: Facebook, Instagram, LinkedIn, Slack, Pinterest, YouTube, TikTok, WhatsApp.\n\nUse Markifact for cross-channel advertising reports, PPC reporting, campaign audits, account monitoring, budget pacing, search term and keyword analysis, creative performance analysis, marketing data extraction, and campaign optimization. ChatGPT can retrieve campaigns, ad groups, ads, keywords, audiences, budgets, conversions, performance metrics, dimensions, and account structures from any connected account.\n\nMarkifact also supports advertising automation. Create campaigns and ads, update budgets and bids, pause or enable campaigns, edit supported ad fields, upload images and video, manage targeting, and run other platform-supported actions, then send results straight to Google Sheets, Slides, Docs, or Slack.",
+      "description": "Manage your advertising and marketing workflows through conversation in ChatGPT. Markifact connects 50+ platforms, including Google Ads, Meta Ads (Facebook and Instagram), Microsoft Ads, TikTok Ads, LinkedIn Ads, Google Analytics 4, Shopify, and HubSpot.\n\nConnect your accounts, then ask Markifact to:\n\n- Analyze performance: Compare campaigns, ads, audiences, and devices using metrics such as spend, clicks, conversions, CPA, and ROAS.\n- Find improvement opportunities: Review budget pacing, search terms, keywords, and creative performance to identify wasted spend and opportunities to investigate.\n- Create and manage campaigns: Create campaigns and ads, manage keywords and targeting, update budgets and bids, and pause or resume campaigns using supported operations.\n- Work with creative assets: Use uploaded images and videos when creating or updating supported ads.\n- Connect your marketing data: Bring together advertising, analytics, ecommerce, and CRM data from connected accounts.\n- Build and share reports: Send results to Google Sheets, Docs, Slides, or Slack.\n\nBuilt for marketers, agencies, PPC specialists, and in-house marketing teams. Request reports and analysis, or review proposed account changes before applying them.\n\nA Markifact account and connections to the relevant platforms are required. Available actions depend on the platform and your account permissions.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Google Ads, Meta Ads (Facebook and Instagram), Microsoft Ads, TikTok Ads, LinkedIn Ads, Reddit Ads, Snapchat Ads, Pinterest Ads, Amazon Ads, Apple Search Ads, OpenAI Ads (ChatGPT ads), Display & Video 360 (DV360), Spotify Ads, Google Analytics 4 (GA4), Google Search Console and Google Tag Manager, Shopify and Google Merchant Center, HubSpot and Klaviyo, Google Sheets, Slides, Docs, and Drive, Slack and WhatsApp, Social publishing: Facebook, Instagram, LinkedIn, Pinterest, TikTok, and YouTube",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Optimization Up",
@@ -70357,12 +70272,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "3.13.3",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:31.662Z",
+      "detailCheckedAt": "2026-12-09T10:47:06.558Z",
       "translationAttemptRun": "47234762359:1",
       "translation": {
         "summary": "运行谷歌广告、Meta广告+50更多",
@@ -70378,12 +70293,7 @@
           "total_tokens": 4012
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:44.020Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:44.020Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T04:07:19.710Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -70401,14 +70311,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "域名与主机",
       "legacySummaryOriginal": "Find your dream domain",
       "legacyDescriptionSource": "Our app makes it easy to search for and buy available domains. Simply type in your idea and see what's available on GoDaddy.com right now. If your first choice is taken, we'll show you amazing alternatives. Best used for checking domain availability and exploring options you hadn't even thought of yet.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Our app makes it easy to search for and buy available domains. Simply type in your idea and see what's available on GoDaddy.com right now. If your first choice is taken, we'll show you amazing alternatives. Best used for checking domain availability and exploring options you hadn't even thought of yet.",
+      "description": "Find domains, explore products, set up email, and manage your GoDaddy store — all from chat. Type in a business idea to see available domains and alternatives, look up products you're considering, or get help with mailboxes and store details you already have. Best used for getting started on GoDaddy or keeping an existing business moving.",
       "information": [
         {
           "label": "Developer",
@@ -70429,12 +70339,12 @@
         },
         {
           "label": "Version",
-          "value": "6.0.0",
+          "value": "7.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:33.721Z",
+      "detailCheckedAt": "2026-12-09T10:47:12.900Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "寻找理想域名",
@@ -70446,12 +70356,7 @@
         "reviewedAt": "2026-12-07T14:32:43.291Z",
         "translatedAt": "2026-12-07T14:32:43.291Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:46.368Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:46.368Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a572fb267d88191b53eed4e605710eb": {
       "id": "plugin_asdk_app_6a572fb267d88191b53eed4e605710eb",
@@ -70464,14 +70369,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Instagram 数据分析",
       "legacySummaryOriginal": "Analyze Instagram",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Windsor.ai Instagram helps creators and marketers analyze live Instagram organic performance. Users can discover connected Instagram Business or Creator accounts, inspect valid fields and options, query account and media insights — followers, reach, impressions, profile and website clicks, and engagement — and connect the Instagram connector. It covers organic Instagram analytics only: it does not run write actions (Instagram publishing is not enabled), cover Instagram Ads (use the Meta Ads connector), or provide ad cost data. Windsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
+      "description": "Windsor.ai Instagram helps creators and marketers analyze Instagram organic performance and publish content directly. Users can discover connected Instagram Business or Creator accounts, inspect valid fields and options, query account and media insights (followers, reach, views, saves, shares, comments, interactions, profile link taps, followers by country, city, age and gender, and Reels average watch time and skip rate), connect the Instagram connector, and publish image, video (Reels), carousel and Story posts, or create, reply to, hide, unhide or delete comments, after confirmation.\n\nReporting examples:\n- Compare posts, Reels and carousels by reach, saves and shares\n- Rank your Reels by average watch time, skip rate and views\n- Track new followers and profile reach day by day\n- See how much of your reach and views comes from people who do not follow you\n- Read the comments on your posts and find the ones that have no reply yet\n- Break down your followers by country, city, age and gender\n- Report Story reach, replies, taps forward and back, and exits for Stories from the last 24 hours\n\nChanges it can make, always after you confirm:\n- Publish image, video (Reels), carousel and story posts, with alt text, tagged users and collaborators where Instagram allows them\n- Choose a Reel's cover image and whether it also appears in your main feed\n- Publish a Trial Reel that Instagram shows to non-followers first, then share it with your followers yourself or automatically if it performs well\n- Comment on your posts, reply to comments, and hide, unhide or delete comments\n\nIt covers organic Instagram only: it does not cover Instagram Ads (use the Meta Ads connector) or provide ad cost data.\n\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Analyze Instagram Business and Creator account reach, views, engagement and follower growth, Compare Instagram posts, Reels, carousels and Stories using available media insights, Report Instagram profile link taps and profile visits from posts across date ranges, Publish supported Instagram image, video, carousel and Story posts after confirmation, Create, reply to, hide, unhide or delete Instagram comments after confirmation, Discover connected Instagram accounts and available reporting fields, Break down Instagram followers by country, city, age and gender, and report Story insights",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Windsor.ai",
@@ -70491,12 +70401,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.10",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:35.649Z",
+      "detailCheckedAt": "2026-12-09T10:47:19.254Z",
       "translationAttemptRun": "44035784975:1",
       "translation": {
         "summary": "管理与分析Instagram",
@@ -70512,12 +70422,7 @@
           "total_tokens": 1727
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:48.662Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:48.662Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695b101534508191a313998a4a5badc0": {
       "id": "plugin_asdk_app_695b101534508191a313998a4a5badc0",
@@ -70530,14 +70435,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "AI 语音智能体",
       "legacySummaryOriginal": "Build and deploy voice agents",
       "legacyDescriptionSource": "Build, deploy, and manage AI voice agents that handle phone calls for your business. Retell powers call center automation for receptionists, sales outreach, collections, customer support, and more. Use ChatGPT to create agent prompts, configure call transfers, edit settings, and deploy to live phone numbers - all conversationally.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Build, deploy, and manage AI voice agents that handle phone calls for your business. Retell powers call center automation for receptionists, sales outreach, collections, customer support, and more. Use ChatGPT to create agent prompts, configure call transfers, edit settings, and deploy to live phone numbers - all conversationally.",
+      "description": "Build, deploy, and manage AI voice agents for business phone calls. Create and preview agent prompts, configure call transfers, edit settings, test agents, and review call analytics. Use non-sensitive business workflows such as opening-hours questions, scheduling, and customer support.",
       "information": [
         {
           "label": "Developer",
@@ -70558,12 +70463,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:37.733Z",
+      "detailCheckedAt": "2026-12-09T10:47:25.759Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "构建并部署语音代理",
@@ -70575,12 +70480,7 @@
         "reviewedAt": "2026-12-08T15:04:59.661Z",
         "translatedAt": "2026-12-08T15:04:59.661Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:51.077Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:51.077Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a04298104988191839e5512d77ad957": {
       "id": "plugin_asdk_app_6a04298104988191839e5512d77ad957",
@@ -70593,7 +70493,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在巴西找工作",
       "legacySummaryOriginal": "Emprego no Infojobs Brasil",
@@ -70625,7 +70525,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:39.436Z",
+      "detailCheckedAt": "2026-12-09T10:47:32.108Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "在 Infojobs Brasil 找工作",
@@ -70637,12 +70537,7 @@
         "reviewedAt": "2026-12-08T15:04:59.722Z",
         "translatedAt": "2026-12-08T15:04:59.722Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:53.350Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:53.350Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1d92a960208191a307a35c35722eec": {
       "id": "plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
@@ -70655,7 +70550,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "编辑 PDF",
       "legacySummaryOriginal": "Create, convert, organize PDFs",
@@ -70683,12 +70578,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "3.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:41.558Z",
+      "detailCheckedAt": "2026-12-09T10:47:38.747Z",
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "编辑、创建并整理PDF",
@@ -70704,12 +70599,7 @@
           "total_tokens": 2030
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:55.742Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:55.742Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a259d81ab048191b479aaddf47d0276": {
       "id": "plugin_asdk_app_6a259d81ab048191b479aaddf47d0276",
@@ -70722,7 +70612,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Zap 工具",
       "legacySummaryOriginal": "Manage your WhatsApp business",
@@ -70754,7 +70644,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:43.237Z",
+      "detailCheckedAt": "2026-12-09T10:47:44.683Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理 WhatsApp 企业业务",
@@ -70766,12 +70656,7 @@
         "reviewedAt": "2026-12-08T15:04:59.642Z",
         "translatedAt": "2026-12-08T15:04:59.642Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:08:58.116Z",
-      "detailError": {
-        "at": "2026-11-29T09:08:58.116Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695241ece6188191bd089752364b596a": {
       "id": "plugin_asdk_app_695241ece6188191bd089752364b596a",
@@ -70784,7 +70669,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "商务助手",
       "legacySummaryOriginal": "Source‐backed business answers",
@@ -70817,7 +70702,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:44.883Z",
+      "detailCheckedAt": "2026-12-09T10:47:51.284Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "有来源支持的商业答案",
@@ -70829,12 +70714,7 @@
         "reviewedAt": "2026-12-08T15:04:59.614Z",
         "translatedAt": "2026-12-08T15:04:59.614Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:00.438Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:00.438Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0346f97e5881919b8b5f87513cf533": {
       "id": "plugin_asdk_app_6a0346f97e5881919b8b5f87513cf533",
@@ -70847,7 +70727,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "名称生成器",
       "legacySummaryOriginal": "Idea to Domain, Instantly",
@@ -70879,7 +70759,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:46.595Z",
+      "detailCheckedAt": "2026-12-09T10:47:57.166Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "从创意到域名，即刻完成",
@@ -70891,12 +70771,7 @@
         "reviewedAt": "2026-12-08T15:04:59.650Z",
         "translatedAt": "2026-12-08T15:04:59.650Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:02.720Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:02.720Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a01e3c3e164819195d356a107ec4c12": {
       "id": "plugin_asdk_app_6a01e3c3e164819195d356a107ec4c12",
@@ -70909,7 +70784,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "生成商业计划书",
       "legacySummaryOriginal": "Create business plan PDFs",
@@ -70941,7 +70816,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:48.620Z",
+      "detailCheckedAt": "2026-12-09T10:48:03.510Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "创建商业计划书 PDF",
@@ -70953,12 +70828,7 @@
         "reviewedAt": "2026-12-08T15:04:59.606Z",
         "translatedAt": "2026-12-08T15:04:59.606Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:05.006Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:05.006Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69eba17551ac81918231c83822b703b6": {
       "id": "plugin_asdk_app_69eba17551ac81918231c83822b703b6",
@@ -70971,7 +70841,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "交易管理",
       "legacySummaryOriginal": "Manage your M&A dataroom",
@@ -71004,7 +70874,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:50.491Z",
+      "detailCheckedAt": "2026-12-09T10:48:05.629Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理并购数据室。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com。sarah@advisorfirm.com",
@@ -71016,12 +70886,7 @@
         "reviewedAt": "2026-12-08T15:04:59.620Z",
         "translatedAt": "2026-12-08T15:04:59.620Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:07.308Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:07.308Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a06f0d924b081918013900062d4c0af": {
       "id": "plugin_asdk_app_6a06f0d924b081918013900062d4c0af",
@@ -71034,7 +70899,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "一件代发",
       "legacySummaryOriginal": "Explore dropshipping products",
@@ -71066,7 +70931,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:52.305Z",
+      "detailCheckedAt": "2026-12-09T10:48:07.769Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "探索代发货商品",
@@ -71078,12 +70943,7 @@
         "reviewedAt": "2026-12-08T15:04:59.792Z",
         "translatedAt": "2026-12-08T15:04:59.792Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:09.706Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:09.706Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c5b2ccfe248191a3d511fe8dbd8d08": {
       "id": "plugin_asdk_app_69c5b2ccfe248191a3d511fe8dbd8d08",
@@ -71096,7 +70956,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "一件代发",
       "legacySummaryOriginal": "Manage dropshipping ops",
@@ -71128,7 +70988,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:54.300Z",
+      "detailCheckedAt": "2026-12-09T10:48:09.790Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理一件代发业务",
@@ -71140,12 +71000,7 @@
         "reviewedAt": "2026-12-08T15:04:59.814Z",
         "translatedAt": "2026-12-08T15:04:59.814Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:12.190Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:12.190Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69dd1d0f73b48191ac4fadf206ad9aed": {
       "id": "plugin_asdk_app_69dd1d0f73b48191ac4fadf206ad9aed",
@@ -71222,15 +71077,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "隐私合规",
       "legacySummaryOriginal": "Web & app privacy compliance",
       "legacyDescriptionSource": "Connect your AI assistant to iubenda to handle website legal compliance from start to finish. Create and manage sites, generate privacy and cookie policies tailored to the services you use, add data-processing services from iubenda's catalog, set up cookie consent banners, and draft terms and conditions, all through natural language. Run cookie scans to detect trackers, then update your policies to match as your site changes.\nBuilt for founders, agencies, and developers who need to meet GDPR, ePrivacy, US state privacy laws, and privacy requirements across markets, without the manual overhead.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Connect your AI assistant to iubenda to handle website legal compliance from start to finish. Create and manage sites, generate privacy and cookie policies tailored to the services you use, add data-processing services from iubenda's catalog, set up cookie consent banners, and draft terms and conditions, all through natural language. Run cookie scans to detect trackers, then update your policies to match as your site changes. Built for founders, agencies, and developers who need to meet GDPR, ePrivacy, US state privacy laws, and privacy requirements across markets, without the manual overhead.",
+      "description": "Handle your website's privacy compliance by asking ChatGPT. Generate a privacy policy, cookie policy, and terms and conditions for your website or app, then set up a cookie banner that collects cookie consent from your visitors. iubenda's privacy policy generator builds your policy from the services your site actually uses. Add them from iubenda's catalog of thousands of services, or run the cookie scanner to find the trackers and third-party services on your live site, then add what it finds to your policy. Configure your cookie consent banner (position, colors, and consent behavior) in plain language, and update your documents whenever your site changes. Built for founders, agencies, and developers who need to meet the requirements of the General Data Protection Regulation (GDPR), the EU ePrivacy Directive, the California Consumer Privacy Act (CCPA) and other US state privacy laws, and privacy rules across markets. ChatGPT asks before anything final or permanent, like finalizing a policy or deleting a site.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Generate a privacy policy and cookie policy with the privacy policy generator, Generate terms and conditions for your website or app, Set up a GDPR and CCPA cookie banner that collects cookie consent, Run the cookie scanner to find trackers on your site, Add services from iubenda's catalog to your policy, Update your documents when your site changes",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "iubenda",
@@ -71250,12 +71110,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:23:58.175Z",
+      "detailCheckedAt": "2026-12-09T10:48:11.895Z",
       "translationAttemptRun": "41005286066:1",
       "translation": {
         "summary": "政策、条款、Cookie横幅",
@@ -71271,12 +71131,7 @@
           "total_tokens": 1606
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:14.593Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:14.593Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a33192d4f9481919b05403bdae08b95": {
       "id": "plugin_asdk_app_6a33192d4f9481919b05403bdae08b95",
@@ -71289,7 +71144,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "招聘",
       "legacySummaryOriginal": "Analyze and act on hiring data",
@@ -71321,7 +71176,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:00.241Z",
+      "detailCheckedAt": "2026-12-09T10:48:13.962Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分析招聘数据并采取行动",
@@ -71333,12 +71188,7 @@
         "reviewedAt": "2026-12-08T15:04:59.817Z",
         "translatedAt": "2026-12-08T15:04:59.817Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:16.914Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:16.914Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6973948b122081919e8ef74f237e0182": {
       "id": "plugin_asdk_app_6973948b122081919e8ef74f237e0182",
@@ -71351,7 +71201,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "邮件营销",
       "legacySummaryOriginal": "Email marketing assistant",
@@ -71378,12 +71228,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "3.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:01.909Z",
+      "detailCheckedAt": "2026-12-09T10:48:15.969Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "电子邮件营销助手",
@@ -71395,12 +71245,7 @@
         "reviewedAt": "2026-12-08T15:04:59.612Z",
         "translatedAt": "2026-12-08T15:04:59.612Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:19.272Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:19.272Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69dff98d3f78819180890780108a737d": {
       "id": "plugin_asdk_app_69dff98d3f78819180890780108a737d",
@@ -71413,7 +71258,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "邮件营销",
       "legacySummaryOriginal": "Chat. Preview. Send.",
@@ -71445,7 +71290,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:03.576Z",
+      "detailCheckedAt": "2026-12-09T10:48:18.330Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "聊天、预览、发送",
@@ -71457,12 +71302,7 @@
         "reviewedAt": "2026-12-08T15:04:59.691Z",
         "translatedAt": "2026-12-08T15:04:59.691Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:21.708Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:21.708Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699893175c08819192759ab4dc160abf": {
       "id": "plugin_asdk_app_699893175c08819192759ab4dc160abf",
@@ -71475,7 +71315,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找律师",
       "legacySummaryOriginal": "Search peer-recognized lawyers",
@@ -71507,7 +71347,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:05.407Z",
+      "detailCheckedAt": "2026-12-09T10:48:20.375Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "搜索获同行认可的律师",
@@ -71519,12 +71359,7 @@
         "reviewedAt": "2026-12-08T15:04:59.612Z",
         "translatedAt": "2026-12-08T15:04:59.612Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:24.098Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:24.098Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a211a11248081918af1b295078b7a19": {
       "id": "plugin_asdk_app_6a211a11248081918af1b295078b7a19",
@@ -71537,7 +71372,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "招聘",
       "legacySummaryOriginal": "Manage recruiting data",
@@ -71564,12 +71399,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "3.0.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:07.103Z",
+      "detailCheckedAt": "2026-12-09T10:48:22.388Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理招聘数据",
@@ -71581,12 +71416,7 @@
         "reviewedAt": "2026-12-08T15:04:59.794Z",
         "translatedAt": "2026-12-08T15:04:59.794Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:26.431Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:26.431Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a6a8fe3c4948191b45865bfa0b64626": {
       "id": "plugin_asdk_app_6a6a8fe3c4948191b45865bfa0b64626",
@@ -71599,7 +71429,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找公寓",
       "legacySummaryOriginal": "Find your next rental home",
@@ -71631,7 +71461,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:08.804Z",
+      "detailCheckedAt": "2026-12-09T10:48:24.477Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "寻找下一处租住的家",
@@ -71643,12 +71473,7 @@
         "reviewedAt": "2026-12-08T15:04:59.598Z",
         "translatedAt": "2026-12-08T15:04:59.598Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:28.759Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:28.759Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aa01081c414819196e58fc42ab585a6": {
       "id": "plugin_asdk_app_6aa01081c414819196e58fc42ab585a6",
@@ -71661,14 +71486,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "视频广告",
       "legacySummaryOriginal": "Create and edit ad media",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Arcads helps users create and edit advertising videos, images, speech, and music in their workspace. Users can browse brands, actors, voices, and collected competitor ads; upload reference media; generate assets with supported models; and trim, combine, caption, translate, animate, or enhance existing media. AI analysis and prompt building support creative preparation. Processing runs as saved jobs and may consume workspace credits.",
+      "description": "Arcads is a creative tool for making advertising content. This plugin turns a product, a brief or a reference ad into finished ad creatives: video ads (UGC-style, cinematic short films, Pixar-style 3D, paper-collage animation, AI music and song ads), static image ads, Amazon listing images, and motion versions of existing statics.\n\nTypical tasks: find competitor ads in the Meta Ad Library for inspiration, clone the hook of a reference video for your brand, adapt a static ad to your product, write a script or song lyrics and generate the matching video, and restyle or animate existing footage and images.\n\nIt is built for marketers, growth teams, agencies and e-commerce brands who produce ads for Meta, TikTok and other social platforms.\n\nLimitations: an Arcads account is required, and every generation uses the credits included in that account. Competitor research needs a connected browser automation tool. Some skills stitch clips locally and need ffmpeg.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Generate video ads: UGC, cinematic, 3D animated and song ads, Generate static image ads and Amazon listing images, Clone the hook of a reference video ad for your brand, Adapt a competitor's static ad to your product, Research competitor ads in the Meta Ad Library, Animate static ads and images into short videos",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Arcads",
@@ -71676,24 +71506,24 @@
         },
         {
           "label": "Category",
-          "value": "Business & Operations",
+          "value": "Creativity",
           "links": []
         },
         {
           "label": "Website",
           "value": "",
           "links": [
-            "https://arcads.ai/"
+            "https://www.arcads.ai/"
           ]
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.10",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:10.586Z",
+      "detailCheckedAt": "2026-12-09T10:48:26.594Z",
       "translationAttemptRun": "40448357028:1",
       "translation": {
         "summary": "生成广告创意",
@@ -71709,12 +71539,7 @@
           "total_tokens": 1540
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:31.179Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:31.179Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a28d089f0cc8191b65dff43933d0adb": {
       "id": "plugin_asdk_app_6a28d089f0cc8191b65dff43933d0adb",
@@ -71727,7 +71552,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "广告创意",
       "legacySummaryOriginal": "Research ads and brands",
@@ -71742,7 +71567,7 @@
         },
         {
           "label": "Category",
-          "value": "Business & Operations",
+          "value": "Data & Analytics",
           "links": []
         },
         {
@@ -71754,12 +71579,12 @@
         },
         {
           "label": "Version",
-          "value": "2.1.0",
+          "value": "2.1.2",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:12.229Z",
+      "detailCheckedAt": "2026-12-09T10:48:28.748Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "研究广告与品牌",
@@ -71771,12 +71596,7 @@
         "reviewedAt": "2026-12-08T15:04:59.587Z",
         "translatedAt": "2026-12-08T15:04:59.587Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:33.693Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:33.693Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cdf9990c90819185974d8727ef9d73": {
       "id": "plugin_asdk_app_69cdf9990c90819185974d8727ef9d73",
@@ -71789,7 +71609,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "LinkedIn 广告",
       "legacySummaryOriginal": "Grow your business",
@@ -71822,7 +71642,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:13.894Z",
+      "detailCheckedAt": "2026-12-09T10:48:30.796Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "发展你的业务",
@@ -71834,12 +71654,7 @@
         "reviewedAt": "2026-12-08T15:04:59.646Z",
         "translatedAt": "2026-12-08T15:04:59.646Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:36.025Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:36.025Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694a7a6bdf1881918a8f015f21f376ce": {
       "id": "plugin_asdk_app_694a7a6bdf1881918a8f015f21f376ce",
@@ -71852,7 +71667,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "求职搜索",
       "legacySummaryOriginal": "Discover job opportunities",
@@ -71885,7 +71700,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:15.583Z",
+      "detailCheckedAt": "2026-12-09T10:48:32.824Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "发现工作机会",
@@ -71897,12 +71712,7 @@
         "reviewedAt": "2026-12-08T15:04:59.726Z",
         "translatedAt": "2026-12-08T15:04:59.726Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:38.291Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:38.291Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a75c25329c88191989f792e75b59181": {
       "id": "plugin_asdk_app_6a75c25329c88191989f792e75b59181",
@@ -71915,7 +71725,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找工作",
       "legacySummaryOriginal": "Search millions of live Jobs",
@@ -71942,12 +71752,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:17.250Z",
+      "detailCheckedAt": "2026-12-09T10:48:34.831Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "搜索数百万个实时职位",
@@ -71959,12 +71769,7 @@
         "reviewedAt": "2026-12-08T15:04:59.751Z",
         "translatedAt": "2026-12-08T15:04:59.751Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:40.556Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:40.556Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a463643f0ac8191828c01f481e1d3ea": {
       "id": "plugin_asdk_app_6a463643f0ac8191828c01f481e1d3ea",
@@ -71977,7 +71782,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "SEO 审计",
       "legacySummaryOriginal": "Improve your site's SEO",
@@ -72009,7 +71814,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:18.906Z",
+      "detailCheckedAt": "2026-12-09T10:48:36.997Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "改善网站 SEO",
@@ -72021,12 +71826,7 @@
         "reviewedAt": "2026-12-08T15:04:59.667Z",
         "translatedAt": "2026-12-08T15:04:59.667Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:42.997Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:42.997Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f0ffe2c6008191aaf507e1d354b284": {
       "id": "plugin_asdk_app_69f0ffe2c6008191aaf507e1d354b284",
@@ -72039,7 +71839,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "销售赋能",
       "legacySummaryOriginal": "Sales content workflows",
@@ -72067,12 +71867,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "3.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:20.633Z",
+      "detailCheckedAt": "2026-12-09T10:48:39.088Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "销售内容工作流",
@@ -72084,12 +71884,7 @@
         "reviewedAt": "2026-12-08T15:04:59.636Z",
         "translatedAt": "2026-12-08T15:04:59.636Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-11-30T09:09:45.341Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:45.341Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-15T05:30:21.032Z"
     },
     "plugin_asdk_app_69c1aef8ec908191b4c537b94a0b6d56": {
@@ -72103,7 +71898,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "营销智能体",
       "legacySummaryOriginal": "Marketing Insights from Adobe",
@@ -72136,7 +71931,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:22.431Z",
+      "detailCheckedAt": "2026-12-09T10:48:41.198Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "来自 Adobe 的营销洞察",
@@ -72148,12 +71943,7 @@
         "reviewedAt": "2026-12-08T15:04:59.604Z",
         "translatedAt": "2026-12-08T15:04:59.604Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:47.689Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:47.689Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a683d9ba010819192fad99cfc06a589": {
       "id": "plugin_asdk_app_6a683d9ba010819192fad99cfc06a589",
@@ -72166,7 +71956,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "WhatsApp 商务工具",
       "legacySummaryOriginal": "Manage WhatsApp CRM",
@@ -72199,7 +71989,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:24.134Z",
+      "detailCheckedAt": "2026-12-09T10:48:43.241Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理 WhatsApp CRM",
@@ -72211,12 +72001,7 @@
         "reviewedAt": "2026-12-08T15:04:59.654Z",
         "translatedAt": "2026-12-08T15:04:59.654Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:50.047Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:50.047Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0311e2fa788191a2f4ed717d855663": {
       "id": "plugin_asdk_app_6a0311e2fa788191a2f4ed717d855663",
@@ -72229,7 +72014,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "CRM",
       "legacySummaryOriginal": "Manage your OnePageCRM data.",
@@ -72262,7 +72047,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:25.901Z",
+      "detailCheckedAt": "2026-12-09T10:48:45.230Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理 OnePageCRM 数据",
@@ -72274,12 +72059,7 @@
         "reviewedAt": "2026-12-08T15:04:59.652Z",
         "translatedAt": "2026-12-08T15:04:59.652Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:52.397Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:52.397Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a02832083a48191929828b6c48d4ee9": {
       "id": "plugin_asdk_app_6a02832083a48191929828b6c48d4ee9",
@@ -72292,7 +72072,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "流程文档化",
       "legacySummaryOriginal": "By Tallyfy. Free.",
@@ -72324,7 +72104,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:27.526Z",
+      "detailCheckedAt": "2026-12-09T10:48:47.750Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "由 Tallyfy 提供的免费工具",
@@ -72336,12 +72116,7 @@
         "reviewedAt": "2026-12-08T15:04:59.658Z",
         "translatedAt": "2026-12-08T15:04:59.658Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:54.715Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:54.715Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69d32b5b29f88191acf54f9d48afc6e3": {
       "id": "plugin_asdk_app_69d32b5b29f88191acf54f9d48afc6e3",
@@ -72354,7 +72129,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "专利检索",
       "legacySummaryOriginal": "Search and analyze patents",
@@ -72387,7 +72162,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:29.214Z",
+      "detailCheckedAt": "2026-12-09T10:48:49.757Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "搜索和分析专利",
@@ -72399,12 +72174,7 @@
         "reviewedAt": "2026-12-08T15:04:59.714Z",
         "translatedAt": "2026-12-08T15:04:59.714Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:57.101Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:57.101Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1606dfad8c819190800c65ba5b56c4": {
       "id": "plugin_asdk_app_6a1606dfad8c819190800c65ba5b56c4",
@@ -72484,7 +72254,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "在线学习",
       "legacySummaryOriginal": "Interactive training with AI",
@@ -72516,7 +72286,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:30.953Z",
+      "detailCheckedAt": "2026-12-09T10:48:51.763Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "利用 AI 创建互动培训",
@@ -72528,12 +72298,7 @@
         "reviewedAt": "2026-12-08T15:04:59.580Z",
         "translatedAt": "2026-12-08T15:04:59.580Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:09:59.428Z",
-      "detailError": {
-        "at": "2026-11-29T09:09:59.428Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a2ea4d58190819195f5e8b78735ba97": {
       "id": "plugin_asdk_app_6a2ea4d58190819195f5e8b78735ba97",
@@ -72546,7 +72311,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "创建方案书",
       "legacySummaryOriginal": "Create proposals to send",
@@ -72578,7 +72343,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:32.615Z",
+      "detailCheckedAt": "2026-12-09T10:48:53.814Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "创建可发送的提案",
@@ -72590,12 +72355,7 @@
         "reviewedAt": "2026-12-08T15:04:59.593Z",
         "translatedAt": "2026-12-08T15:04:59.593Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:01.755Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:01.755Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69ce440db9d4819188bec0d04496486b": {
       "id": "plugin_asdk_app_69ce440db9d4819188bec0d04496486b",
@@ -72608,7 +72368,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "创建证书",
       "legacySummaryOriginal": "Issue certificates and badges",
@@ -72640,7 +72400,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:34.278Z",
+      "detailCheckedAt": "2026-12-09T10:48:55.866Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "颁发证书和徽章",
@@ -72652,12 +72412,7 @@
         "reviewedAt": "2026-12-08T15:04:59.686Z",
         "translatedAt": "2026-12-08T15:04:59.686Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:04.211Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:04.211Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a54afce16f0819181c79836ec0c701c": {
       "id": "plugin_asdk_app_6a54afce16f0819181c79836ec0c701c",
@@ -72670,7 +72425,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "社交媒体管理",
       "legacySummaryOriginal": "Social media management",
@@ -72702,7 +72457,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:35.934Z",
+      "detailCheckedAt": "2026-12-09T10:48:57.924Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "社交媒体管理",
@@ -72714,12 +72469,7 @@
         "reviewedAt": "2026-12-08T15:04:59.756Z",
         "translatedAt": "2026-12-08T15:04:59.756Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:06.555Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:06.555Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_697a6fa71cf0819180be837fb974e099": {
       "id": "plugin_asdk_app_697a6fa71cf0819180be837fb974e099",
@@ -72732,7 +72482,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Gmail 中的 CRM",
       "legacySummaryOriginal": "Streak CRM for Gmail",
@@ -72765,7 +72515,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:37.660Z",
+      "detailCheckedAt": "2026-12-09T10:49:00.096Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "Gmail 中的 Streak CRM",
@@ -72777,12 +72527,7 @@
         "reviewedAt": "2026-12-08T15:04:59.790Z",
         "translatedAt": "2026-12-08T15:04:59.790Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:08.939Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:08.939Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6981220f09208191afc299c6cb7a4979": {
       "id": "plugin_asdk_app_6981220f09208191afc299c6cb7a4979",
@@ -72795,14 +72540,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "客服工具",
       "legacySummaryOriginal": "Manage Pylon support issues",
       "legacyDescriptionSource": "Access Pylon's customer support platform directly from ChatGPT to search, manage, and resolve\ncustomer issues. Stay on top of your support queue while connecting ChatGPT's insights to real customer conversations.\nYou can use the Pylon app to:\n• Check your queue: \"What Pylon issues are assigned to me that need a response?\"\n• Research customers: \"Summarize recent issues from Acme Corp and flag any escalations.\"\n• Update issues: \"Mark the billing issue from Sarah as resolved and add a note that we issued a refund.\"",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Access Pylon's customer support platform directly from ChatGPT to search, manage, and resolve\ncustomer issues. Stay on top of your support queue while connecting ChatGPT's insights to real customer conversations.\n\nYou can use the Pylon app to:\n  • Check your queue: \"What Pylon issues are assigned to me that need a response?\"\n  • Research customers: \"Summarize recent issues from Acme Corp and flag any escalations.\"\n  • Update issues: \"Mark the billing issue from Sarah as resolved and add a note that we issued a refund.\"",
+      "description": "Access Pylon's customer support platform directly from Codex to search, manage, and resolve\ncustomer issues. Stay on top of your support queue while connecting Codex's insights to real customer conversations.\n\nYou can use the Pylon app to:\n  • Check your queue: \"What Pylon issues are assigned to me that need a response?\"\n  • Research customers: \"Summarize recent issues from Acme Corp and flag any escalations.\"\n  • Update issues: \"Mark the billing issue from Sarah as resolved and add a note that we issued a refund.\"",
       "information": [
         {
           "label": "Developer",
@@ -72828,7 +72573,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:39.359Z",
+      "detailCheckedAt": "2026-12-09T10:49:02.184Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理 Pylon 支持问题",
@@ -72840,12 +72585,7 @@
         "reviewedAt": "2026-12-08T15:04:59.768Z",
         "translatedAt": "2026-12-08T15:04:59.768Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:11.207Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:11.207Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a16d85dc80c819188101f703216b7da": {
       "id": "plugin_asdk_app_6a16d85dc80c819188101f703216b7da",
@@ -72858,14 +72598,19 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "亚马逊卖家工具",
       "legacySummaryOriginal": "Amazon seller analytics",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Tool4seller helps Amazon sellers inspect their authorized store, sales, profit, inventory, review, inbound shipment, advertising, and sales traffic data directly in ChatGPT. The app provides read-only business analytics so users can ask operational questions, compare performance, and review marketplace status without changing account data.",
+      "description": "tool4seller helps Amazon sellers review PPC performance and plan advertising changes in ChatGPT. Check campaigns, search terms, ACOS, ROAS, and Sponsored Products placement performance. Find search terms with spend but no attributed orders, compare placements, and review proposed bid, budget, and targeting changes.\n\nCreate Sponsored Products campaigns and apply supported advertising changes after you review and confirm them. View sales, profit, and inventory alongside advertising results. You can also research keywords and categories, track keyword rankings, update supported product listing fields, and reply to existing buyer conversations.\n\nYou need a tool4seller account with MCP access and the required Amazon account connections and permissions. Available features vary by marketplace and account permissions. Creating campaigns, changing data, and sending replies require your review and explicit confirmation. Results depend on available reports and data synchronization; recent advertising metrics may change as attribution data is updated.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Amazon PPC performance analysis, Search term and targeting analysis, Sponsored Products placement reports, Bid and budget changes with confirmation, Sponsored Products campaign creation, Sales, profit, and order analysis, Interactive business dashboard, Inventory alerts and FBA shipments, ABA keyword and category research, Product and competitor keyword tracking, Listing creation and confirmed updates, Buyer conversations and confirmed replies",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Tapcash Inc.",
@@ -72873,24 +72618,24 @@
         },
         {
           "label": "Category",
-          "value": "Business & Operations",
+          "value": "Data & Analytics",
           "links": []
         },
         {
           "label": "Website",
           "value": "",
           "links": [
-            "https://www.tool4seller.com/"
+            "https://www.tool4seller.com/ai/mcp/"
           ]
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.5.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:41.026Z",
+      "detailCheckedAt": "2026-12-09T10:49:04.402Z",
       "translationAttemptRun": "47234762359:1",
       "translation": {
         "summary": "亚马逊分析与广告工具",
@@ -72906,12 +72651,7 @@
           "total_tokens": 1428
         }
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-11-30T09:10:13.653Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:13.653Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T04:06:03.938Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -72929,13 +72669,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "AI 聊天机器人",
       "legacySummaryOriginal": "Build and manage AI Agents",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Quickchat AI lets people build, configure, deploy, test and improve their own customer-support AI Agents without leaving ChatGPT. Set an Agent up from a website or from a short interview, manage its knowledge base and its HTTP and remote MCP Actions, put it on channels, try it in chat, triage and resolve Inbox conversations, and review performance, ratings, CSAT and AI credit usage.",
+      "description": "Build, manage, and improve your Quickchat AI Agents from ChatGPT. Configure an Agent from your website or business details, try it with a real customer question, add knowledge and step-by-step Procedures for situations such as returns, choose when conversations hand off to your team, inspect conversations and customer feedback, and review performance over time. Test changes, build and debug AI Action workflows, and connect supported channels such as WhatsApp, Telegram, Instagram, Discord, Slack, and Email. Sign in to your Quickchat account to access only the Agents and conversations your role permits.",
       "information": [
         {
           "label": "Developer",
@@ -72956,12 +72696,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.2",
+          "value": "2.0.9",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:42.679Z",
+      "detailCheckedAt": "2026-12-09T10:49:06.528Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "构建和管理 AI 智能体",
@@ -72973,12 +72713,7 @@
         "reviewedAt": "2026-12-08T15:04:59.768Z",
         "translatedAt": "2026-12-08T15:04:59.768Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:15.958Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:15.958Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69beb572b93081918c8dbd97c7f6ae7e": {
       "id": "plugin_asdk_app_69beb572b93081918c8dbd97c7f6ae7e",
@@ -72991,15 +72726,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "B2B 数据",
       "legacySummaryOriginal": "Find leads, talent & linkedin",
       "legacyDescriptionSource": "DataForB2B helps sales, recruiting, and GTM teams with sales prospecting, candidate sourcing, talent mapping, and B2B data enrichment. It finds leads and candidates, surfaces funding rounds and hiring signals, searches jobs and LinkedIn or other social posts, and retrieves available work emails and contact details to prepare outreach.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "DataForB2B helps sales, recruiting, and GTM teams with sales prospecting, candidate sourcing, talent mapping, and B2B data enrichment. It finds leads and candidates, surfaces funding rounds and hiring signals, searches jobs and LinkedIn or other social posts, and retrieves available work emails and contact details to prepare outreach.",
+      "description": "DataForB2B gives ChatGPT structured access to hundreds of millions of professional profiles and companies, live job postings and social posts, plus verified contact data.\n\nSearch people with 150+ filters (title, seniority, skills, location, current or past company, company size, industry, funding, growth) and companies by category, keywords, headcount, funding stage, investors and hiring activity. Layer buying and hiring signals: companies that just raised, growing teams, live job postings, and posts by keyword with each post's engagers as leads. Enrich any profile or company with work history, firmographics, verified work emails, personal emails and phone numbers, in bulk.\n\nThree built-in playbooks turn a brief into a qualified list instead of raw results. Sales prospecting: define an ICP, find matching companies and decision makers, rank them by buying signals and enrich work emails. Talent sourcing: turn a hiring brief into precise filters, map talent pools and spot likely-to-move candidates. Deal sourcing: screen companies against an investment thesis or find repeat founders. Each playbook resolves filter values before searching, tests several approaches on real samples, and only spends enrichment credits on the shortlist you approve.\n\nSearches and enrichments consume credits from your DataForB2B account; empty result sets and failed enrichments are free. Requires a DataForB2B account and plan: https://dataforb2b.ai",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search people and companies with structured filters, Find companies and decision makers with structured search over people and companies, Rank prospects by buying signals: funding, hiring, headcount growth, intent posts, Source candidates and map talent pools at target companies, Screen startups against an investment thesis and find repeat founders, Enrich verified emails and phones only on the shortlist you approve",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "DataForB2B",
@@ -73019,12 +72759,12 @@
         },
         {
           "label": "Version",
-          "value": "3.0.0",
+          "value": "4.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:44.708Z",
+      "detailCheckedAt": "2026-12-09T10:49:08.580Z",
       "translationAttemptRun": "41778881938:1",
       "translation": {
         "summary": "人员及企业数据",
@@ -73040,12 +72780,7 @@
           "total_tokens": 1580
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:18.277Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:18.277Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f3d73626a48191bbd357acfd04db55": {
       "id": "plugin_asdk_app_69f3d73626a48191bbd357acfd04db55",
@@ -73058,7 +72793,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "关系智能",
       "legacySummaryOriginal": "Search, update, and prep deals",
@@ -73090,7 +72825,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:46.602Z",
+      "detailCheckedAt": "2026-12-09T10:49:10.668Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "搜索、更新并筹备交易",
@@ -73102,12 +72837,7 @@
         "reviewedAt": "2026-12-08T15:04:59.607Z",
         "translatedAt": "2026-12-08T15:04:59.607Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:20.612Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:20.612Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69f8dfd382048191829f4025e39c853e": {
       "id": "plugin_asdk_app_69f8dfd382048191829f4025e39c853e",
@@ -73120,7 +72850,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "人才搜索",
       "legacySummaryOriginal": "Find talent",
@@ -73142,17 +72872,17 @@
           "label": "Website",
           "value": "",
           "links": [
-            "https://seekout-search-mcp.seekout.io/"
+            "https://www.seekout.com/"
           ]
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.21",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:48.221Z",
+      "detailCheckedAt": "2026-12-09T10:49:12.726Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "发现人才",
@@ -73164,12 +72894,7 @@
         "reviewedAt": "2026-12-08T15:04:59.664Z",
         "translatedAt": "2026-12-08T15:04:59.664Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:22.949Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:22.949Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69c236abbea481918d9180a100abd6b0": {
       "id": "plugin_asdk_app_69c236abbea481918d9180a100abd6b0",
@@ -73182,14 +72907,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "AI 邮件",
       "legacySummaryOriginal": "Faster email for builders",
       "legacyDescriptionSource": "Nitrosend is the AI-native email marketing platform. Connect it to ChatGPT and control your entire email stack through conversation.\n\nWhat you can do:\n  * Create and send email campaigns with GPT/Codex written copy\n  * Build automation flows (welcome series, onboarding, win-back, cart abandonment)\n  * Send transactional email (password resets, receipts, verification)\n  * Manage contacts, lists, and segments\n  * Monitor email analytics and get improvement recommendations\n  * Design emails that match your brand automatically\nNitrosend learns your brand voice and gets smarter with every send. Bring your own sending infrastructure (SendGrid, SES, Postmark, Resend) or use ours. Unlimited contacts on every plan.\n\nBuilt by the team behind SmartrMail (10 billion emails, acquired 2022) and Sendicate (28,000 users).\n\nGet started: sign up at app.nitrosend.com, then connect Nitrosend from the ChatGPT App Directory.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Nitrosend is the AI-native email marketing platform. Connect it to ChatGPT and control your entire email stack through conversation.\n\nWhat you can do:\n- Create and send email campaigns with GPT/Codex written copy\n- Build automation flows (welcome series, onboarding, win-back, cart abandonment)\n- Send transactional email (password resets, receipts, verification)\n- Manage contacts, lists, and segments\n- Monitor email analytics and get improvement recommendations\n- Design emails that match your brand automatically\n\nNitrosend learns your brand voice and gets smarter with every send. Bring your own sending infrastructure (SendGrid, SES, Postmark, Resend) or use ours. Unlimited contacts on every plan.\n\nBuilt by the team behind SmartrMail (10 billion emails, acquired 2022) and Sendicate (28,000 users).\n\nGet started: sign up at app.nitrosend.com, then connect Nitrosend from the ChatGPT App Directory.",
+      "description": "Nitrosend is AI email marketing for ChatGPT. Build your email Brand Kit from your website, then write, design and send newsletters, email campaigns, automated email flows and transactional emails, and read and reply to email from a shared inbox, all from chat.\n\nEmail Brand Kit\nShare your website and Nitrosend builds an email Brand Kit with your logo, brand colours, fonts and tone of voice, so every newsletter, campaign and automated email looks and sounds like your brand.\n\nNewsletters and email campaigns\nWrite a newsletter or email campaign in your brand voice, with subject lines, preview text and a responsive email template. Preview it, send yourself a test email, then approve, schedule or send it to a list or segment. Use it for weekly newsletters, product announcements, launches, promotions and Black Friday email blasts.\n\nMarketing automation\nBuild automated email flows: welcome series, onboarding emails, abandoned cart and browse abandonment reminders, win-back and re-engagement, post-purchase, review requests, drip and nurture sequences. Trigger them from a signup form, a new list member, a Shopify order, an abandoned cart or an event your app sends. New flows start as drafts, and nothing goes live until you approve it.\n\nMigrate your contacts\nConnect Mailchimp or ActiveCampaign to bring over contacts, lists and subscription status, with unsubscribes and suppressions kept. Contacts exported from Klaviyo, MailerLite, Brevo (Sendinblue), Kit (ConvertKit), beehiiv, Substack, Constant Contact, Omnisend or any other platform import from a CSV file, then ChatGPT rebuilds the newsletters and flows you still need.\n\nTransactional emails\nSend receipts, order confirmations, shipping updates, alerts, magic links and password reset emails from your app with the Nitrosend REST API, SDK or Events API. Use Nitrosend's managed delivery, or bring your own SendGrid, Amazon SES, Postmark, Resend or Mailgun account.\n\nSignup forms, contacts and integrations\nAdd a signup form to Webflow, Squarespace, WordPress, Wix, Shopify or any website to grow your mailing list and send new subscribers a welcome email. Manage contacts, email lists, segments, tags and subscribers, import by CSV and verify email addresses. Shopify, HubSpot, Attio, Mailchimp and ActiveCampaign connect natively; any other tool or your own app, including Zapier and Make, can send contacts and events through the Events API.\n\nEmail copywriting and design\nAsk for subject line ideas, preview text, newsletter copy, promotional emails or follow-up emails in your tone of voice, then turn the copy into a responsive branded email template you can reuse across campaigns and flows.\n\nShared inbox and replies\nRead inbox conversations and reply, reply-all, Cc, Bcc and attach files. Stop a flow when someone replies, or let AI sort replies into categories and send the right next email automatically.\n\nDeliverability and analytics\nSet up your sending domain with SPF, DKIM and DMARC checks, monitor bounces and spam complaints, and keep emails out of spam. Email analytics show opens, clicks, bounces and unsubscribes for every campaign and flow, with benchmarks and what to fix first.\n\nSafe by design\nEvery campaign and flow is reviewed before launch: preview links, readiness checks and real blockers, a test email on request, and an explicit approval for the audience you chose. Unsubscribes, bounces and complaints are suppressed automatically.\n\nWho it is for\nFounders, ecommerce and Shopify brands, SaaS teams, creators, newsletter writers and agencies managing email marketing for several brands. Agencies switch between the accounts and brands they manage in one conversation.\n\nHow it works\nConnect Nitrosend, then sign in or create an account. Send from your brand's Nitrosend address with no DNS setup, or connect your own domain. Sending limits and safety checks apply, and nothing goes to your audience until you approve it. Plans, payments and provider credentials stay in the Nitrosend app, not in chat.",
       "information": [
         {
           "label": "Developer",
@@ -73210,12 +72935,12 @@
         },
         {
           "label": "Version",
-          "value": "2.1.4",
+          "value": "2.1.7",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:49.865Z",
+      "detailCheckedAt": "2026-12-09T10:49:14.791Z",
       "translationAttemptRun": "47377253512:1",
       "translation": {
         "summary": "电子邮件营销与邮箱",
@@ -73231,12 +72956,7 @@
           "total_tokens": 2082
         }
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:25.237Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:25.237Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T16:37:23.422Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -73254,15 +72974,20 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "邮件设计",
       "legacySummaryOriginal": "Analyze your email audience",
       "legacyDescriptionSource": "Flodesk helps users analyze email, subscriber, segment, workflow, form, and checkout performance; inspect and manage subscriber profiles and segment membership; and create reusable audience segments through ChatGPT.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Flodesk helps users analyze email, subscriber, segment, workflow, form, and checkout performance; inspect and manage subscriber profiles and segment membership; and create reusable audience segments through ChatGPT.",
+      "description": "Flodesk is email marketing and audience management built for creators and small businesses. This plugin lets you ask about your Flodesk account in plain language instead of clicking through reports, and act on your subscriber list without leaving the conversation.\n\nOn the reading side: overall open, click and unsubscribe rates across every campaign you've sent; a ranked view of individual emails by whichever metric you care about; engagement trends bucketed by day, week or month; and the send times your particular audience responds to. The same goes for your audience — list size and growth over time, how your segments compare, what rule a segment is built on, who received or opened a specific email, and the full profile of any individual subscriber. Signup form performance, automation workflow results and checkout revenue are covered too.\n\nOn the writing side, the plugin can create a subscriber, add or remove someone from a static segment, update a subscriber's profile fields, unsubscribe a person who asked off the list, and save a filtered audience as a new segment, filled once with whoever matches. A whole filtered group can be archived, unarchived, added to or removed from a segment, or exported to a CSV emailed to the account owner, each only after a preview of who matches. Each of those is a separate tool with its own annotations — nothing is bundled behind a generic \"action\" parameter — and the ones that change or remove existing data are marked destructive, so the assistant confirms before running them. Creating a subscriber never overwrites an existing record.\n\nConnect with the Flodesk account you already have, over OAuth. The plugin reads and writes only your own Flodesk data, and calls only Flodesk's own APIs. No tool writes, sends or schedules an email campaign.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Flodesk",
@@ -73282,12 +73007,12 @@
         },
         {
           "label": "Version",
-          "value": "0.6.1",
+          "value": "0.9.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:51.565Z",
+      "detailCheckedAt": "2026-12-09T10:49:16.824Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分析电子邮件受众",
@@ -73299,12 +73024,7 @@
         "reviewedAt": "2026-12-08T15:04:59.708Z",
         "translatedAt": "2026-12-08T15:04:59.708Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:27.585Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:27.585Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a01ab92a89881919b46e570b5fa48ac": {
       "id": "plugin_asdk_app_6a01ab92a89881919b46e570b5fa48ac",
@@ -73317,7 +73037,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找工作",
       "legacySummaryOriginal": "Recherche d'offres d'emploi",
@@ -73349,7 +73069,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:53.252Z",
+      "detailCheckedAt": "2026-12-09T10:49:18.884Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "搜索法国招聘信息",
@@ -73361,12 +73081,7 @@
         "reviewedAt": "2026-12-08T15:04:59.717Z",
         "translatedAt": "2026-12-08T15:04:59.717Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:29.852Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:29.852Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69aad7b5a4b8819190e174c77a58ff3f": {
       "id": "plugin_asdk_app_69aad7b5a4b8819190e174c77a58ff3f",
@@ -73379,7 +73094,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "保险工具",
       "legacySummaryOriginal": "Innovation Meets Insurance",
@@ -73411,7 +73126,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:54.971Z",
+      "detailCheckedAt": "2026-12-09T10:49:20.954Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "创新与保险相结合",
@@ -73423,12 +73138,7 @@
         "reviewedAt": "2026-12-08T15:04:59.723Z",
         "translatedAt": "2026-12-08T15:04:59.723Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:32.216Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:32.216Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a02b5f3d34c819197c6049d0263ac89": {
       "id": "plugin_asdk_app_6a02b5f3d34c819197c6049d0263ac89",
@@ -73441,7 +73151,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "现场服务管理",
       "legacySummaryOriginal": "Automate your trade business",
@@ -73473,7 +73183,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:56.647Z",
+      "detailCheckedAt": "2026-12-09T10:49:23.044Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "自动化管理技工服务业务",
@@ -73485,12 +73195,7 @@
         "reviewedAt": "2026-12-08T15:04:59.666Z",
         "translatedAt": "2026-12-08T15:04:59.666Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:34.515Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:34.515Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699d70a4f4588191822e8eb29f9900b3": {
       "id": "plugin_asdk_app_699d70a4f4588191822e8eb29f9900b3",
@@ -73503,7 +73208,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "销售拓客",
       "legacySummaryOriginal": "Prospect, research and engage",
@@ -73535,7 +73240,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:24:58.336Z",
+      "detailCheckedAt": "2026-12-09T10:49:25.129Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "寻找、研究和联系潜在客户",
@@ -73547,12 +73252,7 @@
         "reviewedAt": "2026-12-08T15:04:59.611Z",
         "translatedAt": "2026-12-08T15:04:59.611Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:36.841Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:36.841Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a0733f6c6b08191a7b2a5bf2d930999": {
       "id": "plugin_asdk_app_6a0733f6c6b08191a7b2a5bf2d930999",
@@ -73565,7 +73265,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "排名追踪",
       "legacySummaryOriginal": "Track SEO & AEO visibility",
@@ -73592,12 +73292,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:00.228Z",
+      "detailCheckedAt": "2026-12-09T10:49:27.179Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "追踪 SEO 和 AEO 可见度",
@@ -73609,12 +73309,7 @@
         "reviewedAt": "2026-12-08T15:04:59.735Z",
         "translatedAt": "2026-12-08T15:04:59.735Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:39.332Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:39.332Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a033addd77881918cea85cd71109f80": {
       "id": "plugin_asdk_app_6a033addd77881918cea85cd71109f80",
@@ -73627,7 +73322,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "合规",
       "legacySummaryOriginal": "Security and compliance",
@@ -73660,7 +73355,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:02.113Z",
+      "detailCheckedAt": "2026-12-09T10:49:29.191Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "安全与合规",
@@ -73672,12 +73367,7 @@
         "reviewedAt": "2026-12-08T15:04:59.805Z",
         "translatedAt": "2026-12-08T15:04:59.805Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:41.640Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:41.640Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1574e90fc081918d40eca0fac88821": {
       "id": "plugin_asdk_app_6a1574e90fc081918d40eca0fac88821",
@@ -73690,7 +73380,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "社交内容规划",
       "legacySummaryOriginal": "Manage all your social content",
@@ -73717,12 +73407,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.0",
+          "value": "2.1.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:03.757Z",
+      "detailCheckedAt": "2026-12-09T10:49:31.228Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理所有社交内容",
@@ -73734,12 +73424,7 @@
         "reviewedAt": "2026-12-08T15:04:59.762Z",
         "translatedAt": "2026-12-08T15:04:59.762Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:43.990Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:43.990Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a7686afe360819196fa3d81dd681aa9": {
       "id": "plugin_asdk_app_6a7686afe360819196fa3d81dd681aa9",
@@ -73752,7 +73437,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "人才搜索",
       "legacySummaryOriginal": "Source with agents & insights",
@@ -73784,7 +73469,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:05.594Z",
+      "detailCheckedAt": "2026-12-09T10:49:33.282Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "与智能体和洞察一起寻访人才",
@@ -73796,12 +73481,7 @@
         "reviewedAt": "2026-12-08T15:04:59.726Z",
         "translatedAt": "2026-12-08T15:04:59.726Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:46.297Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:46.297Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_696cff9a48cc8191b5c0e3c7c8f8c740": {
       "id": "plugin_asdk_app_696cff9a48cc8191b5c0e3c7c8f8c740",
@@ -73878,7 +73558,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "找网红博主",
       "legacySummaryOriginal": "Search influencers instantly",
@@ -73910,7 +73590,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:12.613Z",
+      "detailCheckedAt": "2026-12-09T10:49:35.309Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "即时搜索网红创作者",
@@ -73922,12 +73602,7 @@
         "reviewedAt": "2026-12-08T15:04:59.717Z",
         "translatedAt": "2026-12-08T15:04:59.717Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:48.615Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:48.615Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a06321dcb688191b070094cd1112a7e": {
       "id": "plugin_asdk_app_6a06321dcb688191b070094cd1112a7e",
@@ -73940,7 +73615,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "面试记录",
       "legacySummaryOriginal": "Analyze interview data",
@@ -73965,7 +73640,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:14.376Z",
+      "detailCheckedAt": "2026-12-09T10:49:37.424Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分析面试数据",
@@ -73977,12 +73652,7 @@
         "reviewedAt": "2026-12-08T15:04:59.747Z",
         "translatedAt": "2026-12-08T15:04:59.747Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:50.921Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:50.921Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a3d93b924488191bdb7eb40fc4219e6": {
       "id": "plugin_asdk_app_6a3d93b924488191bdb7eb40fc4219e6",
@@ -74061,7 +73731,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "收入信任",
       "legacySummaryOriginal": "Discover verified startups",
@@ -74093,7 +73763,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:16.123Z",
+      "detailCheckedAt": "2026-12-09T10:49:39.439Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "发现经过验证的初创公司",
@@ -74105,12 +73775,7 @@
         "reviewedAt": "2026-12-08T15:04:59.802Z",
         "translatedAt": "2026-12-08T15:04:59.802Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:53.149Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:53.149Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_699652da05808191891ee313009645ca": {
       "id": "plugin_asdk_app_699652da05808191891ee313009645ca",
@@ -74187,7 +73852,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "社交发布",
       "legacySummaryOriginal": "Draft and review posts",
@@ -74220,7 +73885,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:19.813Z",
+      "detailCheckedAt": "2026-12-09T10:49:41.671Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "起草和审阅帖子",
@@ -74232,12 +73897,7 @@
         "reviewedAt": "2026-12-08T15:04:59.765Z",
         "translatedAt": "2026-12-08T15:04:59.765Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:55.489Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:55.489Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69cb793cea0c8191ae8781e11beb2848": {
       "id": "plugin_asdk_app_69cb793cea0c8191ae8781e11beb2848",
@@ -74313,7 +73973,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "方案与账单",
       "legacySummaryOriginal": "Manage client work",
@@ -74345,7 +74005,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:23.367Z",
+      "detailCheckedAt": "2026-12-09T10:49:43.713Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "管理客户工作",
@@ -74357,12 +74017,7 @@
         "reviewedAt": "2026-12-08T15:04:59.639Z",
         "translatedAt": "2026-12-08T15:04:59.639Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:10:57.824Z",
-      "detailError": {
-        "at": "2026-11-29T09:10:57.824Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6952abb0d70881919c298489ca08208a": {
       "id": "plugin_asdk_app_6952abb0d70881919c298489ca08208a",
@@ -74375,14 +74030,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "语音内容",
       "legacySummaryOriginal": "Get human insight on any topic",
       "legacyDescriptionSource": "The human intelligence layer for AI. OriginalVoices gives ChatGPT instant access to real human perspectives - so you can ground decisions and AI outputs in what your target audience actually thinks, feels, and values. Instead of guessing or relying on assumptions, get authentic feedback from real people directly inside ChatGPT. Share ideas, test messaging, validate concepts, or explore what matters to any audience - and use those insights to understand your audience, inform better decisions and create more targeted AI outputs. With OriginalVoices, you can: * Define any target audience * Share anything - questions, links, copy, product concepts, campaign ideas * Get instant responses from our network of tens of thousands of Digital Twins - AI representations of real people, each owned, trained, and validated by the person they represent What you can use OriginalVoices for * OriginalVoices brings real human intelligence into ChatGPT - turning every conversation into an opportunity to understand and act on authentic audience perspectives. * Test messaging, copy, or creative concepts with your target audience * Understand what people care about and why it matters to them * Get feedback on landing pages, product ideas, or campaign strategies * Create content and ads that",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "The human intelligence layer for AI.\n\nOriginalVoices gives ChatGPT instant access to real human perspectives - so you can ground decisions and AI outputs in what your target audience actually thinks, feels, and values.\n\nInstead of guessing or relying on assumptions, get authentic feedback from real people directly inside ChatGPT. Share ideas, test messaging, validate concepts, or explore what matters to any audience - and use those insights to understand your audience, inform better decisions and create more targeted AI outputs.\n\nWith OriginalVoices, you can:\n- Define any target audience\n- Share anything - questions, links, copy, product concepts, campaign ideas\n- Get instant responses from our network of tens of thousands of Digital Twins - AI representations of real people, each owned, trained, and validated by the person they represent\n\nWhat you can use OriginalVoices for\n- OriginalVoices brings real human intelligence into ChatGPT - turning every conversation into an opportunity to understand and act on authentic audience perspectives.\n- Test messaging, copy, or creative concepts with your target audience\n- Understand what people care about and why it matters to them\n- Get feedback on landing pages, product ideas, or campaign strategies\n- Create content and ads that resonates with specific audiences\n- Compare perspectives across different demographics or segments\n- Conduct qualitative research without the wait\n\nHow it works\n- Tag OriginalVoices in ChatGPT\n- Describe your target audience (e.g., \"parents of toddlers in the UK,\" \"Gen Z interested in sustainability,\" \"small business owners\")\n- Share what you want feedback on - a question, a URL, an idea, copy you've written - anything\n- OriginalVoices identifies relevant Digital Twins and gathers their responses. Individual perspectives are returned directly in ChatGPT, giving you real human context to inform decisions and shape outputs.\n- Get started with the OriginalVoices ChatGPT App today - and bring real human insight into your AI workflows.",
+      "description": "Ask Digital Twins what your audience thinks, without leaving ChatGPT.\n\nOriginalVoices connects ChatGPT to a network of Digital Twins. Each Twin represents a real person: it is built from their data, experiences and opinions, and owned and trained by that person. Answers are generated by the Twins.\n\nDescribe who you want to hear from and what you want to know. Paste the copy, tagline, concept or options you want feedback on, and get individual answers from matching Twins, with percentages when they choose between options.\n\nUse it inside ChatGPT to:\n\n• Test ideas: concepts, names and pricing\n• Test creative: ads, taglines and messages\n• Understand customers and compare how segments react\n• Find out which product features people would pay for\n\nTry prompts like:\n\n@OriginalVoices, ask UK parents of toddlers which of these snack names they prefer: Crunchy Critters, Little Bites, Tiny Munch\n@OriginalVoices, compare how US millennials and Gen X react to the tagline \"Banking that gets out of your way\"\n@OriginalVoices, ask US dog owners what makes them try a new dog food brand\n\nCurrently supports US and UK audiences, with more regions coming soon.",
       "information": [
         {
           "label": "Developer",
@@ -74403,12 +74058,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:25.031Z",
+      "detailCheckedAt": "2026-12-09T10:49:45.784Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "获取任何主题的人类洞察",
@@ -74420,12 +74075,7 @@
         "reviewedAt": "2026-12-08T15:04:59.653Z",
         "translatedAt": "2026-12-08T15:04:59.653Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:00.128Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:00.128Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6994f3546cec819184a464f0089ca8d6": {
       "id": "plugin_asdk_app_6994f3546cec819184a464f0089ca8d6",
@@ -74438,7 +74088,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "法律服务",
       "legacySummaryOriginal": "Get legal info for business",
@@ -74471,7 +74121,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:26.772Z",
+      "detailCheckedAt": "2026-12-09T10:49:47.824Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "获取企业法律信息",
@@ -74483,12 +74133,7 @@
         "reviewedAt": "2026-12-08T15:04:59.645Z",
         "translatedAt": "2026-12-08T15:04:59.645Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:02.466Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:02.466Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_694340ec31b48191bc2606abc58af373": {
       "id": "plugin_asdk_app_694340ec31b48191bc2606abc58af373",
@@ -74501,7 +74146,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "个人主页链接",
       "legacySummaryOriginal": "Find creators on Linktree",
@@ -74533,7 +74178,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:28.432Z",
+      "detailCheckedAt": "2026-12-09T10:49:49.878Z",
       "translationAttemptRun": "37707762270:1",
       "translation": {
         "summary": "在 Linktree 上查找创作者",
@@ -74545,12 +74190,7 @@
         "reviewedAt": "2026-12-08T15:04:59.741Z",
         "translatedAt": "2026-12-08T15:04:59.741Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:04.837Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:04.837Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a7c7cfea0348191bacb17dbe8f98c5e": {
       "id": "plugin_asdk_app_6a7c7cfea0348191bacb17dbe8f98c5e",
@@ -74563,13 +74203,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "电商数据分析",
       "legacySummaryOriginal": "Analyze e-commerce data",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Triple Whale helps users analyze connected e-commerce stores in ChatGPT by retrieving store context, configured KPIs, attribution results, metric-change explanations, documentation, and read-only warehouse query results.",
+      "description": "Triple Whale helps e-commerce teams explore industry benchmarks and understand their own business performance in ChatGPT. Browse aggregated industry benchmarks without a Triple Whale account, filter by industry and business size, and compare self-reported metrics with cohort distributions. Benchmark date-filtered percentiles are snapshot-based estimates.\n\nConnect a Triple Whale account to explore interactive Summary and Attribution dashboards using authorized store data. Adjust dates and comparisons, customize displayed metrics, drill into channels and campaigns, and switch between or combine eligible authorized shops. Browse integrations, start supported source-connection flows, and follow reported import status.\n\nStore reports require authorization and applicable account entitlements. Available metrics depend on connected sources and imported data. The plugin also supports metric explanations, documentation lookup, and read-only warehouse queries.",
       "information": [
         {
           "label": "Capabilities",
@@ -74600,7 +74240,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:30.092Z",
+      "detailCheckedAt": "2026-12-09T10:49:51.918Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分析电商数据",
@@ -74612,12 +74252,7 @@
         "reviewedAt": "2026-12-08T15:04:59.801Z",
         "translatedAt": "2026-12-08T15:04:59.801Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:07.165Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:07.165Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_695ba18f3294819196bbe3bdc5630bf3": {
       "id": "plugin_asdk_app_695ba18f3294819196bbe3bdc5630bf3",
@@ -74630,14 +74265,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "媒体监测",
       "legacySummaryOriginal": "Analyze online discussions",
       "legacyDescriptionSource": "Bring your Brand24 insights directly into ChatGPT.\n\nThe Brand24 app in ChatGPT gives you instant access to social listening insights through simple conversations. Instead of digging through dashboards, exporting reports, or manually analyzing mentions, you can ask ChatGPT questions about your brand, competitors or campaigns and get answers based on your Brand24 data.\nWhether you're a marketer, PR specialist, agency, or analyst, Brand24 app helps you turn online conversations into actionable insights in seconds.\nWhat can you ask ChatGPT?\n\"What's the current sentiment around my brand?\" - Instantly understand how people feel about your brand and identify the topics driving positive or negative conversations.\n\"Summarize my project from the last 30 days.\" - Get a concise overview of key trends, spikes in mentions, sentiment changes, and the most important discussions.\n\"Compare my brand with competitors.\" - Analyze share of voice, sentiment, reach, and discussion volume across multiple brands without building reports manually.\n\"What caused this spike in mentions?\" - Quickly identify the events behind sudden increases in visibility.\nBrand24 app makes ChatGPT more than just an AI assistant - it becomes a powerful source of real-time brand, market, and competitor intelligence powered by your Brand24 projects.",
       "lastSeenAt": "2026-12-09T10:19:18.474Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Bring your Brand24 insights directly into ChatGPT.\n\nThe Brand24 app in ChatGPT gives you instant access to social listening insights through simple conversations. Instead of digging through dashboards, exporting reports, or manually analyzing mentions, you can ask ChatGPT questions about your brand, competitors or campaigns and get answers based on your Brand24 data.\n\nWhether you're a marketer, PR specialist, agency, or analyst, Brand24 app helps you turn online conversations into actionable insights in seconds.\n\nWhat can you ask ChatGPT?\n\"What's the current sentiment around my brand?\" - Instantly understand how people feel about your brand and identify the topics driving positive or negative conversations.\n\"Summarize my project from the last 30 days.\" - Get a concise overview of key trends, spikes in mentions, sentiment changes, and the most important discussions.\n\"Compare my brand with competitors.\" - Analyze share of voice, sentiment, reach, and discussion volume across multiple brands without building reports manually.\n\"What caused this spike in mentions?\" - Quickly identify the events behind sudden increases in visibility.\n\nBrand24 app makes ChatGPT more than just an AI assistant - it becomes a powerful source of real-time brand, market, and competitor intelligence powered by your Brand24 projects.",
+      "description": "The Brand24 app in Codex lets marketing and PR teams instantly explore brand mentions, sentiment, and media coverage using simple prompts.\nSummarize conversations, track brand reputation, analyze trends over time, and uncover key discussion sources across social media, news, blogs, and forums without leaving Codex.\n\nFrom spotting emerging issues to understanding audience perception and campaign impact, Codex interprets Brand24 data in real time, helping marketers and PR specialists move from monitoring to insight and action with no extra setup.",
       "information": [
         {
           "label": "Developer",
@@ -74663,7 +74298,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:32.384Z",
+      "detailCheckedAt": "2026-12-09T10:49:53.924Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "分析线上讨论",
@@ -74675,12 +74310,7 @@
         "reviewedAt": "2026-12-08T15:04:59.613Z",
         "translatedAt": "2026-12-08T15:04:59.613Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:09.586Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:09.586Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a394c40dfd8819184fb454831d65dd3": {
       "id": "plugin_asdk_app_6a394c40dfd8819184fb454831d65dd3",
@@ -74693,7 +74323,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "EOS 工具",
       "legacySummaryOriginal": "Run your company in ChatGPT",
@@ -74720,12 +74350,12 @@
         },
         {
           "label": "Version",
-          "value": "2.1.0",
+          "value": "3.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:34.049Z",
+      "detailCheckedAt": "2026-12-09T10:49:56.131Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "在 ChatGPT 中运营公司",
@@ -74737,12 +74367,7 @@
         "reviewedAt": "2026-12-08T15:04:59.790Z",
         "translatedAt": "2026-12-08T15:04:59.790Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:12.017Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:12.017Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a57c4cc72508191ad0192ed8b302b1c": {
       "id": "plugin_asdk_app_6a57c4cc72508191ad0192ed8b302b1c",
@@ -74755,7 +74380,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "战略工具",
       "legacySummaryOriginal": "AI Strategic Management",
@@ -74787,7 +74412,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:35.856Z",
+      "detailCheckedAt": "2026-12-09T10:49:58.192Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "AI 战略管理",
@@ -74799,12 +74424,7 @@
         "reviewedAt": "2026-12-08T15:04:59.790Z",
         "translatedAt": "2026-12-08T15:04:59.790Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:14.353Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:14.353Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a27216254c88191b7b96690c296a550": {
       "id": "plugin_asdk_app_6a27216254c88191b7b96690c296a550",
@@ -74817,7 +74437,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "HR 平台",
       "legacySummaryOriginal": "Lattice, wherever you work.",
@@ -74849,7 +74469,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:37.565Z",
+      "detailCheckedAt": "2026-12-09T10:50:00.217Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "随时随地使用 Lattice",
@@ -74861,12 +74481,7 @@
         "reviewedAt": "2026-12-08T15:04:59.738Z",
         "translatedAt": "2026-12-08T15:04:59.738Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:16.724Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:16.724Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1406641678819185c31e8ebd379a62": {
       "id": "plugin_asdk_app_6a1406641678819185c31e8ebd379a62",
@@ -74942,7 +74557,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "媒体监测",
       "legacySummaryOriginal": "Intelligence you can act on",
@@ -74975,7 +74590,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:41.291Z",
+      "detailCheckedAt": "2026-12-09T10:50:02.287Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "可付诸行动的洞察",
@@ -74987,12 +74602,7 @@
         "reviewedAt": "2026-12-08T15:04:59.746Z",
         "translatedAt": "2026-12-08T15:04:59.746Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:19.859Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:19.859Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a672c7aa740819188b2138f730487b5": {
       "id": "plugin_asdk_app_6a672c7aa740819188b2138f730487b5",
@@ -75005,7 +74615,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "Enginy 工具",
       "legacySummaryOriginal": "Find and reach B2B contacts",
@@ -75037,7 +74647,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:25:43.314Z",
+      "detailCheckedAt": "2026-12-09T10:50:04.461Z",
       "translationAttemptRun": "37418628815:1",
       "translation": {
         "summary": "查找并联系 B2B 联系人",
@@ -75049,12 +74659,7 @@
         "reviewedAt": "2026-12-08T15:04:59.702Z",
         "translatedAt": "2026-12-08T15:04:59.702Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-11-30T09:11:22.744Z",
-      "detailError": {
-        "at": "2026-11-29T09:11:22.744Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_69ef3e92e16c81918e81d5597ced8441": {
       "id": "plugin_asdk_app_69ef3e92e16c81918e81d5597ced8441",
@@ -562447,9 +562052,9 @@
     "runId": "48279317173",
     "runAttempt": "1",
     "startedAt": "2026-12-09T10:17:24.168Z",
-    "updatedAt": "2026-12-09T10:44:56.947Z",
+    "updatedAt": "2026-12-09T10:50:04.461Z",
     "mode": "incremental",
-    "detailRequests": 703,
+    "detailRequests": 796,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
@@ -562460,11 +562065,11 @@
     "stats": {
       "total": 6258,
       "details": 6258,
-      "translated": 3791,
+      "translated": 3772,
       "missing": 16,
       "removed": 1443,
-      "pendingDetails": 2981,
-      "pendingTranslations": 2467
+      "pendingDetails": 2888,
+      "pendingTranslations": 2486
     }
   }
 }
