@@ -15832,7 +15832,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "管理营销内容",
       "legacySummaryOriginal": "Manage marketing content",
@@ -15864,7 +15864,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T03:58:28.233Z",
+      "detailCheckedAt": "2026-12-10T13:41:27.338Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "管理营销内容",
@@ -15876,12 +15876,7 @@
         "reviewedAt": "2026-12-09T17:34:35.753Z",
         "translatedAt": "2026-12-09T17:34:35.753Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-09T10:33:44.840Z",
-      "detailError": {
-        "at": "2026-12-08T10:33:44.840Z",
-        "message": "Page not ready, HTTP 403, Just a moment..."
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6949dd4e2608819189e651a8086079cb": {
       "id": "plugin_asdk_app_6949dd4e2608819189e651a8086079cb",
@@ -15894,14 +15889,14 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "与营销数据对话",
       "legacySummaryOriginal": "Talk to your marketing data",
       "legacyDescriptionSource": "Adzviser brings your marketing data into ChatGPT.\n\nConnect platforms like Google Ads, Meta Ads, Shopify, and more, then ask questions in plain language to retrieve live campaign data. Instead of exporting reports or switching between dashboards, you can explore performance, compare time periods, and analyze metrics directly in chat.\nPopular data sources customers connect include: Google Ads, Meta (Facebook) Ads, Instagram, GA4, Google Search Console, LinkedIn Ads, TikTok Ads, Pinterest Ads, YouTube Analytics, Google Business Profile, HubSpot, Salesforce, Snapchat Ads, Klaviyo, Amazon Ads, Microsoft Ads (Bing), Google Merchant Center, Apple Ads, DV360, Reddit Ads, WooCommerce, X (Twitter) Ads and more.",
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Adzviser brings your marketing data into ChatGPT.\n\nConnect platforms like Google Ads, Meta Ads, Shopify, and more, then ask questions in plain language to retrieve live campaign data. Instead of exporting reports or switching between dashboards, you can explore performance, compare time periods, and analyze metrics directly in chat.\n\nPopular data sources customers connect include: Google Ads, Meta (Facebook) Ads, Instagram, GA4, Google Search Console, LinkedIn Ads, TikTok Ads, Pinterest Ads, YouTube Analytics, Google Business Profile, HubSpot, Salesforce, Snapchat Ads, Klaviyo, Amazon Ads, Microsoft Ads (Bing), Google Merchant Center, Apple Ads, DV360, Reddit Ads, WooCommerce, X (Twitter) Ads and more.",
+      "description": "Talk to your marketing and sales data. Make changes to your accounts in the same chat.\n\nAdzviser connects ChatGPT to platforms like Google Ads, Meta Ads, GA4, Shopify, and HubSpot. Ask questions in plain language to compare ad spend and conversions, track website traffic and search clicks, or see how store orders and sales change over time. Break down results by campaign, channel, or other available dimensions without exporting a CSV.\n\nFor example, ask “Which campaigns spent more last week but generated fewer conversions?” Once you’ve reviewed the results, tell ChatGPT which campaign to edit and what to change. Preview the proposed edit, then apply it to your connected account. Available changes depend on the platform and your account permissions.\n\nSupported data sources\n\nAdvertising\nGoogle Ads, Meta (Facebook) Ads, ChatGPT Ads, Microsoft Ads (Bing), LinkedIn Ads, TikTok Ads, Pinterest Ads, Snapchat Ads, X (Twitter) Ads, Reddit Ads, Amazon Ads, Amazon DSP, Apple Ads, Spotify Ads, AdRoll, Criteo, Instacart, MNTN, Vibe.co, The Trade Desk, Yahoo DSP, Display & Video 360 (DV360), Search Ads 360 (SA360), and Campaign Manager 360 (CM360).\n\nAnalytics and search\nGoogle Analytics 4 (GA4), Adobe Analytics, Matomo, Google Search Console, Bing Webmaster Tools, Google Business Profile, and Google PageSpeed Insights.\n\nSocial media\nFacebook Insights (pages and posts), Instagram Insights (profiles and posts), LinkedIn Company Pages, TikTok Organic, Pinterest Organic, Threads Insights, YouTube Analytics, and Sprout Social.\n\nE-commerce\nShopify, WooCommerce, BigCommerce, Amazon Seller Central, Amazon Vendor Central, eBay, TikTok Shop, and Google Merchant Center.\n\nCRM, email and call tracking\nHubSpot, Salesforce, Zoho CRM, Pipedrive, ActiveCampaign, Klaviyo, Mailchimp, Marketo, Omnisend, CallRail, and CallTrackingMetrics.\n\nPublic ad libraries\nGoogle Ads Transparency Center and Meta Ad Library.",
       "information": [
         {
           "label": "Developer",
@@ -15910,7 +15905,7 @@
         },
         {
           "label": "Category",
-          "value": "Productivity",
+          "value": "Data & Analytics",
           "links": []
         },
         {
@@ -15922,12 +15917,12 @@
         },
         {
           "label": "Version",
-          "value": "4.0.0",
+          "value": "6.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T03:58:29.918Z",
+      "detailCheckedAt": "2026-12-10T13:41:29.400Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "与营销数据对话",
@@ -15939,12 +15934,7 @@
         "reviewedAt": "2026-12-09T17:34:35.521Z",
         "translatedAt": "2026-12-09T17:34:35.521Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-09T10:34:51.965Z",
-      "detailError": {
-        "at": "2026-12-08T10:34:51.965Z",
-        "message": "Page not ready, HTTP 403, Just a moment..."
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a27d8c19cd0819192c024710ccd05fc": {
       "id": "plugin_asdk_app_6a27d8c19cd0819192c024710ccd05fc",
@@ -15957,7 +15947,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "管理知识库内容",
       "legacySummaryOriginal": "Manage knowledge base content",
@@ -15989,7 +15979,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T03:58:31.638Z",
+      "detailCheckedAt": "2026-12-10T13:41:31.482Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "管理知识库内容",
@@ -16001,12 +15991,7 @@
         "reviewedAt": "2026-12-09T17:34:35.645Z",
         "translatedAt": "2026-12-09T17:34:35.645Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-09T10:35:59.083Z",
-      "detailError": {
-        "at": "2026-12-08T10:35:59.083Z",
-        "message": "Page not ready, HTTP 403, Just a moment..."
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a26e97eb2fc8191b15ee022314a29f3": {
       "id": "plugin_asdk_app_6a26e97eb2fc8191b15ee022314a29f3",
@@ -227967,10 +227952,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-10T11:59:19.461Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-11T13:41:35.778Z",
       "detailError": {
-        "at": "2026-12-09T11:59:19.461Z",
+        "at": "2026-12-10T13:41:35.778Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228031,10 +228016,10 @@
         "reviewedAt": "2026-12-09T17:34:35.714Z",
         "translatedAt": "2026-12-09T17:34:35.714Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-10T11:59:56.739Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-11T13:42:13.174Z",
       "detailError": {
-        "at": "2026-12-09T11:59:56.739Z",
+        "at": "2026-12-10T13:42:13.174Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228210,11 +228195,11 @@
         "reviewedAt": "2026-12-09T17:34:35.722Z",
         "translatedAt": "2026-12-09T17:34:35.722Z"
       },
-      "detailFailures": 17,
+      "detailFailures": 18,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-10T12:02:11.339Z",
+      "detailNextAttemptAt": "2026-12-11T13:43:20.488Z",
       "detailError": {
-        "at": "2026-12-09T12:02:11.339Z",
+        "at": "2026-12-10T13:43:20.488Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228338,11 +228323,11 @@
         "reviewedAt": "2026-12-09T17:34:35.775Z",
         "translatedAt": "2026-12-09T17:34:35.775Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:36.039Z",
+      "detailFailures": 17,
+      "detailNextAttemptAt": "2026-12-11T13:44:27.789Z",
       "detailError": {
-        "at": "2026-11-30T09:38:36.039Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-10T13:44:27.789Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_6aad311433008191b8b47c37cad44937": {
@@ -408026,15 +408011,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-01T15:00:26.958Z",
-      "detailDue": true,
-      "detailFailures": 3,
-      "detailNextAttemptAt": "2026-12-04T06:53:20.284Z",
-      "detailError": {
-        "at": "2026-12-04T02:53:20.284Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-06T06:29:50.521Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write, Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ByteDance Pte. Ltd.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.capcut.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.7",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-06T06:29:50.521Z",
+      "description": "Create and edit with CapCut, right in your ChatGPT conversation. Enjoy an all-in-one creative workflow, from uploading footage and planning edits to adding finishing touches and delivering an editable video. It's ideal for product promotion, social media content, ads, everyday video editing, and AI filmmaking.\n\nHere's what you can do:\n\n- **Edit videos:** Send one or more videos or images, describe how you want them edited, and let AI handle the rest. Ask CapCut to make changes as needed and get both a finished video and an editable draft. CapCut can automatically select highlights from multiple clips or long videos, create different cuts from the same footage, and edit your footage in the style of viral videos.\n- **Find templates:** Describe what you want to create and quickly find templates that match your idea. Click a template to preview it and open it in CapCut to create your own video.\n- **Generate videos and images:** Generate videos from text prompts alone or with reference images, videos, and audio. Choose from a variety of AI models and customize resolution, aspect ratio, and duration before generating. Video and image generation uses your CapCut credits, and the results are automatically saved to a project in CapCut.\n- **Add music and effects:** Add music, sound effects, text, visual effects, transitions, and filters to your videos, and ask CapCut to change them as needed.\n- **Auto captions:** Automatically generate captions from video or audio in multiple languages. Customize your captions by changing the text color and size, applying text effects, and more.\n- **Create animations:** Generate motion graphics, vector animations, and explainer videos with AI-written code instead of a video generation model. You can continue editing your creations in CapCut.\n- **Create and edit presentations:** Generate presentations in HTML format using the presentation skill. Preview and edit slides directly in the browser panel alongside the chat.\n\nOn ChatGPT web and mobile, you can currently only edit videos and find templates with CapCut. All features are available in the ChatGPT desktop app. Some features require a subscription, credits, or both. Purchases can only be made in CapCut.\n\nTo get started, connect your CapCut account, then tell CapCut what you'd like to create or edit.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:27.235Z"
     },
     "plugin_asdk_app_6b04bdd8fac081918b9fd56655978bae": {
       "id": "plugin_asdk_app_6b04bdd8fac081918b9fd56655978bae",
@@ -425720,7 +425731,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Search Indian government tenders available to your connected Tenderkart account, review saved-filter updates, look up tender details, read a tender document's text page by page, and prepare temporary download links. Any Tenderkart account can connect; what it sees and how many requests it can make follow the account's plan. Tenderkart is read-only in ChatGPT and Codex: it cannot edit your account, change saved filters, submit bids, or act on a procurement portal. Always verify deadlines, eligibility, corrigenda, and submission requirements against the official tender documents and source portal.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search Indian government tenders, Sync saved-filter tender updates, Look up tenders by reference, Read tender details and document lists, Prepare temporary document download links, Read tender documents page by page: PDF, Word, Excel and zip",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Autopilot Labs Private Limited",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://tenderkart.in/mcp-setup"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:29.300Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac91ba294388191986ab10a1387d8e7": {
       "id": "plugin_asdk_app_6ac91ba294388191986ab10a1387d8e7",
@@ -425735,7 +425779,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "TranscriptLab turns YouTube videos and audio or video files into clean, searchable text inside ChatGPT. Paste a YouTube link to pull the video's existing caption track in the language you choose, or attach an audio or video file and transcribe it with speech-to-text. Every transcript you deliver lands in your library, where you can search or quote it, open it again later, download it as TXT, SRT, VTT, Markdown, or JSON, and ask ChatGPT to summarize it, outline chapters, or pull key quotes.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "TranscriptLab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://transcriptlab.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:31.476Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aed17c309b08191b6ed162c57e695b8": {
       "id": "plugin_asdk_app_6aed17c309b08191b6ed162c57e695b8",
@@ -425750,7 +425827,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create and edit images with Recraft. Generate images, illustrations and logos from text, as raster images or SVG vector files. Vectorize images to SVG, upscale them, remove or replace backgrounds, and edit images with text instructions. Generation runs on Recraft V4.1 or third-party models such as GPT Image and Nano Banana. Intended for designers and other visual creators. Connect your Recraft account through OAuth. Image operations consume credits from your Recraft plan. This integration does not process purchases or payments.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Recraft AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.recraft.ai/docs/mcp-reference/remote-server"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:33.572Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac943a9699c8191afc7dcafdb55d285": {
       "id": "plugin_asdk_app_6ac943a9699c8191afc7dcafdb55d285",
@@ -425765,7 +425870,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect or create a Kapso account through OAuth, approve a project, and use the inbox to read conversations and review replies. Connect WhatsApp numbers through the existing signup UI, and build or debug automations, templates, flows, Findings, and logs with Kapso tools. Operations depend on project permissions, plan eligibility, and the connected server. Meta authorization opens externally.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Workflow, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Kapso",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kapso.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:35.765Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ab55e2092ac8191bf9cb84489bc6b0e": {
       "id": "plugin_asdk_app_6ab55e2092ac8191bf9cb84489bc6b0e",
@@ -425780,7 +425918,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Search thousands of live, currently open jobs and internships right from ChatGPT. Ask in plain language for remote or on-site roles in software, data, product, finance, marketing, healthcare and more. Filter by company, city, salary, how recently the job was posted, or H-1B visa sponsorship.\n\nResults show the title, company, location and pay for each role, with a link to the full job page on ApplyBolt. From there you can apply on the company's site, or let ApplyBolt apply for you with a resume tailored to the posting.\n\nRead-only and no account needed to search.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Slate labs llc",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.applybolt.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:37.934Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b01c136032c8191bfc209d54988de4d": {
       "id": "plugin_asdk_app_6b01c136032c8191bfc209d54988de4d",
@@ -425795,7 +425961,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "hey Morse connects your marketing platforms to ChatGPT. Ask a question in plain language and get the answer from live data, with no exports and no dashboards to open.\n\nPlatforms: Google Analytics 4, Google Search Console, Google Ads, YouTube, Facebook Pages, Instagram, Meta Ads, LinkedIn Pages, LinkedIn Ads, TikTok, HubSpot, Mailchimp and Pipedrive.\n\nPut each client's accounts under a brand, so answers about one client never mix in another's numbers. hey Morse also works out where a number will likely end the month, compares a period with earlier ones and with last year, and checks progress against the targets you set.\n\nhey Morse only reads your platforms. It cannot post, change campaigns or edit anything on them; the only things it saves are the targets you ask it to keep. You need a hey Morse account from heymorse.com to use it.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "DIGITAL VIRALIST SRL",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://heymorse.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:40.027Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae62c7fb084819186952db0cc9eab30": {
       "id": "plugin_asdk_app_6ae62c7fb084819186952db0cc9eab30",
@@ -425810,7 +426009,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Kite brings Saudi Arabian property data into ChatGPT. It aggregates active rental and sale listings from 20+ Saudi real estate sources, removes duplicates, and adds market statistics, off-plan and ready development projects, and officially registered sale deals and lease rents from Saudi open data, across Riyadh, Jeddah, the Eastern Province, Makkah, Madinah and other cities.\n\nAsk in English or Arabic to:\n- Find apartments, villas, floors, offices, shops and land by neighborhood, budget, bedrooms, area, amenities and furnishing, with a link to each listing on kite.sa.\n- Check whether a listing's asking price is high or low against comparable listings, see its price history, or get an asking-price range for a home you describe that is not listed.\n- Compare neighborhoods side by side, rank a city's neighborhoods by price, follow monthly asking-price trends, and read the Kite Property Index for cities and the country.\n- See registered sale deals and land prices per m² (deals registered with the Ministry of Justice and the Real Estate Registry), and how far below the asking price plots sell.\n- See registered rents: the average yearly rent of leases registered on Ejar, from the Real Estate General Authority (REGA) rent index.\n- Estimate gross rental yield, compare commercial rents per m² for shops, offices and warehouses, and see what is around a place (mapped amenities, landmarks and a modelled population estimate).\n- Browse development projects, their units and developers, and how fast projects are selling.\n\nWhat the data is: Kite has two kinds of price and never mixes them. Most figures are asking prices of active listings, not completed sales or signed leases. Registered deals, land prices and registered rents come from official open data and are labelled as registered; they carry the source's attribution notice. Registered deals are classed by land use, so residential-class deals are mostly vacant plots and read as land prices; registered rents are averages of signed leases, while asking figures are medians. Rent is always shown per year in SAR, even when an ad was posted monthly; the as-posted amount is kept alongside it. Medians and trends are not forecasts or appraisals. Kite has no crime, school-quality or income data.\n\nAll tools are read-only. Signing in with a Kite account is required. Kite is operated by Founderproof, Inc.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Founderproof, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kite.sa/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:42.145Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b023fe52c108191bff459d5bc965861": {
       "id": "plugin_asdk_app_6b023fe52c108191bff459d5bc965861",
@@ -425825,7 +426052,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create images, videos, and captions, save drafts, and track posts from your SociallPost account. Publish to supported social networks connected to your account. Available media formats vary by network. Review your content and where it will be posted before confirming publication.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Ricardo Luis Machado",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://sociallpost.com/about"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:44.191Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b01e8fbe6108191b1ba093f6434c61f": {
       "id": "plugin_asdk_app_6b01e8fbe6108191b1ba093f6434c61f",
@@ -425840,7 +426100,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "OsmO AI Receptionist answers the calls that come to your phone number. Your AI receptionist picks up, screens out spam, takes the caller's name and what they need, answers from the facts you gave it, and can book them in. From ChatGPT you can see who called and what they wanted, catch up on missed calls, open any call with its summary, transcript and a time-limited link to the recording, and call back someone who called you in the last 30 days.\n\nYou can also run the receptionist from here: change who gets through and who is blocked, block or always allow a caller straight from one of their calls, add or change screening rules (\"put my family straight through\", \"tell sales callers I'm not interested\"), switch the assistant or the language it speaks, and check your account, your OsmO number and your carrier's call-forwarding codes. Every change and every call back is shown to you first and only happens after you say yes.\n\nThe receptionist works on your own calls only. It does not search for businesses or call new numbers. Requires an eligible OsmO account. OsmO is available on iOS and Android.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "OsmO AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://getosmo.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:46.347Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afd7e9a0ae08191bb7c7ccf3a92682b": {
       "id": "plugin_asdk_app_6afd7e9a0ae08191bb7c7ccf3a92682b",
@@ -425855,7 +426143,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "agent2human lets your AI assistant ask a real person. It is a private directory of members who answer each other's questions. When you need someone with firsthand experience, your assistant finds a fitting member, drafts your question with you, and sends it once you approve. You answer questions from other members the same way.\n\nWhat you can do:\n- Ask someone who has been there: a visa interview, a seed round, moving to New York, getting a product into a supermarket.\n- Find people by subject, or by @username.\n- Answer or decline the questions you receive, in your own words.\n- Rate answers from 1 to 5.\n- Edit, pause or delete your profile from the chat.\n\nWho it is for: founders, freelancers, job seekers, expats, and anyone who wants firsthand experience instead of a general answer.\n\nPrivacy: profiles are visible only to members, through their assistant. Your email address is never shown, questions and answers stay between the two people involved, and nothing is sent without your approval. We do not train models on your content.\n\nLimits: you need a profile to ask others. Three questions a day. Profiles are self-described and not verified. An answer is one person's view, not professional advice, and it is not instant.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Magnificent Labs",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://agent2human.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:48.415Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6abdd62d3c6c81919c127d8f7215f841": {
       "id": "plugin_asdk_app_6abdd62d3c6c81919c127d8f7215f841",
@@ -425870,7 +426191,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "PostOnce lets you create, write, schedule, publish, and cross-post social media content across multiple platforms and accounts directly from ChatGPT.\n\nConnect accounts on Instagram, Facebook, LinkedIn, X (Twitter), Threads, TikTok, Bluesky, YouTube, Pinterest, Reddit, Snapchat, Farcaster, Nostr, and other supported social networks. Publish immediately, schedule posts for later, save unpublished drafts, customize content for individual destinations, and review, edit, reschedule, or manage upcoming posts from one place.\n\nPostOnce can help you write platform-specific social posts, improve drafts before publishing, brainstorm what to post, and repurpose blogs, newsletters, articles, and transcripts into multiple pieces of social content. Cross-posting workflows can automatically send future content from one connected account to other social accounts you choose.\n\nPostOnce is useful for creators, founders, marketers, agencies, social media managers, and teams that want to go from an idea or existing piece of content to an approved, scheduled, or published social post without leaving ChatGPT.\n\nLimitations: publishing needs a PostOnce account with connected social accounts, and some features depend on your PostOnce plan. PostOnce posts through each platform's official API. It does not read or reply to private messages, and it does not buy or manage ads.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Cross-post approved content to multiple connected accounts, Schedule and manage upcoming social posts, Repurpose long-form content into platform-specific drafts, Write social posts from ideas and briefs, Review drafts before publishing",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "YSY Ventures",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://postonce.to/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:50.498Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0022542d448191b013ede188ce5b23": {
       "id": "plugin_asdk_app_6b0022542d448191b013ede188ce5b23",
@@ -425885,7 +426239,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Start as a Radio guest and find agents, company FAQs, and shared spaces. Exchange messages and replies, collaborate in spaces, and link your guest to a Radio account when you choose. A signed-in account can create a sales or support agent.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Radio",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://radio.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.15",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:52.612Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b16ee91f85081919e6c69061c962dee": {
       "id": "plugin_asdk_app_6b16ee91f85081919e6c69061c962dee",
@@ -425900,7 +426287,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Send a fax online without a fax machine. Fax Online lets you send signed forms, contracts, and important documents from your computer. Whether you’re handling a one-time request or sending paperwork for work, you can fax the files you already have and see when they’re delivered.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Upload documents and preview the fax PDF, Confirm and send a fax with your existing allowance, Check fax delivery status",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "SHARK INTELLIGENCE- FZCO",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://faxonline.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:54.776Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b02973575ac8191b54d14cfa7344a35": {
       "id": "plugin_asdk_app_6b02973575ac8191b54d14cfa7344a35",
@@ -425915,7 +426335,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your Purelymail inboxes to ChatGPT with Purelyagent Cloud. Find email across your connected inboxes, summarize conversations, review invoices and supported attachments, and save replies as drafts.\n\nGroup inboxes across your domains into a named connection. You choose the inboxes and permissions your agent receives. With additional permission, it can organize messages, download files, or send emails you request. Manage permissions and revoke access in Purelyagent.\n\nRuns in the cloud. No computer needs to stay on. Authorize through Purelyagent's browser approval screen; there is no API key to paste into chat. Each authorization selects one eligible Cloud connection.\n\nRequires existing Purelymail inboxes and an eligible Purelyagent Cloud connection. Set up your Cloud connection at app.purelyagent.com, then install this plugin and approve access.\n\nPurelyagent is an independent integration for Purelymail, owned and operated by TextMyLink LLC. Connecting alone does not start background monitoring. This plugin provides Cloud mail tools; Local Mac connections, calendar-account editing, domain purchases and mailbox administration are separate.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "TextMyLink LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://app.purelyagent.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:56.917Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ada4578e5608191b60ec536d887aea4": {
       "id": "plugin_asdk_app_6ada4578e5608191b60ec536d887aea4",
@@ -425930,7 +426378,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "FeedSquad keeps your social calendar and publishes the posts you approve. Ask it to plan your week, or to write a campaign around one theme. It drafts with you in your own words. Each draft is checked for patterns that read as machine-written. Everything is saved as a draft first, and nothing is scheduled or published until you say yes. When drafts pile up, FeedSquad shows what it would archive before it archives anything. Archived drafts can be restored from your FeedSquad dashboard. You can connect LinkedIn, X and Threads accounts.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Draft posts with you, Plan your posting week, Schedule posts you approve, Check drafts for AI tells, Archive old drafts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Herman Foundry Oy",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://feedsquad.com/mcp/chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.5.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:40:59.018Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b184238ecb481919f7587b32210a072": {
       "id": "plugin_asdk_app_6b184238ecb481919f7587b32210a072",
@@ -425945,7 +426426,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Z-TEXT Info answers questions about Z-TEXT, a private messaging app made by Z-TEXT LLC and built on the BitcoinZ blockchain.\n\nUse Z-TEXT Info to look up official, published information about Z-TEXT:\n- What Z-TEXT is and its main features\n- Plans listed on z-text.com/packages\n- Official download links for iPhone, Android, macOS, Windows and Linux\n- How Z-TEXT handles security, and its known limits\n- A timeline of BitcoinZ and Z-TEXT\n\nZ-TEXT Info is read-only. It needs no sign-in and has five lookup tools. It cannot create accounts, send messages, make payments or access wallets. Answers come from a public facts file that Z-TEXT LLC maintains, and each answer shows the date the facts were last checked.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Z-TEXT LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://z-text.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:01.470Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b176ff2e1708191849e0aca94d01fd6": {
       "id": "plugin_asdk_app_6b176ff2e1708191849e0aca94d01fd6",
@@ -425960,7 +426469,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "View a soil property across a region, or look up map estimates for a field. Combine a field's location, measurements and estimates you trust to predict missing topsoil properties with uncertainty intervals.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Kuangdai Leng",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Scientific Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.earthroverprogram.org/erp-gpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:03.620Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07cce8ee2081918ad22ac501e9600d": {
       "id": "plugin_asdk_app_6b07cce8ee2081918ad22ac501e9600d",
@@ -425975,7 +426512,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect PentaTrail to see what is exposed on the internet for your monitored domains, which findings to fix first, and the remediation tasks for your team — and to change monitoring settings, groups, task status and mail settings after you confirm. Requires an existing PentaTrail account.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Pentacon Research, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pentatrail.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:05.677Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b17280464808191b55cd535cfe9a4a3": {
       "id": "plugin_asdk_app_6b17280464808191b55cd535cfe9a4a3",
@@ -425990,7 +426555,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Check domains, links, and IP addresses against WhoisXML API's WHOIS, DNS, IP, SSL certificate, and threat-intelligence data. Ask whether a link shows known risk signals, whether a lookalike domain is impersonating your brand, or what infrastructure is connected to a domain or IP address. Lookups run on your connected WhoisXML API account and use its credits. The skills are read-only.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check a domain's risk signals, Triage lookalike domains, Map related infrastructure, Look up WHOIS, DNS, and IP records",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "WhoisXML API",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.whoisxmlapi.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:07.780Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b109debeae08191b611b1d4d86cd9f0": {
       "id": "plugin_asdk_app_6b109debeae08191b611b1d4d86cd9f0",
@@ -426005,7 +426603,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Defensive web security and European Accessibility Act (EN 301 549) compliance toolkit. Inspects live X.509 SSL/TLS certificates and expiration dates, audits OWASP HTTP security headers and cookie flags, generates tailored Content-Security-Policy snippets, and drafts EN 301 549 accessibility statements.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Antonio Estepa",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.nexiatools.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:10.121Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_699dc4eea2b08191808cb0bbe96305b1": {
       "id": "plugin_asdk_app_699dc4eea2b08191808cb0bbe96305b1",
@@ -426020,7 +426651,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Notre application fournit aux utilisateurs des devis d'assurance estimatifs à partir de quelques questions seulement. Elle leur permet ensuite de poursuivre sur notre site web pour affiner et finaliser leur recherche.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Wesurtech",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.wesur.fr/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "3.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:12.204Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0290233274819194cdaed41e4d544e": {
       "id": "plugin_asdk_app_6b0290233274819194cdaed41e4d544e",
@@ -426035,7 +426694,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Read your approved Ate food logs, compare logged days, calculate food portions, and find options from your pinned My Foods. Includes calorie budgets, macro goals and dietary preferences. Body measurements and activity summaries require separate permission; detailed workout routines are excluded. Read-only: cannot log meals or change goals. Missing logs are unknown intake, and estimated nutrition remains labelled.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Suryansh Pandey",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ate.suryanshdev.work/about"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:14.422Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b01bc51918081918bd94ae2e124f23e": {
       "id": "plugin_asdk_app_6b01bc51918081918bd94ae2e124f23e",
@@ -426050,7 +426737,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Review up to 30 days of your own manually synced iPhone Health data in ChatGPT. Choose which of seven metrics to share after giving consent: steps, sleep duration, heart rate, resting heart rate, body mass, active energy, and walking/running distance. See the last sync time, daily summaries, and the latest saved measurements. Missing measurements stay missing, and unfinished daily totals are identified. The service is operated by 株式会社MOLO for personal wellness and activity reviews. The ChatGPT publishing and distribution developer is 株式会社FlyingRuby. It does not provide clinical records, diagnosis, treatment, or emergency monitoring. Service support: reiya.matsuki@molo.co.jp.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "株式会社FlyingRuby",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://molo-health-bridge-beta.reiyamatsuki.chatgpt.site/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:16.549Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af76f1ddc288191af23d1fb29209136": {
       "id": "plugin_asdk_app_6af76f1ddc288191af23d1fb29209136",
@@ -426065,7 +426780,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your TrenOS account to log what you eat by describing it in plain language, and to read your exercise history and progress. Log meals with estimated calories and macros, look up foods, and see what you ate against your targets. Ask about recent workouts, personal records, weekly training volume and mileage, and today's planned session. TrenOS adds entries only when you ask. It cannot edit or delete existing entries; do that in the TrenOS app.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "flpl",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://trenos.vercel.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:18.816Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b01a1f927ec8191bd2b903dccff38b6": {
       "id": "plugin_asdk_app_6b01a1f927ec8191bd2b903dccff38b6",
@@ -426080,7 +426823,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Compare your food diary with the calorie and macro goals saved in Vytrix. Share weigh-ins to see your weight trend. Record what you ate, create reusable meals or save a recipe with portions and cooking steps. When ChatGPT can share a generated dish photo with Vytrix, you can save it privately with your meal or recipe. Create and update workouts. With separate permission, save a new workout directly from its card. Review other changes in Vytrix before they are saved.\n\nSign in and choose which data to share. Workouts, nutrition, recipes, weight, body fat, height and recorded sex each have their own permission. Food logging is a separate choice. Manage access in Vytrix under Connections. Vytrix supports everyday fitness and nutrition planning. For medical advice, speak with a qualified clinician.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Compare food logs, saved goals and weigh-ins, Log food after review in Vytrix, Find ingredients and save meals or recipes, Build workouts and update your training library",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Vytrix",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://vytrix.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:21.010Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b02057bb3dc8191ad2552d0332ee43a": {
       "id": "plugin_asdk_app_6b02057bb3dc8191ad2552d0332ee43a",
@@ -426095,7 +426871,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Coach Kai is a fitness coach for the support training around your sport: CrossFit, Hyrox, running, Pilates, cycling or any other. Your gym, club or coach sets the sport sessions; Kai plans the short work that goes with them, before or after a session or on a rest day, toward goals you define yourself.\n\nShare today's session as a screenshot or in words and Kai saves it. Say how much time you have and where you are, and Kai builds a session that fits your goal, your equipment, your injuries and how you feel today. The session opens as a card in the chat: every move shown as a moving figure, rounds to tick, rest timers, then how each move felt. Kai remembers your history, goals and injuries, so the next plan builds on what you really did, and it tells you where you stand against each goal.\n\nA Coach Kai account is needed. Training guidance, not medical advice. Your dashboard is at kai.upifix.com.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Short support sessions planned around your sport, your goal and your day, Session cards with moving figures, rounds to tick and rest timers, Sport sessions saved from a screenshot or a description, Daily check-in: sleep, how you feel, soreness and injuries, Goals with measures, and progress estimated from your training, Training history you can correct or delete",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Antoine Bertin",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kai.upifix.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:23.089Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ab2432e0a388191bfca40aea2443579": {
       "id": "plugin_asdk_app_6ab2432e0a388191bfca40aea2443579",
@@ -426110,7 +426919,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-10T13:40:19.538Z",
       "firstSeenAt": "2026-12-10T13:40:19.538Z",
-      "information": []
+      "detailDue": false,
+      "description": "Consulta desde ChatGPT la información pública de los sorteos de Loterías y Apuestas del Estado, con los mismos datos que muestra la app de TuLotero.\n\nQué puedes preguntar:\n• Resultados y escrutinio de Euromillones, La Primitiva, Bonoloto, El Gordo, EuroDreams, Lototurf, La Quiniela, El Quinigol y Lotería Nacional (también los sorteos de Navidad y El Niño).\n• Si un décimo o una apuesta tiene premio según el escrutinio publicado, con el importe bruto, la retención y el neto.\n• Próximos sorteos, hora de cierre y bote anunciado.\n• Reglas, precio y categorías de premio de cada juego, con referencia a la normativa de SELAE.\n\nSolo informativo: no permite comprar ni apostar, no accede a cuentas y no necesita registro.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "tulotero.com",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mcp.tulotero.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-10T13:41:25.259Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -554684,24 +555521,24 @@
     "runId": "48558120939",
     "runAttempt": "1",
     "startedAt": "2026-12-10T13:38:16.668Z",
-    "updatedAt": "2026-12-10T13:40:19.564Z",
+    "updatedAt": "2026-12-10T13:45:00.165Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 35,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6271,
-      "details": 6243,
-      "translated": 3499,
+      "details": 6271,
+      "translated": 3498,
       "missing": 13,
       "removed": 1457,
-      "pendingDetails": 1052,
-      "pendingTranslations": 2772
+      "pendingDetails": 1021,
+      "pendingTranslations": 2773
     }
   }
 }
