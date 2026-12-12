@@ -218624,13 +218624,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "为你的家选电价套餐",
       "legacySummaryOriginal": "Find a plan for your home",
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Texas Electricity, from Meter Energy, compares residential electricity plans in deregulated Texas ZIP codes. Provide a ZIP code and optional monthly usage to see estimated bills, effective rates, contract terms, fees, renewable percentages, and available plan documents and signup links. Filter by exact or minimum contract length, retailer, or 100% renewable content. Usage defaults to 1,000 kWh per month, and searches without a retailer or term filter use 12-month plans. Compact comparisons show a curated selection sorted by estimated rate, may include Meter Energy's Standard plan, and favor selected providers; they are not an exhaustive list of the cheapest plans. If a requested retailer has no matches, results include other providers with an explanatory message. Estimates are not guaranteed bills. Signup takes place on an external website; the app does not enroll customers or access customer accounts. Search inputs and link clicks are recorded for analytics. Unsupported or unverified service areas return an error instead of fallback rates.",
+      "description": "Find a lower-cost electricity plan for your Texas home, priced on what your home actually uses. Share a photo of your bill and ask whether you are overpaying. The app reads the ESI ID, meter number, and provider from the bill, pulls 12 months of usage from Smart Meter Texas, and ranks plans by estimated monthly cost at your real usage. Have solar panels? Say so, and you see Meter's solar buyback plans (Saver and Earner) priced with the power your home sends back to the grid. No bill handy? Start from a ZIP code and monthly kWh. Filter by contract term, provider, or 100% renewable energy. Covers major providers (TXU, Reliant, Rhythm, and more) in the Oncor, CenterPoint, AEP Texas, TNMP, and Lubbock areas. Results are a curated selection that may include Meter plans, not every plan on the market, and estimates are approximate. Pulling usage creates a Smart Meter Texas data-sharing agreement for that meter. It records search analytics and links to signup pages; it does not enroll you or change your service.\n\nNot covered: municipal utilities and co-ops (such as Austin Energy, or CPS Energy in San Antonio), commercial accounts, natural gas, and other states.",
       "information": [
         {
           "label": "Developer",
@@ -218639,7 +218639,7 @@
         },
         {
           "label": "Category",
-          "value": "Other",
+          "value": "Finance",
           "links": []
         },
         {
@@ -218651,12 +218651,12 @@
         },
         {
           "label": "Version",
-          "value": "6.0.0",
+          "value": "7.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:37:00.206Z",
+      "detailCheckedAt": "2026-12-12T14:06:16.746Z",
       "translationAttemptRun": "40265897781:1",
       "translation": {
         "summary": "通过实际用电量对比电力计划",
@@ -218672,12 +218672,7 @@
           "total_tokens": 2500
         }
       },
-      "detailFailures": 7,
-      "detailNextAttemptAt": "2026-11-03T05:51:22.185Z",
-      "detailError": {
-        "at": "2026-11-02T05:51:22.185Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-04T05:25:17.550Z"
     },
     "plugin_asdk_app_6a28188ff0308191abc0698e30c5d273": {
@@ -228431,7 +228426,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Build on-brand decks directly from ChatGPT, pulling from the context you’ve already connected. Pitch creates whatever you describe in your template’s style, or fills in variables from your data for precise results. Search your decks and reuse their content, organize your workspace, set up share links, and track engagement.",
       "information": [
         {
@@ -228458,7 +228453,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:01.647Z",
+      "detailCheckedAt": "2026-12-12T14:06:18.941Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "创建并分享演示文稿",
@@ -228470,12 +228465,7 @@
         "reviewedAt": "2026-12-11T20:22:00.792Z",
         "translatedAt": "2026-12-11T20:22:00.792Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:38.785Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:38.785Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aaeaf611c0081919144846ba27eccae": {
       "id": "plugin_asdk_app_6aaeaf611c0081919144846ba27eccae",
@@ -228490,7 +228480,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Preview realistic room renovations from a room photo or labelled floor plan. Renovate, declutter, or empty a room, then keep materials, openings, furniture, and room corrections consistent across the unit.",
       "information": [
         {
@@ -228517,7 +228507,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:03.314Z",
+      "detailCheckedAt": "2026-12-12T14:06:21.553Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "可视化翻新创意",
@@ -228529,12 +228519,7 @@
         "reviewedAt": "2026-12-11T20:22:00.804Z",
         "translatedAt": "2026-12-11T20:22:00.804Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:41.369Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:41.369Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a7ba484063481919e57818427551c55": {
       "id": "plugin_asdk_app_6a7ba484063481919e57818427551c55",
@@ -228549,9 +228534,14 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "Create app-store screenshots, social graphics, promo videos, and animated device mockups from your app screenshots. Browse your projects and uploaded assets, upload new assets, compare personalized screenshot and social styles, and preview three promo-video concepts. Interactive pickers appear in supported clients, with browser links as a fallback. You choose a style before a variant is created. Edit the results in your connected AppLaunchFlow account.",
+      "detailDue": false,
+      "description": "Create app-store screenshots, social graphics, App Store headers and search creatives, and AI or device-only videos from app screenshots and recordings. Browse projects and uploaded assets, upload and organize source media, compare personalized styles, and choose among three promo-video concepts before saving a variant. Edit copy, typography, themes, device frames, illustrations, scene timing, motion and audio; adapt supported formats and localize your work. Feature-specific skills guide the agent through safe, scoped edits and rendered checks. Interactive pickers appear in supported clients, with browser links when needed. An AppLaunchFlow account is required. Store publishing and some account settings remain in the AppLaunchFlow dashboard.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "App-store screenshot design, Social graphics and store creatives, Promo-video editing, Device-only videos and custom motion, Asset management and localization, Store copy and keyword tracking",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "YANNICK WESTERMANN",
@@ -228571,12 +228561,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.2",
+          "value": "1.2.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:05.043Z",
+      "detailCheckedAt": "2026-12-12T14:06:23.741Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "创建应用发布素材",
@@ -228588,12 +228578,7 @@
         "reviewedAt": "2026-12-11T20:22:00.649Z",
         "translatedAt": "2026-12-11T20:22:00.649Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:43.963Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:43.963Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aaeaf731564819195394ab792b8d2e7": {
       "id": "plugin_asdk_app_6aaeaf731564819195394ab792b8d2e7",
@@ -228608,7 +228593,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Laotan AI Copywriting Agent Hub provides multiple specialized copywriting workflows and lets users select or switch between different agents based on their needs.\n\nThe plugin uses protected agent configurations, specialist workflow modules, and private knowledge resources to assist with copywriting, rewriting, polishing, structural optimization, and content review.\n\nUsers can switch the active agent within the same conversation and continue working according to that agent’s specific writing rules and workflow. When proprietary reference material is needed, the plugin retrieves knowledge associated with the active agent.\n\nProtected agent configurations and knowledge resources are available only to authorized users. Content generation is performed by the ChatGPT model currently used by the user. The service does not request the user’s ChatGPT password and does not call the OpenAI API on the user’s behalf.",
       "information": [
         {
@@ -228635,7 +228620,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:06.748Z",
+      "detailCheckedAt": "2026-12-12T14:06:25.871Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "多智能体文案创作",
@@ -228647,12 +228632,7 @@
         "reviewedAt": "2026-12-11T20:22:00.764Z",
         "translatedAt": "2026-12-11T20:22:00.764Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:46.457Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:46.457Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aafe43bd2dc819184550ac7af8a056b": {
       "id": "plugin_asdk_app_6aafe43bd2dc819184550ac7af8a056b",
@@ -228667,7 +228647,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Create typography previews or place selected PNG, JPEG and WebP artwork, including images generated in ChatGPT, on a black shirt. A clickable result card opens editable layers in the completely free ShirtLab studio. Move and resize artwork, export an editable .shirtlab project, or download the current print area as a transparent PNG. Export downloads happen in the studio. The MCP imports existing files; native ChatGPT image generation and file availability depend on the host and may require a separate message. No ShirtLab account or AI credits are needed. Image snapshots are accessible to anyone holding their link and expire after 24 hours. Buying a physical printed shirt is optional through website checkout.",
       "information": [
         {
@@ -228694,7 +228674,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:08.483Z",
+      "detailCheckedAt": "2026-12-12T14:06:27.920Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "用 AI 图像设计 T 恤",
@@ -228706,12 +228686,7 @@
         "reviewedAt": "2026-12-11T20:22:00.809Z",
         "translatedAt": "2026-12-11T20:22:00.809Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:49.085Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:49.085Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aac98a1d53481919ff505ead57b6f57": {
       "id": "plugin_asdk_app_6aac98a1d53481919ff505ead57b6f57",
@@ -228726,7 +228701,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Search indexed video libraries, find precise moments, open playable previews, summarize videos, and manage projects and uploads from ChatGPT.",
       "information": [
         {
@@ -228753,7 +228728,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:10.129Z",
+      "detailCheckedAt": "2026-12-12T14:06:30.020Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索和管理视频",
@@ -228765,12 +228740,7 @@
         "reviewedAt": "2026-12-11T20:22:00.831Z",
         "translatedAt": "2026-12-11T20:22:00.831Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:51.723Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:51.723Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a55753d6e00819194e265457c93971e": {
       "id": "plugin_asdk_app_6a55753d6e00819194e265457c93971e",
@@ -228785,17 +228755,17 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "Cortex gives ChatGPT a durable memory that survives across conversations. Save decisions and notes, search them by meaning, and get a synthesized recall of what's known on a topic — always with traceable sources. When new information contradicts what you saved, Cortex flags the conflict instead of silently overwriting it. Your data stays bound to your own subscription account. A SKYNETLAB product, patent-protected and in production.",
+      "detailDue": false,
+      "description": "Cortex gives ChatGPT a durable memory that survives across conversations. Save decisions and notes, search them by meaning, and get a synthesized recall of what's known on a topic, always with traceable sources. When new information contradicts what you saved, Cortex flags the conflict instead of silently overwriting it. Your data stays bound to your own account.\n\nA skill included in the plugin tells the assistant when to look in Cortex before answering, what to save on its own initiative, how to report what was saved, and what is never saved: passwords and other credentials, health information and other sensitive personal data.\n\nA SKYNETLAB product, patent pending and in production.",
       "information": [
         {
           "label": "Developer",
-          "value": "Filippo PilottaSKYNETLAB (Filippo Pilotta)",
+          "value": "SKYNETLAB",
           "links": []
         },
         {
           "label": "Category",
-          "value": "Developer Tools",
+          "value": "Productivity",
           "links": []
         },
         {
@@ -228807,12 +228777,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:11.807Z",
+      "detailCheckedAt": "2026-12-12T14:06:32.070Z",
       "translationAttemptRun": "41585993185:1",
       "translation": {
         "summary": "专为您的AI打造的共享内存",
@@ -228828,12 +228798,7 @@
           "total_tokens": 1496
         }
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:54.352Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:54.352Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aad8b5cad4c8191b02f399b0cdf2575": {
       "id": "plugin_asdk_app_6aad8b5cad4c8191b02f399b0cdf2575",
@@ -228848,12 +228813,17 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "AgentiSend is a transactional email API: send through verified domains with a message log, a free preflight that runs every gate a real send runs, and refusals that name the fix. Built so an agent can send on your behalf without ever exceeding a budget a person set. Unsolicited mail is refused by design; there is no tool for it.",
+      "detailDue": false,
+      "description": "AgentiSend is a Resend alternative: a transactional email API for applications and AI agents. Connect it to ChatGPT and send email from your own verified domain by asking: receipts, order confirmations, shipping updates, password resets, sign-in and verification codes, magic links, welcome emails, alerts and notifications.\n\nSend email\nOne message, or up to 500 different messages in one call, now or scheduled for later, with an idempotency key so a retry never sends twice. Templates render with your values before they go out. An address at simulator.agentisend.com reaches nobody, so you can try a send before your domain is ready.\n\nCheck before you send\nA preflight runs every check a real send runs (address, sending domain, unsubscribes, sending limit, loop guard, account standing, content) and sends nothing. When a send is refused, the answer names the reason and the fix.\n\nSet up your sending domain\nAdd a domain and get every DNS record to publish (SPF, DKIM, DMARC and the return path) as a zone file or copy-paste values. If someone else runs your DNS, send them a setup page that shows the records and checks them. A readiness card checks the domain against the sender requirements Gmail, Outlook and Yahoo publish.\n\nReceive and reply\nTurn on receiving for a verified domain and mail sent to it arrives on your account. Read messages and whole conversations, and reply in thread from the same address.\n\nFind out what happened\nEvery message has a delivery timeline. Ask why an email was not sent or why it bounced, and get the evidence and the steps that fix it. Bounces, complaints and the unsubscribes you add are suppressed so the same address is not mailed again. Webhooks tell your app about deliveries, bounces and complaints.\n\nBuilt for AI agents\nAn agent can send on your behalf inside a sending limit a person set. A loop guard holds repeated sends for a person, an approval queue lets the agent ask before a risky send, and a kill switch stops a key outright. A report shows what each agent sent, delivered, bounced or had held.\n\nSwitching providers\nCode written for Resend, Postmark, Amazon SES, Plunk, Loops or Mailtrap works with only the base URL and key changed.\n\nWho it is for\nDevelopers and founders sending product email from an app, and teams giving an AI agent its own email. Unsolicited mail is refused by design; there is no tool for cold outreach or purchased lists.\n\nHow it works\nInstall the plugin and sign in with OAuth. ChatGPT then works through the account you approved, and you can disconnect it at any time.",
       "information": [
         {
+          "label": "Capabilities",
+          "value": "Send email from your verified domain: receipts, password resets, sign-in codes, alerts, Send up to 500 different emails in one call, with a result per item, Schedule an email for later, then cancel or reschedule it, Preflight a send: every check a real send runs, nothing sent, Check how many emails this key may still send and when the limit resets, Ask a person to approve a send before it goes out, Find out why an email was not sent, and what fixes it, Explain a bounce or complaint with the remediation as callable steps, Read a message and its delivery timeline, Add a sending domain and get the DNS records to publish, Re-check DNS and wait for a domain to verify, Honour unsubscribes: list, add and remove suppressed addresses, Render and publish email templates, Keep contacts and segments up to date, Create and remove webhooks for delivery events, Read the account trust standing and whether the kill switch is on, Receive email at your own domain, read conversations and reply in thread, Check SPF, DKIM and DMARC against the Gmail, Outlook and Yahoo sender requirements, Send the DNS setup page to whoever runs your DNS, no sign-in needed, Report what an AI agent sent, delivered, bounced or had held over 30 days",
+          "links": []
+        },
+        {
           "label": "Developer",
-          "value": "WarmySender",
+          "value": "Agentisend FZCO",
           "links": []
         },
         {
@@ -228870,12 +228840,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.4.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:13.437Z",
+      "detailCheckedAt": "2026-12-12T14:06:34.208Z",
       "translationAttemptRun": "47269973620:1",
       "translation": {
         "summary": "事务性邮件API",
@@ -228887,12 +228857,7 @@
         "reviewedAt": "2026-11-28T12:38:44.961Z",
         "translatedAt": "2026-11-28T12:38:44.961Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:38:57.295Z",
-      "detailError": {
-        "at": "2026-11-30T09:38:57.295Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T04:58:42.755Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -229003,9 +228968,14 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "Samva helps product teams inspect email readiness and delivery activity, send transactional email, and manage domains, senders, webhooks, templates, scheduled messages, and campaigns through ChatGPT.",
+      "detailDue": false,
+      "description": "Samva is email and WhatsApp for AI agents and the teams behind them. From ChatGPT you can send transactional email, reply to customers on WhatsApp, and work your agents' mailboxes: read threads, draft and send replies, and see which sends your mailbox rules are holding for a person to approve. Check whether your domains and senders are ready, follow delivery activity, and manage webhooks and scheduled messages. Build and edit email templates, start journeys that message contacts over time, and write newsletters and send them as campaigns.\n\nSamva acts only on the organization you connect. On WhatsApp, a reply is open for 24 hours after a customer's last message; outside that window, only an approved template can be sent.",
       "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
         {
           "label": "Developer",
           "value": "Samva",
@@ -229025,12 +228995,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:15.224Z",
+      "detailCheckedAt": "2026-12-12T14:06:36.545Z",
       "translationAttemptRun": "43561732494:1",
       "translation": {
         "summary": "代理人的电子邮件和WhatsApp",
@@ -229046,12 +229016,7 @@
           "total_tokens": 1394
         }
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:00.408Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:00.408Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a71e92fd3dc8191908bcc2c2bc3dd06": {
       "id": "plugin_asdk_app_6a71e92fd3dc8191908bcc2c2bc3dd06",
@@ -229066,7 +229031,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "O Controlle é uma plataforma de gestão financeira para pequenas e médias empresas brasileiras, com foco no setor de serviços.\n\nCom este plugin, você acessa o financeiro da sua empresa direto na conversa. Consulte saldo por conta, contas a pagar e a receber por período, lançamentos por categoria e a projeção de fluxo de caixa. Também é possível registrar novos lançamentos e atualizar informações, sempre com confirmação antes de gravar.\n\nExemplos de uso: \"quanto tenho a pagar essa semana?\", \"como ficou meu fluxo de caixa em julho?\", \"quais clientes estão em atraso?\", \"lance uma despesa de energia de R$ 1.200 com vencimento dia 15\".\n\nÉ necessário ter uma conta ativa no Controlle. No primeiro uso, você conecta sua conta e autoriza o acesso.",
       "information": [
         {
@@ -229093,7 +229058,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:16.945Z",
+      "detailCheckedAt": "2026-12-12T14:06:38.621Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "现金流与洞察",
@@ -229105,12 +229070,7 @@
         "reviewedAt": "2026-12-11T20:22:00.660Z",
         "translatedAt": "2026-12-11T20:22:00.660Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:03.029Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:03.029Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a99b662c5a881919b0c8b65bcf09e00": {
       "id": "plugin_asdk_app_6a99b662c5a881919b0c8b65bcf09e00",
@@ -229125,7 +229085,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Magister Marketing connects your brand's marketing workspace to ChatGPT. Review your brand profile and marketing plan, then work the plan item by item: read the next prioritized task with its full brief, record progress notes, and update item status as work ships.\n\nTrack AI visibility and GEO. See how ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews answer the prompts your buyers actually ask about your category, start new scoring rounds, and open an interactive report showing score trends across rounds, results by AI model, and per-prompt detail.\n\nRun SEO and answer-engine audits with per-channel health scores, research keywords with search volume and difficulty, and review Google Ads, Meta Ads, and TikTok Ads performance. Draft and schedule social posts from your brand voice, pull per-post and follower analytics, discover influencers by channel and topic, work with project assets and files, monitor public sources for brand mentions, and open pull requests against a connected GitHub repository.\n\nWrites are scoped and audited. Publishing a post, sending an email, merging a pull request, and deleting a file each stop at an explicit confirmation or a server-side approval that a person must grant in the Magister app before anything happens. New ad campaigns are created paused on Meta or TikTok, and this connector has no way to activate a campaign or begin ad spend. Requires a Magister account.",
       "information": [
         {
@@ -229152,7 +229112,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:18.698Z",
+      "detailCheckedAt": "2026-12-12T14:06:40.780Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "规划并执行营销",
@@ -229164,12 +229124,7 @@
         "reviewedAt": "2026-12-11T20:22:00.681Z",
         "translatedAt": "2026-12-11T20:22:00.681Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:05.681Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:05.681Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a29ae0e945081918c21f571b1d482a7": {
       "id": "plugin_asdk_app_6a29ae0e945081918c21f571b1d482a7",
@@ -229244,8 +229199,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "Analyze multi-channel marketing, financial, sales, e-commerce, and other business data within ChatGPT by connecting to your Coupler.io data flows – query marketing, sales, and finance metrics from hundreds of sources. Fetch and transform raw data from hundreds of platforms like Google Ads, Meta Ads, HubSpot, and QuickBooks into actionable intelligence for smarter, faster decision-making with accurate, up-to-date business information.",
+      "detailDue": false,
+      "description": "Report on marketing, sales, finance, and e-commerce data in ChatGPT or Codex. Connect Google Ads, Meta Ads, Google Analytics 4, HubSpot, Salesforce, Shopify, Stripe, QuickBooks, and more with Coupler.io.\n\nCoupler.io collects and blends business data from 400+ sources and refreshes it on a schedule. Ask questions about your connected data flows in ChatGPT or Codex using data from the latest successful sync.\n\nData you can query:\n- Marketing and ads: Google Ads, Meta Ads (Facebook and Instagram), LinkedIn Ads, TikTok Ads, Microsoft Ads, Pinterest, Amazon Ads, YouTube, Google Business Profile, GA4, and Google Search Console\n- Sales and CRM: HubSpot, Salesforce, Pipedrive, and Zoho CRM\n- Finance and billing: QuickBooks, Xero, Stripe, and Chargebee\n- E-commerce: Shopify, WooCommerce, Amazon Seller, and BigCommerce\n- Email, productivity, and data: Mailchimp, Klaviyo, Jira, Zendesk, BigQuery, Google Sheets, and Airtable\n\nAsk questions across multiple platforms when the data is available in your connected data flows. For example:\n- Compare Google Ads, Meta Ads, and LinkedIn Ads spend against HubSpot pipeline and Shopify revenue last quarter.\n- How is this month’s MRR tracking against the Q3 monthly average, and where is churn concentrated?\n- Which campaigns drove the highest ROAS across all paid channels in October?\n- What’s our pipeline coverage by source, and which deals have been stalled for more than 30 days?\n- Which Shopify products had the biggest margin improvement this year?\n\nChatGPT or Codex interprets your question, and Coupler.io’s Analytical Engine calculates metrics such as totals, ROAS, and MRR by querying the connected dataset.\n\nYou control which data flows you share with ChatGPT or Codex. Coupler.io uses encrypted connections and fetches data from your source systems without changing source records. Visit Coupler.io’s Trust Center for details on SOC 2 Type II, GDPR, HIPAA, and DORA.",
       "information": [
         {
           "label": "Developer",
@@ -229254,7 +229209,7 @@
         },
         {
           "label": "Category",
-          "value": "Data & Analytics",
+          "value": "Business & Operations",
           "links": []
         },
         {
@@ -229266,12 +229221,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.0.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:22.382Z",
+      "detailCheckedAt": "2026-12-12T14:06:42.924Z",
       "translationAttemptRun": "47269973620:1",
       "translation": {
         "summary": "连接您的业务数据",
@@ -229283,12 +229238,7 @@
         "reviewedAt": "2026-11-20T12:23:37.704Z",
         "translatedAt": "2026-11-20T12:23:37.704Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:08.816Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:08.816Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "translationError": {
         "at": "2026-12-04T04:59:31.376Z",
         "message": "Workers AI translation failed: Cloudflare AI HTTP 410",
@@ -229308,8 +229258,8 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "Analyze data from 400+ apps",
+      "detailDue": false,
+      "description": "Analyze multi-channel marketing, financial, sales, e-commerce, and other business data within Codex by connecting to your Coupler.io data flows. Fetch and transform raw data from platforms like Google Ads, Facebook, HubSpot, and Salesforce into actionable intelligence for smarter, faster decision-making with accurate, up-to-date business information.\n\nYou can use the Coupler.io connector to:\n\n1. Analyze customer acquisition costs: \"What's our overall customer acquisition cost across all paid channels this quarter compared to last quarter? I need this for the board meeting\"\n2. Review marketing ROI: \"Show me the ROI breakdown by marketing channel for the past 6 months. I need to reallocate our annual budget\"\n3. Identify high-performing campaigns:\"Which campaigns are contributing most to our pipeline revenue? I want to double down on what's working\"\n4. Review sales pipeline: \"Can you pull the sales pipeline report for this month? I need to see how many deals are in each stage and the total value at each stage\"\n5. Analyze conversion rates: \"What are our conversion rates from lead to opportunity and from opportunity to closed-won for the last quarter? How do they compare to our targets?\"\n6. Forecast revenue: \"How many deals are expected to close this month based on their probability scores? What's our forecasted revenue vs our monthly target?\"\n7. Compare quarterly profits: \"Check the profit for this quarter, compare it to last quarter, and provide a breakdown by department\"\n8. Generate cash flow reports: \"Could you provide a cash flow report for the last 30 days, including all incoming and outgoing transactions?\"\n9. Review accounts receivable: \"Share the current accounts receivable status and tell me how many overdue invoices we have and which customers owe the most\"",
       "information": [
         {
           "label": "Developer",
@@ -229335,7 +229285,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:24.046Z",
+      "detailCheckedAt": "2026-12-12T14:06:45.029Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "分析 400+ 个应用的数据",
@@ -229347,12 +229297,7 @@
         "reviewedAt": "2026-12-11T20:22:00.724Z",
         "translatedAt": "2026-12-11T20:22:00.724Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:11.468Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:11.468Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a1024ca5d808191ba16d9909c18f34c": {
       "id": "plugin_asdk_app_6a1024ca5d808191ba16d9909c18f34c",
@@ -229367,12 +229312,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Discover hidden trends with ease.\n\nYou don’t need data analysis experience to get started. Sometrend is your AI-powered social data partner, helping anyone quickly uncover meaningful insights and understand public reactions behind emerging trends.\n\nSimply ask in your own words, like “Analyze the latest zero-sugar beverage trend,” and Sometrend will analyze vast amounts of social data to reveal the context and meaning behind the trend.\n\nTurn trends into opportunities in ChatGPT and create new success.\n\nThis service does not perform analysis for the purpose of identifying individuals; it focuses on statistical and contextual analysis of social content. Excerpts from original posts or external links may be provided to aid understanding of the analysis results, but these are offered solely as internal references for analysis.",
       "information": [
         {
           "label": "Developer",
-          "value": "VAIV Company Inc.",
+          "value": "VAIV Company",
           "links": []
         },
         {
@@ -229389,12 +229334,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "2.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:25.716Z",
+      "detailCheckedAt": "2026-12-12T14:06:47.169Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "趋势数据分析",
@@ -229406,12 +229351,7 @@
         "reviewedAt": "2026-12-11T20:22:00.813Z",
         "translatedAt": "2026-12-11T20:22:00.813Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:14.182Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:14.182Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_698aea67410c81918f96f926771207af": {
       "id": "plugin_asdk_app_698aea67410c81918f96f926771207af",
@@ -229480,7 +229420,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Everest Group AI brings Everest Group research and insights directly into ChatGPT, enabling users to access and consume research without leaving their ChatGPT workflow.\n\nUsing natural language, users can ask questions about topics important to their work and receive relevant answers grounded in Everest Group content.\n\nFor example, users can ask questions such as “What is the market growth in healthcare CXM intelligent operations?” and “What factors are becoming most important in shaping offshore location strategies?” and receive complete responses synthesized through Everest Group's breadth of research.\n\nAccess to the agent requires an active Everest Group membership. Users will be prompted to authenticate using their Everest Group website credentials before accessing Everest Group research through the agent. The agent’s responses will include cited content, access to which will depend on the user’s membership. To learn about Everest Group membership, visit www.everestgrp.com/contact-us.\n\nAI Disclaimer: Responses are AI-generated using Everest Group content and may contain inaccuracies. Users should refer to the cited Everest Group research and source materials when additional verification is required. Please report any inappropriate content to privacy@everestgrp.com.",
       "information": [
         {
@@ -229507,7 +229447,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:27.374Z",
+      "detailCheckedAt": "2026-12-12T14:06:49.341Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "访问 Everest Group 研究。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。需要满足相关要求。privacy@everestgrp.com",
@@ -229519,12 +229459,7 @@
         "reviewedAt": "2026-12-11T20:22:00.666Z",
         "translatedAt": "2026-12-11T20:22:00.666Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:16.653Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:16.653Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a8cd16b004c8191b881c13a934d8c61": {
       "id": "plugin_asdk_app_6a8cd16b004c8191b881c13a934d8c61",
@@ -229539,7 +229474,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Search and verify Telegram users by username and other identifiers. Find Telegram accounts, check username availability/existence, enrich profiles, and retrieve available Telegram identity data for research, prospecting, outreach, and contact verification.",
       "information": [
         {
@@ -229566,7 +229501,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:30.011Z",
+      "detailCheckedAt": "2026-12-12T14:06:51.419Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "查找 Telegram 上的任何人",
@@ -229578,12 +229513,7 @@
         "reviewedAt": "2026-12-11T20:22:00.821Z",
         "translatedAt": "2026-12-11T20:22:00.821Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:19.791Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:19.791Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aa1605d5f5c81919c227940a0206a7f": {
       "id": "plugin_asdk_app_6aa1605d5f5c81919c227940a0206a7f",
@@ -229598,7 +229528,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Paste a LinkedIn post and see which rhetorical formulas readers have seen too often.\n\nThe plugin counts a small set of formulas and compares each count with a reference corpus of published LinkedIn posts in the same language. For every formula, it reports the value found, how the post compares with the reference posts and, when a formula is used more than usual, a concrete suggestion to say the same thing more directly.\n\nFrench and English, and it says which one it measured. French carries three formulas: the \"ce n'est pas X, c'est Y\" contrast, three lines in a row opening on the same word, and the announced lesson (\"Résultat :\"). English carries one, the \"it's not X, it's Y\" contrast: the other two were measured on English posts and were not reliable, so they are left out.\n\nIt is a style check only. It does not rewrite the post, and it does not assess who wrote it or how it was produced. No account needed.",
       "information": [
         {
@@ -229625,7 +229555,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:31.711Z",
+      "detailCheckedAt": "2026-12-12T14:06:53.498Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "在 LinkedIn 帖子中查找陈词滥调",
@@ -229637,12 +229567,7 @@
         "reviewedAt": "2026-12-11T20:22:00.784Z",
         "translatedAt": "2026-12-11T20:22:00.784Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:22.350Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:22.350Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aac1fa973348191a809efeebea27248": {
       "id": "plugin_asdk_app_6aac1fa973348191a809efeebea27248",
@@ -229657,7 +229582,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Create source-aware artwork credits, figure captions, and citations in Chicago, MLA, and APA. Import supported artwork records from The Met and the Cleveland Museum of Art, or provide metadata manually. STILL preserves museum credit lines, source URLs, licensing information, provenance, warnings, and exact UTC observation times. Available in English and Ukrainian. Generated credits do not grant permission to use an image and are not legal clearance.",
       "information": [
         {
@@ -229684,7 +229609,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:33.416Z",
+      "detailCheckedAt": "2026-12-12T14:06:55.605Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "生成作品来源说明",
@@ -229696,12 +229621,7 @@
         "reviewedAt": "2026-12-11T20:22:00.816Z",
         "translatedAt": "2026-12-11T20:22:00.816Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:24.891Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:24.891Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aa967fac83c8191bef715c6530e9262": {
       "id": "plugin_asdk_app_6aa967fac83c8191bef715c6530e9262",
@@ -229716,12 +229636,12 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
-      "description": "CLSTR gives ChatGPT memory of the news. It reads over 100,000 articles a day from 40,000+ sources, groups every article about the same event into one deduplicated item, and links related events into \"situations\": ongoing storylines with a maintained summary and a full timeline.\n\nAsk what is happening around a topic, company, country or event and get one synthesized storyline instead of twenty near-duplicate headlines. Ask what has happened with a situation since a given date and get the whole arc, in order, with a count of how many sources reported each development and a link to every one of them.\n\nWhat it can do:\n- Search the news by topic, entity, company or country\n- List the situations developing right now, optionally by category, country or time window\n- Return the complete timeline of one situation, newest first\n- Return the detail of a single event with its source articles",
+      "detailDue": false,
+      "description": "News tracker for ChatGPT: search the news, see what is developing right now, and get the full timeline of any story.\n\nCLSTR reads over 100,000 articles a day from 40,000+ sources, groups every article about the same event into one deduplicated item, and links related events into \"situations\": ongoing storylines with a maintained summary and a dated timeline.\n\nAsk what is happening around a topic, company, country or event and get one synthesized storyline instead of twenty near-duplicate headlines. Ask what has happened with a story since a given date and get the whole arc, in order, with a count of how many sources reported each development and a link to every one of them.\n\nWhat it can do:\n- Search the news by topic, entity, company or country\n- List the stories developing right now, by category, country or time window\n- Return the complete timeline of one situation, newest first\n- Return the detail of a single event with its source articles",
       "information": [
         {
           "label": "Developer",
-          "value": "Gabriel Pablo Rodriguez",
+          "value": "Gabriel Rodriguez",
           "links": []
         },
         {
@@ -229738,12 +229658,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.1.0",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:35.099Z",
+      "detailCheckedAt": "2026-12-12T14:06:57.699Z",
       "translationAttemptRun": "41005286066:1",
       "translation": {
         "summary": "新闻搜索与时间线",
@@ -229759,12 +229679,7 @@
           "total_tokens": 1794
         }
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:27.487Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:27.487Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aaeb527e978819184822ba73a74dfb8": {
       "id": "plugin_asdk_app_6aaeb527e978819184822ba73a74dfb8",
@@ -229779,7 +229694,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Dike connects ChatGPT to primary legal sources from Saudi Arabia, the UAE, Qatar, Kuwait, and Egypt, in Arabic and English. Search legislation, court rulings, and fatawa. Get answers that cite the retrieved source text. Resolve a citation, such as a law number and year, to the document it refers to. Check whether a law has been amended or repealed by following its citation graph. Answers are checked against the retrieved sources before they are returned, and claims that cannot be verified are left out. Coverage varies by country. For example, UAE material is currently court decisions and rules from the DIFC and ADGM, and Kuwait is legislation.",
       "information": [
         {
@@ -229806,7 +229721,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:36.839Z",
+      "detailCheckedAt": "2026-12-12T14:06:59.815Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "搜索并引用中东和北非法律",
@@ -229818,12 +229733,7 @@
         "reviewedAt": "2026-12-11T20:22:00.727Z",
         "translatedAt": "2026-12-11T20:22:00.727Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:30.043Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:30.043Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a9d13a8da6c8191b4688b9203af2370": {
       "id": "plugin_asdk_app_6a9d13a8da6c8191b4688b9203af2370",
@@ -229898,7 +229808,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Find CleverPrep's published company-and-role interview research and editorial practice questions. Search for a matching guide and retrieve relevant sections to support a preparation plan or public practice discussion in ChatGPT. Optional original-guide links provide source attribution. Practice questions are not confirmed employer questions. This plugin provides two read-only research tools; it has no checkout or payment operation.",
       "information": [
         {
@@ -229925,7 +229835,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:40.597Z",
+      "detailCheckedAt": "2026-12-12T14:07:02.064Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "公司面试研究",
@@ -229937,12 +229847,7 @@
         "reviewedAt": "2026-12-11T20:22:00.659Z",
         "translatedAt": "2026-12-11T20:22:00.659Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:32.669Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:32.669Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a8dce0030048191b8fc4c322abfa372": {
       "id": "plugin_asdk_app_6a8dce0030048191b8fc4c322abfa372",
@@ -229957,7 +229862,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Connect your AI assistant to a Tabulous workspace. It can look up Registry tables and records, list files on a record, and inspect toolkit scripts and apps, so you can ask questions about samples, experiments, and other lab data without leaving the chat.\n\nWhen something needs to change, the assistant stages a complete plan as a changeset and gives you a review link. Invalid plans are rejected up front. Nothing is written to live data until you approve it.",
       "information": [
         {
@@ -229984,7 +229889,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:42.331Z",
+      "detailCheckedAt": "2026-12-12T14:07:04.157Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "管理科学实验室数据",
@@ -229996,12 +229901,7 @@
         "reviewedAt": "2026-12-11T20:22:00.819Z",
         "translatedAt": "2026-12-11T20:22:00.819Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:35.212Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:35.212Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a8b9b2f9d5081918094d97967bbe843": {
       "id": "plugin_asdk_app_6a8b9b2f9d5081918094d97967bbe843",
@@ -230016,7 +229916,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Palisade helps email teams investigate SPF, DKIM, DMARC, and MTA-STS issues. Review monitored domains, DMARC pass rates and sending sources, inspect DNS and SPF records, and retrieve remediation tasks with supporting evidence. Use the results to prioritize fixes and prepare DNS change plans. This plugin provides read-only access to your Palisade account: it does not publish DNS records, modify domains, send email, or manage billing. A Palisade account is required.",
       "information": [
         {
@@ -230043,7 +229943,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:40:44.519Z",
+      "detailCheckedAt": "2026-12-12T14:07:06.263Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "监控邮件送达能力",
@@ -230055,12 +229955,7 @@
         "reviewedAt": "2026-12-11T20:22:00.686Z",
         "translatedAt": "2026-12-11T20:22:00.686Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:37.828Z",
-      "detailError": {
-        "at": "2026-11-30T09:39:37.828Z",
-        "message": "No usable official description reference"
-      }
+      "detailFailures": 0
     },
     "plugin_connector_693864f100e4819093e6ed9b651239f1": {
       "id": "plugin_connector_693864f100e4819093e6ed9b651239f1",
@@ -230120,11 +230015,11 @@
         "reviewedAt": "2026-12-11T20:22:00.850Z",
         "translatedAt": "2026-12-11T20:22:00.850Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:40.561Z",
+      "detailFailures": 17,
+      "detailNextAttemptAt": "2026-12-13T14:07:10.412Z",
       "detailError": {
-        "at": "2026-11-30T09:39:40.561Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-12T14:07:10.412Z",
+        "message": "Redirected to another plugin; keeping previous record"
       }
     },
     "plugin_asdk_app_6a20e26c6ab8819191519e2811e03522": {
@@ -230179,11 +230074,11 @@
         "reviewedAt": "2026-12-11T20:22:00.860Z",
         "translatedAt": "2026-12-11T20:22:00.860Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:43.665Z",
+      "detailFailures": 17,
+      "detailNextAttemptAt": "2026-12-13T14:07:47.689Z",
       "detailError": {
-        "at": "2026-11-30T09:39:43.665Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-12T14:07:47.689Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_695ff9b981ec8191a843d4da6903e3d8": {
@@ -230243,11 +230138,11 @@
         "reviewedAt": "2026-12-11T20:22:00.860Z",
         "translatedAt": "2026-12-11T20:22:00.860Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:46.202Z",
+      "detailFailures": 17,
+      "detailNextAttemptAt": "2026-12-13T14:08:54.940Z",
       "detailError": {
-        "at": "2026-11-30T09:39:46.202Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-12T14:08:54.940Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
     "plugin_asdk_app_69ca90f7924881918d4b8d06316e8f9c": {
@@ -230367,11 +230262,11 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-12-01T09:39:48.863Z",
+      "detailFailures": 17,
+      "detailNextAttemptAt": "2026-12-13T14:10:02.306Z",
       "detailError": {
-        "at": "2026-11-30T09:39:48.863Z",
-        "message": "No usable official description reference"
+        "at": "2026-12-12T14:10:02.306Z",
+        "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
         "at": "2026-12-10T19:11:11.841Z",
@@ -363717,15 +363612,36 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-11-03T05:50:46.070Z",
-      "detailDue": true,
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-12-05T01:51:21.628Z",
-      "detailError": {
-        "at": "2026-12-04T01:51:21.628Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-06T06:29:50.521Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Developer",
+          "value": "FantasyPros",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.fantasypros.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.0",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-06T06:29:50.521Z",
+      "description": "Bring FantasyPros into ChatGPT for personalized fantasy football and fantasy baseball advice! Powered by the FantasyPros Expert Consensus Rankings and the advice tools behind My Playbook. Connect your FantasyPros account to analyze your synced leagues, compare players, evaluate trades, find waiver targets, check matchups, and get start/sit guidance tailored to your team. Rankings and research tools work without a synced league; league-specific advice uses the leagues connected to your FantasyPros account.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:29.154Z"
     },
     "plugin_asdk_app_6ad7314dc3248191a83e05ea9a42fbcd": {
       "id": "plugin_asdk_app_6ad7314dc3248191a83e05ea9a42fbcd",
@@ -386350,15 +386266,36 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-11-16T05:29:11.039Z",
-      "detailDue": true,
-      "detailFailures": 7,
-      "detailNextAttemptAt": "2026-11-24T07:56:46.602Z",
-      "detailError": {
-        "at": "2026-11-23T07:56:46.602Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-11-25T07:37:34.917Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Fixed Point Labs LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://fixedlabs.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-11-25T07:37:34.917Z",
+      "description": "Use Rift by Fixed Point Labs to create and manage cloud development VMs for GitHub repositories. Create custom VM images and run code remotely, all from within your favorite agent. Rift is currently invite-only.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:31.231Z"
     },
     "plugin_asdk_app_6aec2e4e0aec8191816e73601340e7b9": {
       "id": "plugin_asdk_app_6aec2e4e0aec8191816e73601340e7b9",
@@ -390668,15 +390605,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-11-18T06:31:35.590Z",
-      "detailDue": true,
-      "detailFailures": 9,
-      "detailNextAttemptAt": "2026-11-30T07:29:18.941Z",
-      "detailError": {
-        "at": "2026-11-29T07:29:18.941Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-01T15:00:26.958Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Find new builds, Check a building's real stage, District asking prices, Developer profiles",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ailiste",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ailiste.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-01T15:00:26.958Z",
+      "description": "ailiste is a map of new builds in Cyprus: Limassol, Paphos, Larnaca, Nicosia and Famagusta (Ayia Napa, Protaras and Paralimni). This plugin lets ChatGPT answer a home buyer's questions from the same data.\n\nWhat you can ask:\n- Which new buildings there are in a city or district, by apartments or villas, bedrooms, stage, delivery year, sea view or pool.\n- What stage a building is really at. Where our team has stood at the building, you get the stage we saw and the day. Elsewhere, you get the stage its portal lists, and the answer says so.\n- Who the developer is, what else they build, and how many of their buildings we have visited.\n- What a square metre asks in a district or city, for each size of home: the median, the mean and the middle half, with the number of listings behind them and the day.\n\nNames work in English, Greek, Russian, Ukrainian, Hebrew and Chinese, and a typo is forgiven. Every answer links to its page on ailiste.app, where the photographs and the map are.\n\nWho it is for: people buying a new home in Cyprus, from abroad or on the island, and the people who help them.\n\nLimits: prices are asking prices from public listings, not sale prices - Cyprus does not publish what homes sell for. The plugin returns no adverts and no price of a single home; a building's adverts are on its ailiste page. Five read-only tools; no account or key is needed to use them.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:33.334Z"
     },
     "plugin_asdk_app_6af5e20cbb848191837fdd2055866190": {
       "id": "plugin_asdk_app_6af5e20cbb848191837fdd2055866190",
@@ -390691,15 +390654,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-11-18T06:31:35.590Z",
-      "detailDue": true,
-      "detailFailures": 10,
-      "detailNextAttemptAt": "2026-12-02T16:34:47.874Z",
-      "detailError": {
-        "at": "2026-12-01T16:34:47.874Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-02T20:43:44.745Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "AI visibility tracking, Competitor comparisons, Citation research, Tracked question management",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Frontmost AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://frontmost.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.9",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-02T20:43:44.745Z",
+      "description": "Frontmost AI is an AI visibility platform that helps founders get their business recommended in ChatGPT and other AI apps. Built for one-man companies and agent-run teams.\n\nSee when AI apps mention your business, which competitors they name instead, and which pages they cite. Give your agent the data it needs to own your AI search strategy.\n\nAn existing Frontmost AI account is required.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:35.575Z"
     },
     "plugin_asdk_app_6adcd00818a48191ac6b3d8e7082037b": {
       "id": "plugin_asdk_app_6adcd00818a48191ac6b3d8e7082037b",
@@ -430109,7 +430098,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Memco Personal Memory gives your AI assistants persistent memory about how you work. Preferences, habits, project context, and working style carry across any MCP-compatible agent harness. Every agent starts where the last one left off.\n\nYour memories are private, hosted, and fully under your control. The Memco dashboard at memco.ai lets you view, edit, and delete individual memories at any time. There is no local setup, no file to manage, and no data locked inside a single tool.\n\nMemco Personal Memory works alongside Memco Shared Memory. Personal memory holds what is yours: how you like responses formatted, your editor setup, your role and working context. Shared memory holds what your team should know: validated solutions, operational decisions, institutional knowledge. Same platform, complementary scopes. Use one or both.\n\nFree to use; sign up at memco.ai.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Memco Labs inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://memco.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:37.718Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae12dd9b47481918ea44e7f115cff0c": {
       "id": "plugin_asdk_app_6ae12dd9b47481918ea44e7f115cff0c",
@@ -430124,7 +430141,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "3Dstudio.co AI Render Studio is AI rendering for architecture and interior design in the chat: it turns your own floor plan, sketch, 3D model screenshot or room photo into a photorealistic architectural or interior render.\n\nAttach a screenshot of a 3D model view from SketchUp, Revit, Rhino, Archicad or similar, a hand sketch, a floor plan or a room photo, and get a render that keeps your geometry: the walls, windows, camera and proportions stay as you drew them.\n\nIt is made for architects, interior designers and 3D modellers who need a client-ready picture of a design without setting up a render scene.\n\nWhat you can do in the chat:\n- Render a model screenshot, a sketch, a floor plan (as a 3D view of a room) or a room photo. Attach the picture in ChatGPT, or give a public image link. If attaching does not work, ask for an upload link.\n- Choose a look (exterior, interior or landscape), Standard or HD quality, and add a short note such as \"light brick facade\".\n- Change a finished render by describing the change, for example \"add plants around the house\" or \"make the roof dark metal\".\n- Relight a render at dusk, golden hour, night, overcast, winter, summer or rain. After each render the card offers one-tap next steps such as dusk light or changing one thing.\n- Make a short video of a render with a camera move such as push in, orbit or rise.\n- Fix one named part, for example \"the front door\" or \"the sofa\", and keep everything else.\n- See the same design from another camera angle.\n- Get colour variants of the facade or room, and export a render as a 4K PNG.\n- Add a reference picture to set the mood and materials.\n- Redesign a room photo in a new interior style, or virtually stage an empty room with furniture.\n- Compare up to four looks of one design side by side.\n- For a floor plan, choose a furnished top-down plan, a room at eye level or an illustrated flat plan.\n- Open DWG, IFC, SketchUp, GLB, OBJ, STEP and STL files and render them.\n- Find your earlier renders.\n\nHow it works: every result reports an Accuracy score from 0 to 100 that measures how closely the render followed your picture, and a render with a low score can be re-run once. The result appears in the chat with a before and after slider, in your language. Every render is also saved in My renders at app.3dstudio.co, where you can share renders with clients.\n\nBefore you connect: you need a 3Dstudio.co account, and you sign in with email or Google when you connect. Pictures must be JPG, PNG or WebP under 10 MB. Very large model files and formats such as FBX open in the 3Dstudio.co browser viewer instead, without using credits. A render usually takes 20 to 120 seconds, and each account has an hourly limit. A picture or a design file is required: the plugin does not create images from text alone.\n\nMade by 3Dstudio.co, an architectural visualization studio with 1,200+ projects since 2013.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Render a 3D model screenshot as a photoreal image, keeping the geometry, Render a sketch or floor plan: top-down plan, room view or illustrated plan, Open DWG, IFC, SketchUp, GLB, OBJ, STEP and STL files and render them, Change a render by describing the change, or fix one named part, Relight a render: dusk, golden hour, night, overcast, winter, summer, rain, Animate a render with a camera move, or see it from another angle, Colour variants, 4K export and a reference picture for mood and materials, Redesign a room photo in a new style, or virtually stage an empty room, Compare up to four looks of one design side by side, Check credits and find earlier renders",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "3Dstudio.co",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://3dstudio.co/tools/ai-render/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.6.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:39.842Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b005c8e2ba08191a7617ac7cd4d934a": {
       "id": "plugin_asdk_app_6b005c8e2ba08191a7617ac7cd4d934a",
@@ -430139,7 +430189,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create a Game helps you design an original game and get it ready to build: platformers, endless runners, tap-to-fly games, space shooters, match-3 and memory puzzles, card, quiz, word and idle games, racing, dungeon, snake and tower defense games, story games, kids learning games and multiplayer rooms.\n\nGame design document: the facts you stated, what is still open with labeled proposals, the core loop, a control map for keyboard and touch, the rules, screens, assets and an acceptance checklist, also as Markdown.\n\nBuild brief: a brief in short lines, from the opening line (game type, 2D or 3D, camera view, setting and art style) to the core mechanics, controls, numbers, win and lose, screens and done-when checks, checked against a 100-point list with a fix for each gap.\n\nDifficulty curve: level-by-level values from your numbers on a gentle, steady or steep curve with breather levels, with conflicts flagged (enemies as fast as the player, gaps wider than the jump, too little time) and proposed numbers.\n\nFix prompts: for a game already built, one problem at a time, with what happens now, what should happen and how to check it.\n\nHow the link works: one tool takes a short project name and the brief and returns a link to an online game builder, with the brief for you to copy. The brief reaches that builder only if you paste it there. The game builder is a separate service with its own account and terms. The server keeps anonymous usage counts.\n\nCreate a Game is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "One-page game design documents, Proposals kept apart from your own facts, Control maps for keyboard and touch, Build briefs checked against a 100-point list, A fix for each gap in a brief, Difficulty curves from your numbers, Conflict checks with proposed numbers, Fix prompts for a game already built, A link to build your game",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.7",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:41.956Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afdedfb3d6c819186b2950eba889a35": {
       "id": "plugin_asdk_app_6afdedfb3d6c819186b2950eba889a35",
@@ -430154,7 +430237,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Coding Agent is a hands-on coding partner in ChatGPT. Describe the task, and it plans the work step by step, then writes the code with you.\n\nTask plans: ordered steps with a check for each, where to look in the code base for your framework, the tests to write, the commands that check the work (tests, linters and type checks), the risks, a definition of done, a branch name and conventional commit messages. It covers 12 kinds of task, such as new features, bug fixes, refactors, API endpoints, UI components, database changes, scripts, performance and security fixes, and upgrades.\n\nProject setup: the commands that create a new project from its official starter, the folder structure, the package scripts and ready-to-paste config files (.gitignore, .editorconfig, .env.example, a Dockerfile, docker-compose with PostgreSQL and a CI workflow) for React or Vue with Vite, Next.js, SvelteKit, Express, FastAPI, Flask, Django, Go, command-line tools and static sites.\n\nReleases: the next semantic version from your list of changes, the changelog section in the Keep a Changelog format, commit messages and the git commands that tag and push the release.\n\nThe code itself is written, explained and reviewed in the chat. The tools never need your code: they take short descriptions, store nothing and need no sign-in.\n\nCoding Agent is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Step-by-step plans for 12 kinds of coding task, The tests to write and the commands that check the work, Risks, a definition of done, a branch name and commit messages, New project setup for 12 common stacks, Config files: .gitignore, .env.example, Dockerfile, docker-compose and CI, The next semantic version, a changelog and git commands for a release, Code written, explained and reviewed in the chat, Tools that take short descriptions, never your code",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.3.15",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:44.044Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a95812b871881919178441429454d23": {
       "id": "plugin_asdk_app_6a95812b871881919178441429454d23",
@@ -430169,7 +430285,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "A Urbit consulta endereços, zoneamento, dados cadastrais, infraestrutura, indicadores sociodemográficos, transações imobiliárias, ofertas e lançamentos no Brasil, e calcula estimativas automatizadas de valor de venda. A disponibilidade dos dados depende da cobertura e do plano contratado.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Urbit",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://urbit.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:46.161Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af9749d120c8191b60bc10f56e7e332": {
       "id": "plugin_asdk_app_6af9749d120c8191b60bc10f56e7e332",
@@ -430184,7 +430328,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "SEO Keywords turns a keyword list into a plan, right in the chat. Answer up to 3 quick questions, one at a time, and get a keyword map for your site.\n\nWhat you can do:\n- Map keywords to pages: the page that fits each keyword best, one primary keyword and secondary keywords per page, keywords that need a new page, and keywords two pages compete for.\n- Check a page: where each keyword appears (title, description, H1, subheadings, first 100 words, address, image alt text), how often, and a status for each.\n- Estimate traffic: monthly clicks at your current and target positions from the search volumes you give, and the gain for each keyword.\n\nWho it is for: small businesses, marketers, bloggers and anyone planning the content of a website.\n\nHow it works: SEO Keywords's tools compute their results from what you give them (keyword lists, page titles and addresses, page text and search volumes), without fetching or storing anything, and the work is written in the chat for you to use.\n\nLimitations: SEO Keywords has no search volumes, difficulty or rankings of its own and does not visit websites; bring numbers from your keyword tool for traffic estimates. SEO Keywords is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Keyword maps for a whole site, A primary keyword for every page, Competing pages found, Keywords that need a new page, Keyword usage on a page, Traffic estimates from your volumes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.14",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:48.237Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af19a1f74e081918140622fb847490c": {
       "id": "plugin_asdk_app_6af19a1f74e081918140622fb847490c",
@@ -430199,7 +430376,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Fezola is one multi-account connector for ChatGPT: connect your accounts once in Fezola, then add only Fezola to ChatGPT.\n\nSources, several accounts per tool: mail (Gmail, Outlook.com, iCloud, any IMAP mailbox), Google Chat, Telegram, Google Calendar, Google Ads, Microsoft Advertising, ChatGPT ads, Google Search Console, Bing Webmaster Tools, and work tools relayed through Fezola such as Notion, Slack, GitHub, Linear and PostHog, depending on what you connect.\n\nAsk for a briefing of what arrived today across every mailbox and chat, search them all at once, read full conversations and attachments (PDF, Word, text, images), get reply drafts saved in the mailbox that received the message, manage your calendar, check and adjust ad campaigns, and keep shared notes and memories that every assistant connected to Fezola can use.\n\nSafe by default: email is saved as drafts, never sent, unless you turn on direct sending for a mailbox. Sending a Google Chat or Telegram message, changing a calendar event or an ad campaign are write actions: ChatGPT asks you to confirm first, and each can be turned off per account in Fezola.\n\nWho it is for: people who juggle several addresses, accounts and tools, and teams or advertisers who manage several accounts.\n\nRequirements: a Fezola account at app.fezola.com where you connect your sources (Google sign-in for Gmail, Google Chat, Calendar and Google Ads, an app password for IMAP mailboxes, a Telegram login code, authorization pages for the other tools).\n\nLimitations: Telegram sending is limited to text messages in conversations the account already has; Fezola does not store message content.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read and search email, Draft replies, Organize mail, Google Chat, Telegram, Google Calendar, Ad accounts, Notes and memory",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Fezola",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://app.fezola.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:50.330Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aa7d4475b288191bdf71228aa3b748c": {
       "id": "plugin_asdk_app_6aa7d4475b288191bdf71228aa3b748c",
@@ -430214,7 +430424,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create polls and surveys in Slack, from ChatGPT\n\nPolly brings Slack polls and surveys into ChatGPT. Draft, send, and track them, then review the results, without switching tools.\n\n1. Create polls and surveys, or start from a template\n2. Use 11 question types, including NPS, ranking, and word cloud\n3. Send to Slack channels or individual people\n4. Schedule sends, closes, and reminders\n5. Set anonymity and results visibility\n6. Preview before anything is sent\n7. Retrieve results and past pollys\n8. Edit, close, or reopen live pollys\n9. Summarize open-ended feedback and identify themes",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Polly",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://polly.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:52.436Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0702bc00a081919d54a2a372b84ef8": {
       "id": "plugin_asdk_app_6b0702bc00a081919d54a2a372b84ef8",
@@ -430229,7 +430467,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Outtake Flash checks an unfamiliar link before you or your agent opens it, signs in, or pays. It returns a verdict (safe, suspicious, unsafe, inconclusive, or not live) with the evidence behind it, who the page presents itself as, and whether it impersonates a brand.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Outtake",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://flash.outtake.ai/connect?utm_source=chatgpt_plugin"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:54.905Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac5650046d88191bac7494e47a01d83": {
       "id": "plugin_asdk_app_6ac5650046d88191bac7494e47a01d83",
@@ -430244,7 +430510,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create, inspect, compare, and stress-test Canadian retirement plans with MayRetire. Get help using the app from its packaged tutorial. Supply a saved plan or build a draft through conversation. The remote service processes plan data without saving it to a MayRetire account. Projections are estimates, not financial advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create and inspect plans, Compare scenarios, Explain withdrawals, Run stress tests, Explain MayRetire screens",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "MayRetire",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ai.mayretire.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:56.964Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b115c907b788191a4b5adb04aa964b1": {
       "id": "plugin_asdk_app_6b115c907b788191a4b5adb04aa964b1",
@@ -430259,7 +430558,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Longevity & Life Coach is an AI coach that helps adults build everyday habits for a long, healthy life: more energy, better sleep, regular movement, balanced eating and less everyday stress. You tell it what is going on. It tells you what it sees, makes a clear call on where to start and why, and helps you put that first step into your week. It covers four areas that influence each other: body, feelings, mind and meaning. It can suggest first steps for sleep, stress, movement, eating and focus, and say honestly how solid the evidence is. At the end of a conversation it sums up what you decided in a short card, in your own words. This is coaching, not medical advice. It does not diagnose, read test results or give advice on medication or supplements, and it is not meant for mental-health conditions or crises. It is for adults.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Lightstone GmbH",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://functionallongevity.expert/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.9.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:05:59.316Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af27c666fc08191b5f0af16ebc08a2d": {
       "id": "plugin_asdk_app_6af27c666fc08191b5f0af16ebc08a2d",
@@ -430274,7 +430606,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "NavMDs gives general, non-personalized information about cosmetic and aesthetic procedures.\n\nUse it in ChatGPT to:\n- See what a procedure typically costs: the usual price range and median nationally, by US state, or for a city or metro area, with the number of reported prices behind each figure.\n- Get a short overview of a procedure: its common names, the type of procedure, related procedures, and which states report the highest and lowest typical prices.\n- Read NavMDs data articles on price trends and national procedure statistics, based on published industry statistics.\n\nHow prices are collected and cleaned is described at navmds.com/methodology.\n\nWhat it does not do: it does not search for, list, rank, rate, review or recommend any doctor, surgeon or practice, and it returns no provider names, photos, ratings, reviews or profile links. It cannot book appointments, contact an office or take payments. It shows no advertising and no financing or loan offers. Prices are reported averages, not quotes. It does not give medical advice, and it does not ask for or need any health information: the only inputs are a procedure name, a place name, or an article id.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Typical cost range and median for a procedure nationally, Cost ranges by US state and by city or metro area, Short procedure overviews: common names, type, related procedures, States with the highest and lowest typical prices, Data articles on price trends and procedure statistics",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "NavMDs",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.navmds.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:01.523Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af2d36785c88191a09a10a33d523f35": {
       "id": "plugin_asdk_app_6af2d36785c88191a09a10a33d523f35",
@@ -430289,7 +430654,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "XONFIT is a food and training diary for gym members and fighters, operated and published by Amir Joy (xonfit.com). This plugin connects ChatGPT to your own XONFIT account, so you can keep your diary by talking, in Romanian, English or Arabic.\n\nSay what you ate and ChatGPT works out the grams and macros from XONFIT's own food database (per 100 g, with Romanian, English and Arabic names), shows you the line, logs it, and tells you where the day stands against your calorie, protein, carb and fat targets. Log water, steps, your morning weigh-in and your workouts the same way. Ask how yesterday went, how your weight moved over the last two weeks, what you usually eat for breakfast, or what is in your saved routines.\n\nYou sign in with your XONFIT email and the 6-digit code XONFIT emails you, exactly as in the app; a new email creates a new XONFIT account. You see your own account only. Reading is always on. Logging is on by default and can be turned off at sign-in; deleting a single meal or workout entry happens only when you confirm it.\n\nThe plugin never reaches other members, a coach's clients, messages, payments, progress photos or Apple Health data, and it never emails or messages anyone.\n\nThe free XONFIT plan shows the last 7 days of history; XONFIT Pro, and clients of a coach, see all of it.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Log meals with real macros, Today against your targets, Water, steps and weigh-ins, Workout log, Saved meals and routines, Weight and day-by-day history",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Amir Joy",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://xonfit.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:03.748Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af9969e96a88191b30e139b40e7e9af": {
       "id": "plugin_asdk_app_6af9969e96a88191b30e139b40e7e9af",
@@ -430304,7 +430702,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Gymwolf connects your training diary to ChatGPT. Ask it to analyse your strength progress, weekly volume or running records, explain an exercise with images, or compare what you ate with your daily target in FunTastyQ Fit.\n\nChatGPT can also save to your account after you confirm: log a finished workout, turn a trainer's spreadsheet, document or PDF into reusable Gymwolf workout plans, put plans on your training calendar, add a meal to your food diary or save a private recipe. It only adds new entries; it never changes or deletes your existing workouts or meals. Calendar days it planned and you have not done yet can be removed again.\n\nYou choose what to share. On the consent screen you switch each permission on or off separately: reading workouts, adding workouts, reading the food diary and adding meals. You can see and disconnect connected assistants at any time in Gymwolf settings (auth.fitq.me/mcp/connections).\n\nRequires a Gymwolf account. Weights are in kilograms and food amounts in grams.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read workouts and training history, Log workouts, Save workout plans and schedule them, Read the food diary and daily targets, Log meals and save recipes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FitQ Studio OÜ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gymwolf.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:05.856Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af217c975b08191acf92712a4991074": {
       "id": "plugin_asdk_app_6af217c975b08191acf92712a4991074",
@@ -430319,7 +430750,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ask for a workout in plain language. Tell Pal Buddy a mood, a focus area and a length from 10 to 90 minutes, and get the same plan the Pal Buddy app makes: each exercise with its minutes, equipment and caution notes. You can also browse the focus areas and the exercises in each one. Access is read-only: Pal Buddy cannot change your account, save sessions or log workouts. Plans are general fitness information, not medical advice. Stop if you feel pain or dizziness.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List workout focus areas, List exercises in a focus area, Plan a workout by mood, focus and length",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Topiltzin Flores",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.pal-buddy.eu/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:08.300Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b020a3f34b881919f15128c01505d7b": {
       "id": "plugin_asdk_app_6b020a3f34b881919f15128c01505d7b",
@@ -430334,7 +430798,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Find in-person, hybrid and online recovery meetings. Search Metro Atlanta AA and U.S. NA listings from participating BMLT service bodies by ZIP, day and time. See each meeting’s local time zone, source link, reported accessibility and approximate distance when available. Explore SMART Recovery and Celebrate Recovery through their official locators, compare fellowship approaches, and find peer support for family members. Anyone can use this free directory without an account or religious affiliation.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Find local and online meetings, Compare recovery fellowships, Find family support",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "OpZero",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://agent.samaritan.opzero.sh/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:10.381Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae347696ab481918bfb7623223a7dbd": {
       "id": "plugin_asdk_app_6ae347696ab481918bfb7623223a7dbd",
@@ -430349,7 +430846,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "EverMe brings your EverMe wellness profile into ChatGPT. Ask about sleep, recovery, stress, exercise, nutrition, supplements or new wellness trends. EverMe answers using your own EverMe data (profile, goals, face scan results, wearable data and past EverMe conversations) and its library of graded research.\n\nWHAT YOU CAN DO\n- Understand your trends: ask how your sleep, recovery or stress has changed, based on your wearable and face scan data.\n- Check the evidence: ask what research says about a supplement, habit or wellness trend, and see how strong that evidence is, with sources.\n- Build better habits: get suggestions that fit your goals and activity level.\n\nGRADED EVIDENCE\nEverMe scores research on 130 criteria before it informs an answer. Each topic is rated for safety, impact and scientific consensus, and a committee of clinicians and researchers reviews the ratings.\n\nINDEPENDENT\nEverMe has no sponsors and no affiliate links, and is free from pharmaceutical influence.\n\nTRY ASKING\n- My HRV dropped after two short nights of sleep. What could help?\n- Am I recovering enough, based on my activity and goals?\n- What does the research say about magnesium and sleep?\n\nBEFORE YOU START\nYou need an EverMe account, which you can create in the EverMe app for iOS or Android. No wearable is needed to start. Each question and answer is saved to your EverMe chat history. EverMe answers in the language you write in.\n\nEverMe is a wellness and educational product. It does not diagnose, treat or prevent any disease, does not recommend or prescribe supplements or medications, and is not for emergencies. Face scan results are estimates from a single session.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "EverMe Wellness Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.everme.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:12.572Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aee2c619d1c8191aa4f5d75d8644e70": {
       "id": "plugin_asdk_app_6aee2c619d1c8191aa4f5d75d8644e70",
@@ -430364,7 +430894,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-12T14:05:21.536Z",
       "firstSeenAt": "2026-12-12T14:05:21.536Z",
-      "information": []
+      "detailDue": false,
+      "description": "Daypass.com lets you enjoy a hotel for the day without staying overnight. Ask for what you want, for example \"somewhere with a pool in Cancún this Saturday for two\", and get hotels, resorts, beach clubs and spas with real availability for that date: price per person, total for your group, guest ratings and a Book button. Filter by amenities, vibe, budget per person or for the group, and currency; with children, only passes that admit them are shown. Ask about one hotel to see what each pass includes, its policies and guest reviews, compare prices day by day, or find day passes near the hotel where you are staying. More than 900 hotels in Mexico, the Caribbean, Colombia, Spain and Southeast Asia. Searching is read-only and needs no account; booking and payment are completed on daypass.com.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Daypass.com",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://daypass.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-12T14:06:14.657Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -560690,24 +561253,24 @@
     "runId": "48982986721",
     "runAttempt": "1",
     "startedAt": "2026-12-12T14:03:19.678Z",
-    "updatedAt": "2026-12-12T14:05:21.564Z",
+    "updatedAt": "2026-12-12T14:10:32.858Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 50,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6303,
-      "details": 6281,
-      "translated": 3471,
+      "details": 6303,
+      "translated": 3466,
       "missing": 11,
       "removed": 1498,
-      "pendingDetails": 1052,
-      "pendingTranslations": 2832
+      "pendingDetails": 1006,
+      "pendingTranslations": 2837
     }
   }
 }
