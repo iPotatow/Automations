@@ -228040,10 +228040,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-12-12T14:12:38.106Z",
+      "detailFailures": 20,
+      "detailNextAttemptAt": "2026-12-14T12:19:26.017Z",
       "detailError": {
-        "at": "2026-12-11T14:12:38.106Z",
+        "at": "2026-12-13T12:19:26.017Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228104,10 +228104,10 @@
         "reviewedAt": "2026-12-12T19:11:16.852Z",
         "translatedAt": "2026-12-12T19:11:16.852Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-12-12T14:13:15.219Z",
+      "detailFailures": 20,
+      "detailNextAttemptAt": "2026-12-14T12:20:03.262Z",
       "detailError": {
-        "at": "2026-12-11T14:13:15.219Z",
+        "at": "2026-12-13T12:20:03.262Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228283,11 +228283,11 @@
         "reviewedAt": "2026-12-12T19:11:16.861Z",
         "translatedAt": "2026-12-12T19:11:16.861Z"
       },
-      "detailFailures": 19,
+      "detailFailures": 20,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-12T14:14:22.213Z",
+      "detailNextAttemptAt": "2026-12-14T12:21:10.557Z",
       "detailError": {
-        "at": "2026-12-11T14:14:22.213Z",
+        "at": "2026-12-13T12:21:10.557Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228411,10 +228411,10 @@
         "reviewedAt": "2026-12-12T19:11:16.930Z",
         "translatedAt": "2026-12-12T19:11:16.930Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-12-12T14:15:29.186Z",
+      "detailFailures": 19,
+      "detailNextAttemptAt": "2026-12-14T12:22:17.880Z",
       "detailError": {
-        "at": "2026-12-11T14:15:29.186Z",
+        "at": "2026-12-13T12:22:17.880Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -430959,7 +430959,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Compare domain registration status, registrar prices, renewal rates, transfer costs, and multi-year domain ownership estimates. Check a single domain against registry RDAP evidence and explore current standard TLD pricing from available sources. Compare the first-year rate with longer-term costs, and estimate transfer savings using reported transfer fees and documented extension conditions. Each result identifies the data source and check time. Domain availability and registrar quotes can change. The service is read-only: it does not purchase domains, modify DNS, or access registrar accounts.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Domain availability, Registrar price comparison, Renewal cost estimates, Transfer savings",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "DomainROC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.domainroc.com/domain-advisor"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:03.255Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6abe7985fc248191a876263f074548fa": {
       "id": "plugin_asdk_app_6abe7985fc248191a876263f074548fa",
@@ -430974,7 +431007,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "NEXUS AI gives ChatGPT a scoped control surface for full-stack application delivery. Users can inspect projects and deployments, push generated files into the AI Builder, deploy applications, review logs and health, manage domains, databases, volumes, buckets, backups, and support tickets, and roll back or restore when needed. Secret tools list metadata or delete saved secrets. Secret values and external database credentials are configured outside chat through the authenticated NEXUS AI dashboard or REST API. Managed database tools return non-secret metadata; database credentials are generated server-side and are not returned through MCP. Includes a guided workflow for repository and container-image deployment. Access requires an existing NEXUS AI account and the applicable organization permissions.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "SAIFELYZAL ABBAS ALI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://nexusai.run/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:05.339Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad8189547ac8191a736495f062b8885": {
       "id": "plugin_asdk_app_6ad8189547ac8191a736495f062b8885",
@@ -430989,7 +431050,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn a brief or an existing questionnaire into a survey. Create a quiz, plan an AI interview, or organize a signup with limited spots. Review wording and branching before sharing a participant link. Test a public website with AI personas or invite people to try tasks through a study link. Compare responses, check sample sizes and trace quotes back to answers. Connect your QuestionPunk account to save work. Reading results needs response permission. AI walkthroughs and interviews can use credits. Publish only on request.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Draft surveys, quizzes and group forms, Import existing questionnaires, Set up voice and text interviews, Test a public website with AI personas or participants, Edit questions and branching, Read drafts back for review, Publish a study you approve, Read response counts and reports, Get response export links, Search and read your studies",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "QuestionPunk",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.questionpunk.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.3.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:07.485Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae0b78f4fbc8191b0fd8d2ef8c9f44d": {
       "id": "plugin_asdk_app_6ae0b78f4fbc8191b0fd8d2ef8c9f44d",
@@ -431004,7 +431098,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Call any phone, anywhere, straight from your chat. GlobCall makes international calls to any mobile or landline in 200+ countries. Ask to call a number, and GlobCall gives you a call link with the number ready to dial. Open it and the call starts in your browser on a computer, phone or tablet, over Wi-Fi or mobile data, with no app, SIM or international plan. Their phone just rings: the person you call answers on their normal phone, with no app on their side.\n\nUse GlobCall to:\n- Call family and friends abroad\n- Call your bank, airline, hotel, doctor or a government office while you're traveling\n- Call US toll-free (1-800) numbers from outside the US\n- See the price per minute before you dial\n- Show your own verified number as caller ID, so the people you call know it's you\n- Check a number: where it's from, whether it's a mobile or a landline, the local time there with whether it's a good time to call, and upcoming public holidays\n- Find where an area code is, for example after a missed call, or the area codes of a US or Canadian city, state or province\n- Look up a country's calling code and how to dial it\n\nLooking up numbers and getting a call link needs no account. To place the call, sign in on globcall.com and add credit.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Branoco s.r.o.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://globcall.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:09.611Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af37369748081918569db15e3300d2e": {
       "id": "plugin_asdk_app_6af37369748081918569db15e3300d2e",
@@ -431019,7 +431146,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "RingZee is a phone assistant for ChatGPT: it makes and answers real phone calls for you and reports back in your chat. Hand off the calls you don't have time for, or simply don't want to make.\n\nAsk ChatGPT to call for you:\n• Restaurants: book a table, change or cancel a reservation, ask about a wait time.\n• Appointments: book, reschedule or cancel with your doctor, dentist, salon, garage, vet or any other office.\n• Customer service: call a company about an order, a delivery, a bill or a return. RingZee waits on hold and gets through phone menus for you.\n• Quick questions: check opening hours, whether something is in stock, availability or directions.\n• Contractors and services: check a plumber's or electrician's availability, book a visit, follow up on a job.\n• People: pass on a message to a friend, family member, colleague or landlord, or ask them a question. When calling a person, it checks it's them before sharing anything.\n\nWhile the call happens:\n• Follow it live in your chat, and answer if the assistant needs something only you know.\n• The assistant says it's calling on your behalf, and says it's an AI if anyone asks. It never pretends to be you.\n• Answer or skip its questions right in the call card, or in your chat.\n• Waiting on hold? Ask it to let you know when a person picks up, and it tells you in your chat the moment someone does.\n• Join the call yourself from your own phone at any time, or tick \"Ring my phone if they ask to talk to me\". Hand the call back to the assistant whenever you like.\n• When it's done you get the result: what was agreed, a short summary and the full conversation.\n\nYour phone number:\n• Calls come from a local number RingZee provides, or from a number of your own if you want one that's only yours. Either way, people can call you back.\n• When someone calls it, your assistant answers, takes a message and tells you in your chat and by email, or forwards the call to your own phone.\n• Read your messages and call history, and choose your assistant's name and voice.\n\nCalls work in many countries and languages; the countries you can call are listed in your account. It can't call emergency or premium-rate numbers.\n\nGetting started: create a RingZee account at ringzee.ai, connect RingZee in ChatGPT once and sign in. You can call right away. Then just ask, for example \"Call my dentist and move my cleaning to next week\". ChatGPT also suggests a call when one would help, and only calls once you agree.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Call businesses and people for you, Book and reschedule reservations and appointments, Call customer service, wait on hold and navigate phone menus, Check opening hours, stock and availability, Pass on messages to friends, family and colleagues, Follow the call live and step in from your chat, Tells you when a person picks up after a hold, Join the call yourself from your own phone, Get the result, a summary and the full conversation, Call from a local number we provide or your own, and get calls back, Answer your calls and take messages, Forward calls to your own phone, Calls in many countries and languages, Choose your assistant's name and voice",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "SalesKick LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ringzee.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:11.736Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad8df6a7cf88191b500b2be8ce59f66": {
       "id": "plugin_asdk_app_6ad8df6a7cf88191b500b2be8ce59f66",
@@ -431034,7 +431194,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Start with a business question. No ticker required.\n\nWhich companies reported higher shipping costs while growing revenue? SEV helps you find those companies, compare their results and read what management said in the original SEC filings.\n\nSearch 10-K and 10-Q filings for what companies reported about pricing, customer demand, tariffs or supply disruptions. Read the surrounding text to distinguish events that happened from risks that might arise.\n\nScreen companies using supported financial conditions, such as revenue growth and rising operating margins. Compare peers on profitability, cash flow or share buybacks. Explore results by business segment, product or geography when companies disclose them.\n\nFollow links to the original filing or, when available, the exact table cells behind a figure. Get started with a saved Apple example before running your own search.\n\nAn SEV account is required for live searches. Coverage varies by company, measure and period. Results may be incomplete. SEV provides research evidence and does not make investment recommendations.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Company discovery, Financial screening, Peer and segment comparisons, Original SEC passages",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ETSquare AI, LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://etsquare.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:13.810Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b05a8fe145c8191931233bd090506cb": {
       "id": "plugin_asdk_app_6b05a8fe145c8191931233bd090506cb",
@@ -431049,7 +431242,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ask ChatGPT for a workout and send it to KEVOR. KEVOR returns a link. Open it on your iPhone and the session is ready in the KEVOR Timer app: warm-up, EMOM, AMRAP, For Time, Tabata, intervals, strength sets and cooldown, each with its own clock.\n\nThe workout uses the same board language as a box whiteboard: rounds, reps, loads and time caps. KEVOR checks every line and asks ChatGPT to fix a line it cannot time.\n\nKEVOR does not need an account. It does not read your chats. It receives only the workout that ChatGPT sends.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "KEVOR",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kevortimer.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:15.914Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1a25a485d8819194c66b7446fcd6fe": {
       "id": "plugin_asdk_app_6b1a25a485d8819194c66b7446fcd6fe",
@@ -431064,7 +431285,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Read your approved Ate food logs, compare logged days, calculate food portions, and find options from your pinned My Foods. Includes calorie budgets, macro goals and dietary preferences. Body measurements and activity summaries require separate permission; detailed workout routines are excluded. Read-only: cannot log meals or change goals. Missing logs are unknown intake, and estimated nutrition remains labelled.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Suryansh Pandey",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.ateai.fit/about"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:17.928Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af84d71789c819184645bb855959d15": {
       "id": "plugin_asdk_app_6af84d71789c819184645bb855959d15",
@@ -431079,7 +431328,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "MyBodyLab connects ChatGPT to your MyBodyLab account, so you can track food and training and get answers based on your own records.\n\nCalories and macros: ask what you ate today and how many calories, and how much protein, carbs and fat, are left against your targets. Tell ChatGPT what you ate and it logs the meal with estimated nutrition and can check the estimate against a food reference database. Review your eating over days or weeks.\n\nWorkouts and runs: review completed gym sessions with exercises, sets and weights, and runs with distance, pace and heart rate when recorded. Log a workout or run you finished, and see totals for any period.\n\nStarting to run: the MyBodyLab iPhone app includes a guided 8-week program for people who are starting to run from zero. ChatGPT can review your recent runs and suggest a sensible next session based on what you actually recorded.\n\nSteps, weight and sleep: see daily steps, weigh-ins with body fat and lean mass, and sleep over time, from Apple Health or entered in the app.\n\nMyBodyLab is an iPhone app, and this connection needs a MyBodyLab account. Connect with Sign in with Apple, using the same Apple ID as the app. You see every permission before you allow the connection. Records you permit are shared with ChatGPT only to answer your requests, and changes you ask for save to the same account and appear in the app.\n\nMyBodyLab is for personal fitness tracking. It does not diagnose conditions, provide medical treatment or give medical clearance.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Track calories and macros, Log meals, Review workouts and runs, Log completed workouts, Steps, weight and sleep trends",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "OX2 Labs",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.ox2labs.io/mybodylab"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.10",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:19.982Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae5784c194c8191b5cb0b19bc09babc": {
       "id": "plugin_asdk_app_6ae5784c194c8191b5cb0b19bc09babc",
@@ -431094,7 +431376,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-13T12:18:55.541Z",
       "firstSeenAt": "2026-12-13T12:18:55.541Z",
-      "information": []
+      "detailDue": false,
+      "description": "Wargame Chess is a turn-based strategy chess game played in the browser. Create a room in the game, assign a seat to ChatGPT, and ChatGPT plays that seat: it reads the board, checks legal actions, prepares its setup and makes moves while you play the other side or watch.\n\nChatGPT sees only the games you explicitly assign to this connection, and in fog-of-war games it sees only what its own seat can see. The app asks you for no personal information and returns none: tools read and send only game state and game chat. You can remove the connection or withdraw consent at any time from the game's account screen.\n\nChatGPT plays through the game in one reply, from setup to the end, waiting for your moves in between. If its reply ends before the game does, say \"keep playing\" to continue.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List assigned games, Read the board, Play moves, Explain the rules",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Starglass",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://wargame-chess.starglass.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-13T12:19:22.008Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -561570,23 +561885,23 @@
     "runId": "49108309024",
     "runAttempt": "1",
     "startedAt": "2026-12-13T12:16:57.572Z",
-    "updatedAt": "2026-12-13T12:18:55.562Z",
+    "updatedAt": "2026-12-13T12:22:50.240Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 14,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6313,
-      "details": 6303,
+      "details": 6313,
       "translated": 3464,
       "missing": 17,
       "removed": 1498,
-      "pendingDetails": 1024,
+      "pendingDetails": 1014,
       "pendingTranslations": 2849
     }
   }
