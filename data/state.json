@@ -228042,10 +228042,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-14T12:19:26.017Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-15T13:06:11.163Z",
       "detailError": {
-        "at": "2026-12-13T12:19:26.017Z",
+        "at": "2026-12-14T13:06:11.163Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228106,10 +228106,10 @@
         "reviewedAt": "2026-12-13T18:44:30.747Z",
         "translatedAt": "2026-12-13T18:44:30.747Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-14T12:20:03.262Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-15T13:06:48.161Z",
       "detailError": {
-        "at": "2026-12-13T12:20:03.262Z",
+        "at": "2026-12-14T13:06:48.161Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228285,11 +228285,11 @@
         "reviewedAt": "2026-12-13T18:44:30.755Z",
         "translatedAt": "2026-12-13T18:44:30.755Z"
       },
-      "detailFailures": 20,
+      "detailFailures": 21,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-14T12:21:10.557Z",
+      "detailNextAttemptAt": "2026-12-15T13:07:55.191Z",
       "detailError": {
-        "at": "2026-12-13T12:21:10.557Z",
+        "at": "2026-12-14T13:07:55.191Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228413,10 +228413,10 @@
         "reviewedAt": "2026-12-13T18:44:30.807Z",
         "translatedAt": "2026-12-13T18:44:30.807Z"
       },
-      "detailFailures": 19,
-      "detailNextAttemptAt": "2026-12-14T12:22:17.880Z",
+      "detailFailures": 20,
+      "detailNextAttemptAt": "2026-12-15T13:09:02.226Z",
       "detailError": {
-        "at": "2026-12-13T12:22:17.880Z",
+        "at": "2026-12-14T13:09:02.226Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -375149,15 +375149,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-11-08T05:06:19.680Z",
-      "detailDue": true,
-      "detailFailures": 14,
-      "detailNextAttemptAt": "2026-11-30T07:15:53.799Z",
-      "detailError": {
-        "at": "2026-11-29T07:15:53.799Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-11-30T06:58:31.333Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Find helicopter routes, Prices and flight times, Book & Fly booking links, Create a Book & Fly booking, List destinations, Helicopter types",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ERRA IKE (trading as Flyin')",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://flyincharter.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.0",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-11-30T06:58:31.333Z",
+      "description": "Flyin' (flyincharter.com) arranges private helicopter charter across Europe: the Greek islands and mainland, the French Riviera and Corsica, the French and Swiss Alps in winter, and Spain and the Balearics.\n\nAsk for a route such as Geneva to Courchevel, Athens to Mykonos or Ibiza to Mallorca and get the approximate flight time, the starting price per helicopter one-way, the aircraft options with their own starting prices, and links to the route page and to request a quote. You can also list every route from or to a place, see the destinations Flyin' serves in each market, and look up helicopter types by seats and engines.\n\nBook & Fly: selected routes in Greece (in the season) and in the Alps can be booked online at a final price. For these routes the plugin returns the helicopter options with their final price, the passengers that can be paid online and the dates open for online booking, plus a link to the Flyin' booking page (book.flyincharter.com), prefilled with the helicopter and date. With create_booking the plugin can also create the booking in the customer's name: it sends the customer's name, e-mail and phone to Flyin' and returns the booking code and a link to Revolut's secure payment page, where the customer pays the full final price by card, Apple Pay or Google Pay. The booking is confirmed only when paid; no payment is taken in the chat, and nothing is booked without the customer's acceptance of the price, the terms and the cancellation policy.\n\nPlace names work in English, Greek and French, and as airport codes (GVA, LFLJ, JMK). Prices are the same as on flyincharter.com.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:45.662Z"
     },
     "plugin_asdk_app_6ae01d35af2881919d66aba835823c0c": {
       "id": "plugin_asdk_app_6ae01d35af2881919d66aba835823c0c",
@@ -431438,7 +431464,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "Pick a photo of a room from your MegaScenes library, or just describe it, and choose a style: Scandinavian, Japandi, industrial, mid-century, boho, coastal. You get the same room redesigned, keeping its walls, windows and layout, or a new room from your description.\n\nChatGPT lists your recent images, tells you what the design needs and makes it in your MegaScenes account when you ask. The new look opens in the chat and stays in your library next to the original.\n\nFor living rooms, bedrooms, kitchens, bathrooms, offices and rentals.\n\nLimitations: it starts from images in your MegaScenes library; pictures attached in the chat are not passed to the plugin. The result is a visual idea, not a floor plan or a shopping list. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are made by generative models and saved in your MegaScenes library.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Redesign a room from a photo in your library, Design a room from a description, Return the new look in the chat",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "MegaScenes",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://megascenes.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:47.615Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aae128d93a48191a419528a7808eb61": {
       "id": "plugin_asdk_app_6aae128d93a48191a419528a7808eb61",
@@ -431453,7 +431512,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "MCPENROUZ connects ChatGPT to computers and servers you explicitly authorize. Explore files, read or edit documents, run terminal commands, manage background processes, and inspect device diagnostics through a secured MCP connection. Every connected device has locally configured read and write roots, with separate opt-in permissions for shell access, file deletion, and system process control. Terminal commands run with the connected device account permissions and are not sandboxed by file-tool roots. Only connect devices you own or are authorized to manage. Devices connect over outbound HTTPS and require no inbound port forwarding. For setup, visit https://mcp.penrouz.com/setup.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Connect devices, Read and manage files, Run terminal commands, Manage processes, Inspect diagnostics",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "PENROUZ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mcp.penrouz.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:49.495Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad90e79ab288191b84fd955c3b3f127": {
       "id": "plugin_asdk_app_6ad90e79ab288191b84fd955c3b3f127",
@@ -431468,7 +431560,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "Harakah helps you write motion-graphics code with Arabic text that renders correctly. Arabic letters join, and common animation patterns break them: splitting text into per-letter boxes, missing right-to-left direction, Latin-only fonts, letter spacing, mixed digit styles, and canvas or 3D text drawn one letter at a time.\n\nWhat it does:\n- Checks Remotion (.tsx/.jsx), HyperFrames, GSAP and HTML code for broken Arabic and explains each issue with its line.\n- Fixes what it safely can, keeps per-letter animation, and marks every change with a comment.\n- Guides new Arabic compositions: splitting, direction, reading-order motion, fonts and digits.\n\nWho it's for: developers and motion designers building videos or animated pages with Arabic text.\n\nHow it works: the assistant sends the code of the file you're working on to Harakah's hosted tools (check_arabic and fix_arabic), built on the open-source harakah-fixer 0.5.0. The code is processed in memory to return the result and isn't stored. No account or sign-in is needed. On a computer, you can also run harakah-fixer locally so your code never leaves your machine.\n\nLimitations: the hosted tools work on one file's code at a time (up to 200,000 characters) and can't open files on your computer or render frames. It covers Arabic script in code; it doesn't translate or write copy.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check Arabic text in motion code, Fix broken Arabic letters",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Amro Alemam",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://harakah.si/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.5.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:51.411Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aedcff4354481918e2c08d4a4d79d66": {
       "id": "plugin_asdk_app_6aedcff4354481918e2c08d4a4d79d66",
@@ -431483,7 +431608,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "Anam makes personas: real-time AI avatars that talk with people over video, for uses such as customer support, sales, reception, tutoring and interview practice. Connect your Anam account to build and manage them from ChatGPT.\n\nWith Anam you can:\n- Try one of the demo avatars from Anam Explore in a conversation.\n- Create a persona from a short brief, with a recommended avatar, voice and language model, and talk to it in the conversation. You can also ask for a link to share.\n- Preview avatars and listen to voice samples in chat. Record a voice or import one from ElevenLabs. Connect an ElevenLabs agent to a persona draft.\n- Browse knowledge folders and add text or web pages. Tune a persona’s system prompt and rehearse a caller’s question before publishing.\n- Create and manage share links.\n- Make a custom avatar from a photo you have the rights to.\n- Send a persona into a Google Meet, Zoom or Microsoft Teams call.\n- Find past sessions by date, persona or what was said, read their transcripts, and improve a persona from what callers asked.\n- Look up how to add a persona to a website or app, from Anam's documentation.\n\nWho it's for: teams that build or run Anam personas, and developers adding them to their products.\n\nLimitations: you need an Anam account. Each connection acts on one Anam organization that you choose when you sign in, and reaches only that organization. Read-only access still reads everything in it, including session transcripts and knowledge. Full access can also change and delete things and start billed work. Ask to talk to a saved persona to bring up a call in the conversation. Press Start to connect. If ChatGPT blocks the microphone, type your replies in the call. Calls are billed to your Anam organization like any session. Only use images and voices you have the right to use, and don't recreate a real person without their consent.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create personas, Talk to a saved persona in the conversation, Choose avatars, voices and LLMs, Add knowledge from text or web pages, Create share links, Search sessions and transcripts, Improve personas from their conversations, Create avatars from photos, Send personas to video meetings, Search Anam documentation",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Anam",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://anam.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.5.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:53.463Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af9743e861081919fe75e1fb40b504b": {
       "id": "plugin_asdk_app_6af9743e861081919fe75e1fb40b504b",
@@ -431498,7 +431656,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "SEO Analysis tells you what is holding a page back in search and what to fix first, right in the chat. Answer up to 3 quick questions, one at a time, and get a full on-page audit.\n\nWhat you can do:\n- Audit a page from its HTML or text: title and meta description length and pixel width, H1 and headings, words, robots and canonical tags, language and viewport, internal and external links, image alt text, structured data and Open Graph tags.\n- Get the issues ranked high, medium and low, each with a clear fix, and a score out of 100.\n- Compare your page with the pages that rank for your keyword: length, subheadings, keyword use and structured data, plus the terms and subtopics they cover and you do not.\n- See where each keyword appears: title, description, H1, subheadings, first 100 words, address and image alt text, with density.\n\nWho it is for: small businesses, marketers, bloggers, writers and anyone who wants a page to do better in search.\n\nHow it works: SEO Analysis's tools compute their results from what you give them (a page's HTML or text, a keyword and competing pages), without fetching or storing anything, and the work is written in the chat for you to use.\n\nLimitations: SEO Analysis does not visit websites, so paste the page's HTML or text; it does not see rankings, search volumes, backlinks or page speed. SEO Analysis is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "On-page SEO audit with a score, Issues ranked with clear fixes, Title and description pixel widths, Headings, links and image alt text, Structured data and Open Graph checks, Competitor page comparison, Keyword usage across the page",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.3.31",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:55.959Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad0773d09d48191abdb7bdf82354066": {
       "id": "plugin_asdk_app_6ad0773d09d48191abdb7bdf82354066",
@@ -431513,7 +431704,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "Schedule social media posts from ChatGPT. PostWire writes, schedules and publishes posts to Instagram, TikTok, LinkedIn, YouTube, Facebook Pages, Bluesky, Mastodon, Telegram and Discord, using the social accounts you link at postwire.io, so an idea becomes published posts without leaving the conversation.\n\n• Write: turn one idea into a separate draft for each network: the right length and hashtags, a title and tags for YouTube, a hook-first caption for TikTok and Reels, link placement for LinkedIn.\n• Publish or schedule: post now or at a set time, to several networks at once. ChatGPT asks before anything is published.\n• Content calendar: plan a week of posts from one topic, schedule a whole spreadsheet or CSV of posts, or repeat a post every day, week or month.\n• Photos and videos: get a private upload link for a video or a set of photos, then publish them as a Reel, Short, TikTok or carousel. Only have text? Turn it into a short vertical video from a template.\n• Results: see which of your posts did best against your own average, the days and times that work for you, how a planned post compares with your past ones, and which posts bring clicks and sales through tracked links.\n• Comments: read and answer comments and mentions on Bluesky and Mastodon.\n• Clients and brands: keep each client or business apart, send a client a private page to connect their own accounts without sharing a password, and get a monthly report per client.\n• Articles: publish a post as an article on WordPress, Dev.to or Hashnode.\n• Stay in control: see your usage and connected accounts, list and cancel scheduled posts, and check whether a post is live.\n• Connect accounts from the chat: ask for a link and connect a network in your browser.\n\nSign in with your PostWire account; new users can create one during sign-in with an email code. PostWire only acts on the accounts you connected and within the limits of your PostWire plan; some tools are not part of every plan. Disconnect at any time.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Schedule social media posts, Publish to Instagram, TikTok, LinkedIn, YouTube and Facebook Pages, Write a separate post for each network, Plan a week of posts or schedule a content calendar from a CSV, See which posts did best and when to post, Manage social media for several clients",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Renzo Antonio Madueño",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://postwire.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:57.843Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b13e5df9a8081918a5ca42e22bca541": {
       "id": "plugin_asdk_app_6b13e5df9a8081918a5ca42e22bca541",
@@ -431528,7 +431752,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "DMFast runs comment-to-DM auto-replies for Instagram accounts and Facebook Pages. Connect your DMFast account and manage them from chat.\n\nAsk what's running and you get each auto-reply with its trigger, its messages and how many people it has reached. Describe a new one in plain words, for example \"when someone comments GUIDE on my latest Reel, DM them my guide link\", and DMFast sets it up: an optional public reply under the comment, an opening DM that invites a reply, then the final message with up to three link buttons. It can ask people to follow first or to share their email before the link, and send one reminder if they stop. You can change the messages, keywords or posts of any auto-reply, pause it or delete it.\n\nDMFast also reads the account's DMs: it summarizes what people are asking, opens a conversation, and sends a reply inside Instagram's 24-hour messaging window. It reports results from comment to click (people reached, DMs sent, link clicks, click-through rate and emails collected, for each auto-reply), lists the emails people shared, and looks up public Instagram accounts for followers, engagement and the comment keywords that work for them.\n\nDMFast's AI replies can answer DMs that no auto-reply matched: switch them on or off, tell them what the business offers, set their tone, and check what they said. You can also set the ice breakers people tap when they open a new chat.\n\nAnything that messages people or changes a live auto-reply is confirmed with you first. DMFast acts only on the account you connect, within Instagram's and Facebook's messaging rules.\n\nNew posts can set themselves up: with auto-setup on, a post whose caption asks people to comment a word gets its auto-reply made for it. DMFast also shows and edits the account's link-in-bio page (its title, look and links, with visits and clicks) and keeps a list of public Instagram accounts to watch and learn from. Results appear as cards in the chat: an auto-reply as the conversation it sends, DMs as a thread, results as a chart and a table.\n\nOn accounts with Viral Script Lab, DMFast shows the Reels on your watchlist that got several times their account's usual plays, writes your own version of one in your voice (hooks, a timed script, a caption, a comment keyword and the auto-reply that goes with it), keeps your saved ideas and scripts, and checks a script before you film it. These are checks and a structure to film your way, not a prediction of views.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "See every auto-reply with its trigger, messages and how many people it reached, Create comment, story reply and DM keyword auto-replies that DM people a link, Reply publicly under a comment, then DM an opening message and the final link, Ask a question with tappable answers, or ask people to follow or share their email first, Change, pause or delete an auto-reply, List recent posts and live stories to choose what an auto-reply watches, Summarize the latest Instagram DMs and Messenger chats, Read a conversation and reply inside Instagram's 24-hour window, Results from comment to click: people reached, DMs sent, link clicks and emails, List the emails people shared in DMs and on the bio page, List contacts with where they came from and whether they follow the account, Look up a public Instagram account's followers, engagement and comment keywords, Switch DMFast's AI replies on or off and tell them what the business offers, Check what DMFast's AI replies said and which comments they skipped, Set the ice breakers people can tap when they open a new chat, Make each new post's auto-reply by itself when its caption asks for a comment word, See and edit the link-in-bio page: title, look, links and its visits and clicks, Watch public Instagram accounts and see which ones are being watched, See results as cards in the chat: the DM flow, conversations, charts and tables, Find Reels beating their account's usual numbers, write your own version and check a script",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI XLabs Innovation",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dmfast.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:05:59.791Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1acf2231dc8191911ad3e1abea57c0": {
       "id": "plugin_asdk_app_6b1acf2231dc8191911ad3e1abea57c0",
@@ -431543,7 +431800,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "ScamCheck.tech checks whether a message, link or text copied from a screenshot looks like a scam. It combines a rule engine with AI analysis and returns a verdict, a risk score, the red flags it found and what to do next.\n\nBuilt for SMS, WhatsApp, email and UPI scams, phishing links, and job and investment fraud.\n\nNo sign-up needed. Results are indicative and detection is not guaranteed.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Smijo Panakkal Anthonise",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://scamcheck.tech/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:06:01.765Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af563e5862881919c0eca073ded6e06": {
       "id": "plugin_asdk_app_6af563e5862881919c0eca073ded6e06",
@@ -431558,7 +431843,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "AlfredCamera turns a spare phone or tablet into a security camera, so you can check on your home, pets or family while you're away. Use it as a home camera, baby monitor or pet camera. No new hardware needed: reuse a phone or tablet you already have.\n\nWhat you can do in ChatGPT:\n• Set up a camera: ChatGPT shows a QR code. Scan it with a spare phone or tablet to install the AlfredCamera app and pair it in a few minutes.\n• See what's happening right now: snap a live photo from your camera and ChatGPT tells you what's going on, whether it's your pet, your front door or an empty room.\n• Live view, events and playback: open the AlfredCamera app or WebViewer in one tap to watch live, review events and play back recordings.\n• Review your cameras: see all the cameras on your account and how each one is set up to detect motion.\n\nTry asking:\n• \"Set up my old phone as a camera for the living room.\"\n• \"Is my dog okay right now?\"\n• \"Is anyone at the front door?\"\n• \"Did I leave the kitchen light on?\"\n\nSnapshots work with phones and tablets used as cameras, one photo each time you ask. Keep the camera device plugged in and on Wi-Fi.\n\nHow people use AlfredCamera:\n• Around the house: Point a spare phone at the front door, back door, garage or driveway and check on things while you're at work or out for the night. See who is at the door, whether a package arrived, whether the garage door or the windows were left open, or whether you left the lights on. It also helps with hard-to-see spots like a basement or a side yard.\n• With pets: Use a spare phone as a pet camera. Find out whether the dog is napping or wide awake, whether the cat knocked something over, or whether a new puppy is settling in. Check that the food and water bowls aren't empty, see if the dog is waiting by the door before you get home, or look in while a pet sitter visits. A fish tank, a bird cage or a rabbit hutch works too.\n• For family: Use a spare phone as a baby monitor in the nursery and check on a sleeping toddler without opening the door. See whether the kids got home from school, or check that a teenager home alone is doing fine. It's also a simple way to see that a parent or grandparent who lives alone is up and about in the morning.\n• Cars and parking: Point a phone at the window to check on a car in the driveway or parking spot, or see whether a motorbike or scooter is still where you left it.\n• While you're away: Check on your home during a vacation or a long business trip, or look in on a cabin, vacation rental, second home or RV. It's useful for a house that is empty between tenants or for sale, and for the mailbox area or porch while you're gone.\n• At a shop or workplace: Check on a shop, café, office or storage room after closing time, see whether a delivery arrived at the back entrance, or keep an eye on a workshop, garage or farm building.\n• Outdoors and hobbies: Point an old phone at a bird feeder and see who visits, check on the garden, a vegetable patch, chickens, a pond or a greenhouse, see which animals come into the backyard, or watch the snow pile up during a storm.\n• During a move or renovation: Keep an eye on a new home before you move in, a renovation in progress, a dorm room or a newly rented room, or boxes and furniture during a move.\n• Reuse old phones and tablets: When you upgrade, give your old phone a second life as a camera instead of leaving it in a drawer or adding to e-waste. Reusing a device you already own is an easy, eco-friendly choice. An old iPad, an Android tablet or a phone with a cracked screen works too.\n\nHow to get started:\n1. Add AlfredCamera in ChatGPT and sign in with Google or Apple. If you're new, this creates your account.\n2. Ask ChatGPT to set up a camera, then scan the QR code with the spare phone or tablet. It installs the app and joins your account.\n3. Place the device where you want to watch and keep it charging.\n4. Ask ChatGPT about your home anytime.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Alfred Systems Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://alfred.camera/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:06:03.620Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0457f386e08191949d3158dfc2970c": {
       "id": "plugin_asdk_app_6b0457f386e08191949d3158dfc2970c",
@@ -431573,7 +431886,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "RawWatts is an ERG mode smart trainer app for iPhone. It has no AI built in. Instead, you connect the assistant you already use, and it gets your indoor rides.\n\nChatGPT can read every ride's summary as the app computed it: power, normalized power, heart rate, cadence, laps, power curve, left/right balance, time in power zones and DFA-alpha1. It can also read a ride's second-by-second data averaged down, your best powers over any period, weekly training totals, and your FTP, max heart rate, weight and age.\n\nChatGPT can write workouts, in one line of text such as \"Sweet spot 3x10: 10m 55%, 3x(10m 90%, 5m 55%), 10m 50%\". They appear in the app under your workouts, marked with ChatGPT's name, ready to ride in ERG mode. ChatGPT can't change your rides, your own workouts, your FTP or your settings.\n\nTo connect, open RawWatts on your iPhone, go to You → Your AI and tap Connect. The app shows a 6-digit code; type it on the RawWatts page that opens when ChatGPT connects. You can disconnect ChatGPT, or remove all server data, from the same screen.\n\nYou need the RawWatts iPhone app with at least one recorded ride, and a smart trainer to record rides. No app or trainer yet? You can try the same tools on the RawWatts maker's own rides, read-only and without sign-in: https://rawwatts.com/demo/",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "blue media labs GmbH",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://rawwatts.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:06:05.572Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad35fd3b9cc8191aba8e0b518b3d762": {
       "id": "plugin_asdk_app_6ad35fd3b9cc8191aba8e0b518b3d762",
@@ -431588,7 +431929,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-14T13:05:38.980Z",
       "firstSeenAt": "2026-12-14T13:05:38.980Z",
-      "information": []
+      "detailDue": false,
+      "description": "RTA Public Services helps users access selected public transport information and location-based services across Dubai. Through a natural conversation, users can plan journeys, check bus arrival times, and discover nearby RTA facilities without navigating multiple websites or applications.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "RTA",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.rta.ae/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-14T13:06:07.427Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -562424,23 +562798,23 @@
     "runId": "49292262504",
     "runAttempt": "1",
     "startedAt": "2026-12-14T13:03:37.755Z",
-    "updatedAt": "2026-12-14T13:05:38.999Z",
+    "updatedAt": "2026-12-14T13:09:34.400Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 16,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6313,
-      "details": 6301,
+      "details": 6313,
       "translated": 3453,
       "missing": 15,
       "removed": 1509,
-      "pendingDetails": 1032,
+      "pendingDetails": 1020,
       "pendingTranslations": 2860
     }
   }
