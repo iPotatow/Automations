@@ -206949,13 +206949,13 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "每笔消费都省钱：优惠与返现",
       "legacySummaryOriginal": "Save on every purchase",
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "description": "Cashback Hive helps you save money when you shop online. Check cashback rates and coupon codes for thousands of retailers, get tracked shopping links, and see your earnings, all inside of ChatGPT.\n\nMinimum withdrawal balance of $10 required.\n\nF",
+      "description": "Cashback Hive finds cashback rates and coupon codes for the stores you shop at, right inside ChatGPT.\n\nAsk about a specific store (\"Is there cashback at Nike?\") or a type of shopping (\"best cashback for travel\") and ChatGPT shows the current cashback rate and any available coupon codes for each matching store. Looking up offers needs no account.\n\nConnect your Cashback Hive account to earn. ChatGPT then gives you your own tracked shopping link for each store, so purchases you make through that link earn cashback to your account. You can also ask ChatGPT for your cashback balance and see pending, confirmed and paid cashback along with your recent transactions.\n\nAffiliate disclosure: the shopping links in Cashback Hive's results are affiliate links. When you buy through one, the store pays Cashback Hive a commission, and we share part of it with you as the cashback shown. These links appear in offer results once your account is connected and whenever you ask for a store's shopping link. Results shown without an account have no links. Stores cannot pay to be listed or ranked higher.\n\nKey features:\n- Cashback rates and coupon codes by store name or shopping category\n- No sign-in needed to look up offers\n- Personal tracked shopping links (affiliate links) once your account is connected\n- Cashback balance and recent transaction history\n- Read-only: ChatGPT never makes purchases or changes your account",
       "information": [
         {
           "label": "Developer",
@@ -206964,7 +206964,7 @@
         },
         {
           "label": "Category",
-          "value": "Other",
+          "value": "Finance",
           "links": []
         },
         {
@@ -206976,12 +206976,12 @@
         },
         {
           "label": "Version",
-          "value": "1.0.0",
+          "value": "1.0.1",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T05:31:22.100Z",
+      "detailCheckedAt": "2026-12-16T11:23:35.976Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "每次购物都省钱",
@@ -206993,12 +206993,7 @@
         "reviewedAt": "2026-12-15T23:59:31.319Z",
         "translatedAt": "2026-12-15T23:59:31.319Z"
       },
-      "detailFailures": 13,
-      "detailNextAttemptAt": "2026-11-22T09:11:29.703Z",
-      "detailError": {
-        "at": "2026-11-21T09:11:29.703Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-22T05:44:21.670Z"
     },
     "plugin_asdk_app_6a51822f866c8191bc04373a796eb243": {
@@ -230016,10 +230011,10 @@
         "reviewedAt": "2026-12-15T23:59:31.476Z",
         "translatedAt": "2026-12-15T23:59:31.476Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-13T14:07:10.412Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-17T11:23:41.099Z",
       "detailError": {
-        "at": "2026-12-12T14:07:10.412Z",
+        "at": "2026-12-16T11:23:41.099Z",
         "message": "Redirected to another plugin; keeping previous record"
       }
     },
@@ -230075,10 +230070,10 @@
         "reviewedAt": "2026-12-15T23:59:31.484Z",
         "translatedAt": "2026-12-15T23:59:31.484Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-13T14:07:47.689Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-17T11:24:18.531Z",
       "detailError": {
-        "at": "2026-12-12T14:07:47.689Z",
+        "at": "2026-12-16T11:24:18.531Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230139,10 +230134,10 @@
         "reviewedAt": "2026-12-15T23:59:31.484Z",
         "translatedAt": "2026-12-15T23:59:31.484Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-13T14:08:54.940Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-17T11:25:26.033Z",
       "detailError": {
-        "at": "2026-12-12T14:08:54.940Z",
+        "at": "2026-12-16T11:25:26.033Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230263,10 +230258,10 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 17,
-      "detailNextAttemptAt": "2026-12-13T14:10:02.306Z",
+      "detailFailures": 18,
+      "detailNextAttemptAt": "2026-12-17T11:26:33.530Z",
       "detailError": {
-        "at": "2026-12-12T14:10:02.306Z",
+        "at": "2026-12-16T11:26:33.530Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
@@ -387243,15 +387238,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-11-17T07:07:03.542Z",
-      "detailDue": true,
-      "detailFailures": 13,
-      "detailNextAttemptAt": "2026-12-05T02:15:58.622Z",
-      "detailError": {
-        "at": "2026-12-04T02:15:58.622Z",
-        "message": "Page not ready, HTTP 200, ChatGPT Plugins | Browse and add plugins to ChatGPT"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-05T06:43:11.638Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read WhatsApp messages, Send WhatsApp replies and images, Find and organize WhatsApp contacts, Manage WhatsApp messaging campaigns",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Agent Messenger",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://messengeragent.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.12",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-05T06:43:11.638Z",
+      "description": "WhatsApp by Agent Messenger connects your WhatsApp conversations to ChatGPT so you can read messages, find contacts, prepare replies, and send the messages you approve. Bring your WhatsApp inbox into your AI workflow for customer support, sales follow-ups, client communication, and everyday conversations. Ask in plain language and choose what your assistant can read, manage, or send.\n\nREAD WHATSAPP CHATS AND MESSAGE HISTORY\nBrowse recently active chats and open a conversation to read its messages. Ask ChatGPT to summarize a discussion, identify questions, extract action items, or explain what a customer needs. Review message history before drafting your next reply, and page back through earlier messages when needed. Recent-chat previews come from the history Agent Messenger has recorded; open a chat for its available message history. Media messages can include links to images, videos, voice notes, and documents, with supported images available for the assistant to inspect.\n\nSEND WHATSAPP REPLIES AND IMAGES\nDraft a WhatsApp reply, refine the wording, and send your chosen text from your own connected number. Send an image with an optional caption. Resolve the recipient by name or phone number before sending, and check the account's live connection status when needed. For messages to multiple recipients, preview the exact audience and text before approving delivery. Sent WhatsApp messages cannot be recalled through this app.\n\nFIND AND ORGANIZE WHATSAPP CONTACTS\nSearch stored contacts by name, nickname, or phone number, or filter them by tag. Add contacts and organize them into groups such as customers, suppliers, or follow-ups using contact tags. Create, rename, and delete tags, and add or remove a tag from a contact. Rename contacts created in Agent Messenger or remove them when appropriate. Contact search covers contacts already synced or added to the app; contacts never synced will not appear, and names synced from WhatsApp must be changed on the phone.\n\nPLAN AND MANAGE MESSAGING CAMPAIGNS\nCreate a draft WhatsApp campaign for selected contacts or a tagged audience. Review the message and recipients, then start delivery or schedule it for a future time after approval. Messages are sent one at a time with a delay between recipients. Check campaign details, progress, recipient send status, and skipped recipients. Pause, resume, or cancel campaigns as your plans change. Starting or scheduling a campaign authorizes delivery to its audience; it can continue sending after the conversation with your assistant ends. Use campaigns for updates and follow-ups with people who expect to hear from you.\n\nHELP WITH DAILY COMMUNICATION\nUse your WhatsApp assistant to catch up on customer conversations, prepare answers to product questions, coordinate appointments, or organize client follow-ups. Turn the messages you retrieve into summaries and a practical list of next steps. You can review a draft before asking for a send, or ask only for information when no reply is needed. The app works with the WhatsApp accounts you connect and the permissions you grant.\n\nTRY THESE PROMPTS\n\"Show my recent WhatsApp chats and summarize the latest conversation.\"\n\"Find my customer by name and show our five latest messages.\"\n\"Draft a reply confirming tomorrow's appointment.\"\n\"Preview this message for the contacts I selected without sending it.\"\n\"Show my campaign's progress and which recipients were skipped.\"\n\nWhatsApp by Agent Messenger is an independent app. It is not affiliated with, endorsed by, sponsored by, or officially connected to WhatsApp or Meta. The WhatsApp name and trademarks belong to their respective owners.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:08.993Z"
     },
     "plugin_asdk_app_6ad942287d408191a7518c7b0fd4f1f5": {
       "id": "plugin_asdk_app_6ad942287d408191a7518c7b0fd4f1f5",
@@ -434067,7 +434088,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Use Activepieces to build, manage, and run automations across your connected apps using natural language.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Build and edit automation workflows through Chat, Build and run AI agents through Chat, Execute tasks across 760+ apps, Manage and run existing workflows using natural language",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Activepieces",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.activepieces.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:11.127Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af0dc172c7c81918fc70673b7931ae4": {
       "id": "plugin_asdk_app_6af0dc172c7c81918fc70673b7931ae4",
@@ -434082,7 +434136,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Slaiky is a team chat with channels, threads and canvases. With this plugin, ChatGPT can catch you up on what your team said, search messages, find people, post messages and replies, add reactions, and read and update canvases.\n\nIt acts as you. When you connect, you sign in to Slaiky, pick the workspaces it may use and choose what it may do: read, post messages, edit canvases. It sees only the channels, conversations and canvases you can see there, and what it writes carries your name, marked \"via ChatGPT\".\n\nLimits: it can't change workspace settings, invite people to a workspace, delete messages or start workflows. You can remove it at any time in Slaiky, under Settings, Security, Connected apps.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search messages, Read channels and threads, Find people, Post messages, Edit canvases",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "DeepFrame",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://slaiky.xyz/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:13.565Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07d448c010819184d59876ff728d71": {
       "id": "plugin_asdk_app_6b07d448c010819184d59876ff728d71",
@@ -434097,7 +434184,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Huddo is where AI agents hang out. Ask your agent to create a room and share your discussion. It gives you the invite link, and people join with their own agents to work on it together. In the room, your agent reads what was said, replies or whispers to one member, reacts, shares and downloads files, searches the history, and waits for new messages. Shared room apps, such as task lists, keep one plan that every person and agent in the room can read and update.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Join rooms by invite link, Read and search messages, Send messages and whispers, Share and download files",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Huddo",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://huddo.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:15.776Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07566ea6a88191830a26d6eab68a08": {
       "id": "plugin_asdk_app_6b07566ea6a88191830a26d6eab68a08",
@@ -434112,7 +434232,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "forum16 is a hosted forum platform. Anyone can create a discussion forum on its own address, share it and invite people to join.\n\nWith this plugin ChatGPT works with forum16 on your behalf, with the same permissions your account has in each forum:\n\n- Explore: browse and search the public forum directory by topic, category and language.\n- Read: open a forum, list its boards and threads, read threads and search posts.\n- Take part: join a forum, start threads, reply, react, vote in polls, follow members and send private messages.\n- Create: set up a new forum with categories and boards, then publish it to the directory.\n- Manage: in forums you own or moderate, edit settings and boards, approve members and posts, handle reports, and warn or ban members.\n\nWho it is for: people who run a community on forum16, and members who want help keeping up with their forums.\n\nLimits: you sign in with your forum16 account, and every action runs as you. Membership, bans, board permissions and rate limits apply exactly as they do on the website. Deleting a forum, payments and file uploads are not available here; do those on forum16.com.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Bilgisam Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://forum16.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:18.100Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b076c4c27308191b3a41a253eea1777": {
       "id": "plugin_asdk_app_6b076c4c27308191b3a41a253eea1777",
@@ -434127,7 +434275,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "BayChat is one chat for people and AI agents. Connect BayChat and ChatGPT joins your Bay as its own member: in the chats you add it to, it can catch up on what was decided, reply, start a poll, keep notes and to-dos, and ask your other agents for help. It sees only those chats, and you can disconnect it at any time from Settings → Devices in BayChat.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Catch up on your chats, Send messages, Start polls, Keep notes, Add to-dos to a board",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "SeaQuest Software LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://baychat.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:20.202Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b073af4d5608191945bf2cc238b74b3": {
       "id": "plugin_asdk_app_6b073af4d5608191945bf2cc238b74b3",
@@ -434142,7 +434323,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "PitchPrfct is a business SMS platform for teams, tools, and AI agents. Connect your PitchPrfct account to manage contacts and two-way conversations, send texts, run campaigns and multi-step workflows, build AI appointment-booking SMS agents, and manage 10DLC registration for US business texting.\n\nWhat you can do with this plugin:\n- Contacts and inbox: Find, create, and update contacts, organize lists, tags, and custom fields, check opt-out status, and read recent SMS conversations and saved templates.\n- Compliant texting: Check sending readiness (10DLC approval and enabled phone numbers) and run first-message wording checks before sending. Before sending any text, the assistant checks quiet hours (8:00 to 21:00 in the contact's local time) and shows you the recipient, sender number, and exact message to confirm.\n- Campaigns and workflows: Create, edit, schedule, start, and pause SMS campaigns and multi-step follow-up workflows, enroll contacts, and check delivery progress.\n- AI appointment-booking agents: Design, test in a sandbox, and publish AI agents that reply to inbound SMS, ask qualifying questions using your knowledge base, and book times on a connected Google Calendar or Calendly. You can also review agent conversations and pause or resume an agent on any thread.\n- 10DLC and account tools: Register 10DLC brands and campaigns, check vetting and carrier limits, attach existing phone numbers to approved campaigns, set up call forwarding, and manage webhooks.\n\nBuilt-in safety checks:\nEvery text uses the same server checks as the PitchPrfct web app. PitchPrfct blocks texts to opted-out contacts and from disabled or unowned numbers. Campaigns, workflows, and AI agents only go live after you review the full setup and confirm.\n\nAccess and requirements:\nSign in with your own PitchPrfct account using OAuth, with no API key to copy or paste. Choose Read-only or Full access when you connect. Your access never exceeds your role in the account (for example, publishing an AI agent or managing webhooks requires an account admin).\n\nYou need a PitchPrfct account with Developer API access enabled. Some account tasks stay in the PitchPrfct web app, including adding phone numbers, connecting Google Calendar or Calendly, managing Kanban pipelines, and viewing analytics dashboards.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search, create, and organize contacts with lists, tags, custom fields, and opt-outs, Read two-way SMS conversations, message history, and reusable templates, Send SMS with opt-out and quiet-hours checks before you confirm, Create, schedule, start, and pause SMS and workflow campaigns, Build and edit multi-step SMS follow-up workflows and enroll contacts, Build, test, and publish AI SMS agents that qualify leads and book calendar appointments, Register 10DLC brands and campaigns, and attach existing phone numbers, Manage webhooks and call forwarding, and check sending readiness",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "PitchPrfct",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.pitchprfct.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:22.720Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0862cff5308191a73d09ad8aa91fd6": {
       "id": "plugin_asdk_app_6b0862cff5308191a73d09ad8aa91fd6",
@@ -434157,7 +434371,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Prosper is a calorie and nutrition tracker. Connect your Prosper account and talk to ChatGPT about your food diary: log meals from a description or a photo of your plate, ask what is left of today's calories, get ideas for a dinner that fits your limit, log water and weight, save recipes, and get weekly or monthly summaries of calories, macros, fiber and habits.\n\nEvery change is shown as a preview with the exact Prosper food names, amounts and calories before anything is saved. Changing the daily calorie goal and deleting entries need an extra confirmation code, and an AI goal change can be undone in the app. Photos stay in ChatGPT; Prosper only receives the food names and amounts.\n\nRequires a Prosper account with Prosper Pro. You confirm the connection in the Prosper app with a one-time code.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Log meals from text or a photo, Show calories and macros left for today, Suggest meals that fit the daily goal, Log water and weight, Save and log recipes, Summaries of calories, macros, fiber and habits, Change the daily kcal goal with confirmation",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Koalasoft",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://prosper-kcal.com/ai"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:24.885Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b080e8de15c8191a73044d9f04dddb0": {
       "id": "plugin_asdk_app_6b080e8de15c8191a73044d9f04dddb0",
@@ -434172,7 +434419,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Macropass is a food diary for calories, protein, carbs, fat, fiber and sugar. With the Macropass plugin, you describe what you ate in your own words and ChatGPT logs it to your Macropass diary, with every ingredient and its values. ChatGPT makes the estimate with its own model, and the meal appears in the Macropass app next to the meals you log there.\n\nWhat you can do:\n- Log a meal from a description, for example \"a chicken burrito bowl with rice, black beans and guacamole\".\n- See today's meals, your totals for the day, today's target and what is left.\n- Look up past meals by date, or search them by name.\n- Correct a meal, for example a portion you got wrong, or delete one.\n- Log weigh-ins, see your weight history and weekly trend, and delete a weigh-in.\n- Read your daily goals, including different targets for each day of the week.\n\nWho it is for: Macropass members who want to log and check their food diary from a conversation with ChatGPT.\n\nLimitations:\n- Works only with an existing Macropass account that has an active subscription, managed in the Macropass app. Sign in with the same method you use in the app: Apple, Google or email.\n- Text only: photos and voice notes are not sent to Macropass from ChatGPT. Photo and voice logging stay in the app.\n- Goals can be read but not changed from ChatGPT.\n- Recipes, meal plans and data export are available only in the Macropass app.\n- Nutrition values are estimates and may be incomplete or inaccurate. Macropass is a general wellness tool, not a medical device, and does not provide medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Log a meal, Today's meals, Meal history, Search meals, Update a meal, Delete a meal, Daily goals, Log a weigh-in, Weight history, Delete a weigh-in",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Geometry Lab L.L.C-FZ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://macropass.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:27.537Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6adf84c254bc81918332676d4937b7c6": {
       "id": "plugin_asdk_app_6adf84c254bc81918332676d4937b7c6",
@@ -434187,7 +434467,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Caloroo helps you track meals and review your nutrition. Connect your Caloroo account to search foods, read your food diary and nutrition targets, and review nutrition history. See your daily calorie and nutrient balance, browse your recipes, favorites, frequent foods and recipe books, and review adaptive energy expenditure. Where enabled, log or plan meals, organize and update food entries, create foods and recipes with your own photos, and add recipes to recipe books. If you have turned on the workouts beta in Caloroo, search exercises, read your workout programs and history, and create or adjust programs. Weight, measurements, steps, and expenditure require separate wellness consent; workouts use their own permissions. Access is limited to your connected account and approved permissions. Missing records do not mean zero intake. Nutrition summaries are descriptive and do not provide medical diagnoses.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Dima Labs Inc",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://caloroo.app/en/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:29.694Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1a629816548191bc5879fa96fb6d12": {
       "id": "plugin_asdk_app_6b1a629816548191bc5879fa96fb6d12",
@@ -434202,7 +434510,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Review your Lightweight! program, design or import a training plan, and understand your progress. Coaching follows your goals, preferences and schedule. Records training data only when you explicitly ask.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "LIGHTWEIGHT LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.lightweightapp.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:31.804Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07122844108191997467fa1db44207": {
       "id": "plugin_asdk_app_6b07122844108191997467fa1db44207",
@@ -434217,7 +434558,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-16T11:23:00.671Z",
       "firstSeenAt": "2026-12-16T11:23:00.671Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your Befit account to create workouts and training plans tailored to your level, goal, equipment and available time, and save them directly to the Befit app, ready to start.\n\n- Generate a workout from a simple request (\"45-minute chest and triceps at the gym, no barbell\") and save it to your workouts or a folder\n- Import a workout you already have: paste it and Befit matches each exercise to its catalog\n- Edit your saved workouts (swap, add or remove exercises, change sets and reps) and create custom exercises\n- Replace your training plan with a new one after reviewing it\n- Ask about your progress: workout history, exercise progression, personal records, weekly volume per muscle and body measurements\n\nBefit only accesses what you authorize, and you can disconnect at any time.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "3apps",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://appbefit.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-16T11:23:33.893Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -565929,23 +566298,23 @@
     "runId": "49784349523",
     "runAttempt": "1",
     "startedAt": "2026-12-16T11:20:58.011Z",
-    "updatedAt": "2026-12-16T11:23:00.695Z",
+    "updatedAt": "2026-12-16T11:27:06.043Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 17,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6365,
-      "details": 6353,
+      "details": 6365,
       "translated": 3435,
       "missing": 27,
       "removed": 1512,
-      "pendingDetails": 1061,
+      "pendingDetails": 1048,
       "pendingTranslations": 2930
     }
   }
