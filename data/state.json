@@ -228046,10 +228046,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-16T19:07:55.280Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2026-12-18T05:06:54.291Z",
       "detailError": {
-        "at": "2026-12-15T19:07:55.280Z",
+        "at": "2026-12-17T05:06:54.291Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228110,10 +228110,10 @@
         "reviewedAt": "2026-12-16T15:01:05.620Z",
         "translatedAt": "2026-12-16T15:01:05.620Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-16T19:08:32.651Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2026-12-18T05:07:31.588Z",
       "detailError": {
-        "at": "2026-12-15T19:08:32.651Z",
+        "at": "2026-12-17T05:07:31.588Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228289,11 +228289,11 @@
         "reviewedAt": "2026-12-16T15:01:05.629Z",
         "translatedAt": "2026-12-16T15:01:05.629Z"
       },
-      "detailFailures": 22,
+      "detailFailures": 23,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-16T19:09:40.098Z",
+      "detailNextAttemptAt": "2026-12-18T05:08:38.868Z",
       "detailError": {
-        "at": "2026-12-15T19:09:40.098Z",
+        "at": "2026-12-17T05:08:38.868Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228417,10 +228417,10 @@
         "reviewedAt": "2026-12-16T15:01:05.685Z",
         "translatedAt": "2026-12-16T15:01:05.685Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-16T19:10:47.495Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-18T05:09:46.165Z",
       "detailError": {
-        "at": "2026-12-15T19:10:47.495Z",
+        "at": "2026-12-17T05:09:46.165Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -232251,7 +232251,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "OpenTable helps diners find and book restaurant reservations, whether dining close to home or visiting a new city. Check available tables for your date, time, and party size, review restaurant booking policies, hold an available reservation slot, and complete your booking. Reservations that require a credit card are supported. Availability and booking requirements depend on the restaurant.",
       "information": [
         {
@@ -232283,7 +232283,7 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-18T03:41:54.640Z",
+      "detailCheckedAt": "2026-12-17T05:06:50.223Z",
       "translationAttemptRun": "38025747139:1",
       "translation": {
         "summary": "查找并预订餐厅",
@@ -232299,12 +232299,7 @@
           "total_tokens": 1757
         }
       },
-      "detailFailures": 16,
-      "detailNextAttemptAt": "2026-11-19T08:12:39.893Z",
-      "detailError": {
-        "at": "2026-11-18T08:12:39.893Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-20T06:19:53.807Z"
     },
     "plugin_asdk_app_6a9edf1829d481918a943ddb5f3c8457": {
@@ -434627,7 +434622,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Simple Macros gives ChatGPT nutrition tracking superpowers. It's the easiest way to track calories, macros and full nutrition, and now all of it happens right in your chat. No forms and no digging through search results. Just tell ChatGPT what you ate and it's logged. Ask how your week is going and get a real answer. It's completely free, with no subscription and no paywall.\n\nWhat ChatGPT can do with Simple Macros:\n- \"I had two eggs, toast and a latte.\" Foods are matched to our catalog of USDA whole foods and packaged products and added to your day in seconds.\n- \"How many calories and how much protein do I have left?\" Know exactly where you stand, any time of day.\n- \"How am I doing this week?\" See your trends, streaks and weight, plus a full nutrient report covering fiber, sodium, sugar and more.\n- \"Log my morning shake.\" Save your go-to meals and recipes as favorites and log them in one line.\n- \"Set my protein goal to 160 grams.\" Log your weight and adjust your goals without leaving the chat.\n\nEating out? Covered.\nSimple Macros has the official published nutrition for 200,000+ US restaurant locations, including McDonald's, Chick-fil-A, Chipotle, Starbucks, Taco Bell and 100+ more chains, down to every option. Swap the bun, go light on the cheese, add extra chicken, go half and half on your bowl, and the numbers update with every change. Ask \"What can I get at Chipotle to finish my day?\" and ChatGPT builds real, orderable meals that hit your remaining calories and protein, then logs one in a single step.\n\nEverything syncs instantly with the Simple Macros app on iPhone and Android. You choose Full access or Read-only when you connect, and you can disconnect anytime.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Simple Macros",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://simplemacros.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:36.485Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aad75a8b6c881918866e6d641e2a73e": {
       "id": "plugin_asdk_app_6aad75a8b6c881918866e6d641e2a73e",
@@ -434642,7 +434665,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Väderarkivets väderassistent hjälper användare att utforska svenska historiska väderobservationer, jämföra stationer och perioder, undersöka trender och extremvärden samt hitta luckor i mätserier. Resultaten anger stationer, datum, enheter, datatäckning och eventuella begränsningar. Underlaget innehåller observationer, inte väderprognoser.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Casper Söndergaard",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://vaderarkiv.se/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:38.810Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b039feb344481918aba968f0c4f1c14": {
       "id": "plugin_asdk_app_6b039feb344481918aba968f0c4f1c14",
@@ -434657,7 +434708,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Draft hooks and scene narration in ChatGPT, then estimate timing for a 10–180 second video. Add visual notes and download a Markdown shot list and draft SRT captions. The editable browser studio previews scene timings and estimated narration pace. Verify captions against recorded audio before publishing. No video rendering or publishing.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Scene timing estimates, Narration pace feedback, Draft SRT captions, Markdown shot list",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Weida Li",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://video-lab.chromeextensions.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:40.978Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af0a88588708191946a115378737ac3": {
       "id": "plugin_asdk_app_6af0a88588708191946a115378737ac3",
@@ -434672,7 +434756,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Video Generator helps you get the video you imagine. Answer up to 3 quick questions, one at a time, and it plans the clip and writes a prompt for AI video generators, ready to paste. When you want the AI video made, it can give you a link that opens an AI video studio with your idea already loaded. It also makes slide, text and photo videos right in your ChatGPT conversation.\n\nWhat you can do:\n- Plan an AI video clip from an idea: shot size, subject and action, setting, lighting, camera movement, style, mood and color, with the length and frame shape, a negative prompt and variants to test.\n- Make the AI video: open the link to an AI video studio with your idea loaded, and create the clip there.\n- Plan a few clips for a story, script or ad, with the same character descriptions and style line in every prompt, or improve a prompt you already have.\n- Make videos here: promos, announcements, explainers, tips, quotes, invitations and greetings as slide videos with animated text, and photo slideshows with captions, as MP4 or GIF, vertical, square or widescreen.\n- Edit videos you attach: trim, convert (MP4, WebM, GIF, MP3), compress to a size, reshape, add captions, make GIFs and thumbnails.\n\nWho it is for: creators, marketers, small businesses and anyone who wants a video from an idea.\n\nHow it works: tell Video Generator about your idea, the look you want and where the video goes. It asks only what it needs. Videos made here are built on the AI Sciences Lab server from what you share and come with a download link; files are deleted after 60 minutes. When you ask for the video studio link, a tool returns it with a short description of your idea; the link includes the plugin creator's referral code, and the studio receives the idea only if you open the link.\n\nLimits: videos made here are slides, text and photos with no sound, up to 120 seconds; AI footage is made in the video studio. Text in videos supports Latin, Cyrillic, Greek, Hebrew and Arabic letters; emoji are left out.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Plan AI video clips and write prompts from an idea, Settings for length and frame shape, negative prompts and variants, Link to make the AI video in a video studio, Prompts for multi-clip stories, scripts and ads, Fixes for video prompts you already have, Make slide videos with titles, text, pictures and transitions, Turn text, scripts and quotes into animated text videos, Turn up to 10 photos into a slideshow with captions, Save videos as MP4 or animated GIF, Trim, convert, compress and reshape videos, Add captions and subtitles to videos, Make GIFs and thumbnails from videos",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.7.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:43.255Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aca644c0c0c8191af81bf3fa43b55b2": {
       "id": "plugin_asdk_app_6aca644c0c0c8191af81bf3fa43b55b2",
@@ -434687,7 +434804,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Buzzsprout is podcast hosting for audio and video podcasts. It stores your episodes, creates your RSS feed, and lets you distribute podcast episodes to Apple Podcasts, Spotify, YouTube, and other top podcast apps. Since 2009, Buzzsprout has helped more than 400,000 people start a podcast.\n\nConnect your Buzzsprout account to upload podcast episodes, publish or schedule them, write show notes, add chapters, fix transcripts, and check your podcast stats without leaving the chat.\n\nIt's also like having a podcast coach who knows your show. Ask how your latest published episode is doing, compare episodes, and see where your downloads come from by app and country. With your episode transcripts, ChatGPT can look back at what you've covered, brainstorm what to talk about next, and give you honest feedback. And when you hit a download or episode milestone, it'll help you celebrate.\n\nPodcast distribution\nYou list your show once, in Buzzsprout, where one click can submit it to 16 podcast directories, including Apple Podcasts and Spotify. YouTube takes a few extra steps. After that, every episode you publish from chat goes out through your RSS feed to the apps where your show is listed.\n\nWhat you can do\n- Upload an audio or video episode from a public link as a private draft\n- Publish an episode now or schedule it for later\n- Edit titles, show notes, episode artwork, and your podcast details\n- Add chapters, fix transcripts, and save autocorrects so names come out right in future transcripts\n- Add hosts and guests to an episode\n- Make Visual Soundbites: short shareable video clips from a moment in your episode's audio\n- Search your transcripts to find where you talked about something\n- Get the embed player for your website\n- Check your podcast analytics: downloads and your audience by app and country\n- See video downloads, and YouTube views once YouTube is connected\n- See how much upload time you have left\n- Contact Buzzsprout support\n\nVideo podcasts\nConnect YouTube, Apple Podcasts, and Spotify once in Buzzsprout, and your video podcast can go to each of them.\n\nWho it's for\nPodcasters who host their show on Buzzsprout. New to podcasting? Start a podcast at buzzsprout.com, then connect.\n\nGood to know\n- ChatGPT can't create a new podcast, list your show in podcast apps, delete episodes, or change your plan or billing. Do those at buzzsprout.com. You can unpublish an episode here, though.\n- In ChatGPT, episodes upload from a public link to the audio or video file.\n- Anything that reads a transcript needs one on the episode. That includes transcript search, Visual Soundbites, and chapters or show notes drawn from what you said.\n- Need help? Ask ChatGPT to contact Buzzsprout support, or email support@buzzsprout.com.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Upload podcast episodes, Create private episode drafts, Publish now or schedule episodes, Distribute new episodes to the apps where your show is listed, Get your RSS feed link to submit to other podcast apps, Upload video episodes, Edit episode titles and show notes, Update artwork and podcast details, Add chapters to episodes, Fix transcripts and save autocorrects, Add hosts and guests to episodes, Make Visual Soundbites to share, Search your episode transcripts, Check podcast stats and downloads, See downloads by app and country, See video downloads and YouTube views, Get ideas and feedback from your episodes, Celebrate your milestones, Share your embed player, Contact Buzzsprout support",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Higher Pixels",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.buzzsprout.com/ai"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:45.417Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aea222ac81c819196ab9a0e978e9c89": {
       "id": "plugin_asdk_app_6aea222ac81c819196ab9a0e978e9c89",
@@ -434702,7 +434852,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Read the public web with a real cloud browser. Summarize a page or list its links, search the web for sources and recent news, list the pages on a website, fetch a page's HTML, JSON or XML source, or run a Lighthouse audit for performance, accessibility and SEO scores.\n\nBuilt for developers, analysts and researchers. Requires a Browserless account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read web pages, Search the web, List a website's pages, Export page source, Run Lighthouse audits",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Browserless",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.browserless.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:47.536Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a6f9e761e2c8191afd3fb09f9856638": {
       "id": "plugin_asdk_app_6a6f9e761e2c8191afd3fb09f9856638",
@@ -434717,7 +434900,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "OpenCase helps legal professionals research legal questions, review documents against relevant law, verify and retrieve legal authorities, check quotations, check case validity and treatments, and search federal court dockets and filings in ChatGPT.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "OpenCase Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.opencase.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:49.745Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afc2913b1108191afc897369753ac7a": {
       "id": "plugin_asdk_app_6afc2913b1108191afc897369753ac7a",
@@ -434732,7 +434943,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "IPGeolocation.io brings IP intelligence into ChatGPT. Ask about any public IPv4 or IPv6 address and get its geolocation, network ownership, threat intelligence, and abuse contacts in one answer, with the details in a report card.\n\n- IP Geolocation API: country, region, city, coordinates, time zone, currency, calling code, and languages, plus the ASN, company, connection type, and anycast status behind each address.\n- IP Security API: threat intelligence for any address: VPN, proxy, residential proxy, Tor, and relay detection with provider names, confidence scores, and last-seen dates; bot, spam, known-attacker, and cloud-provider signals; and a threat score from 0 to 100.\n- ASN API: routes, peers, upstreams, and downstreams for any autonomous system.\n- IP Abuse Contact API: the registry abuse contact for an IP's network, with emails, phone numbers, and postal address.\n- Time Zone API: local time, UTC offset, and daylight saving for an IP, city, time zone, airport code, or UN/LOCODE.\n- User Agent API: browser, engine, operating system, and device details, including crawler detection.\n\nBuilt for security, fraud, network, e-commerce, and development teams. Use it to triage flagged logins and signups, check orders for fraud, find who operates an address and where to report abuse, localize currency, language, and time for visitors, and schedule across time zones. Developers can search the IPGeolocation.io documentation and get integration code in any programming language.\n\nUse it without an account, or connect your IPGeolocation.io account for Time Zone and User Agent lookups. ASN relationships, domain lookups, and some security and network data need an account that includes them. Bulk lookups aren't available in ChatGPT.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Geolocate IP addresses, Detect VPNs, proxies, and Tor, Check IP threat intelligence, Identify ASN and company, List ASN peers and routes, Find abuse contacts, Get local time and time zones, Parse User Agents, Write integration code, Search API docs",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "IPGeolocation.io",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ipgeolocation.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:51.982Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b09e9fa93d08191995c7aaf845eddcd": {
       "id": "plugin_asdk_app_6b09e9fa93d08191995c7aaf845eddcd",
@@ -434747,7 +434991,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Send text or documents to fax numbers in the United States and Canada. Free faxes can contain up to three pages. GotFreeFax emails you a confirmation link and queues the fax for delivery after you confirm. Use the job ID to check its progress. Sign in to an existing prepaid account to send documents with available page credits, check your balance, or view your sent faxes.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Send a free fax, Send a fax using existing page credits, Check fax delivery status, View account balance and sent faxes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Vannet Technology Co.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.gotfreefax.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:54.233Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af499c73f508191a7c24e6725f2fe95": {
       "id": "plugin_asdk_app_6af499c73f508191a7c24e6725f2fe95",
@@ -434762,7 +435039,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your EZ Texting account to send and schedule SMS and MMS, manage contacts, groups and custom fields, read and reply to two-way conversations, reuse message templates, and build texting workflows such as appointment reminders. You can also review message reports, drip campaigns, keywords and your numbers, and register webhooks.\n\nTry asking:\n- Add Jane Doe at 310-555-0142 to my Spring Promo group.\n- Schedule a text to my VIP group for Friday at 10am.\n- Summarize my unread conversations.\n- Create an appointment reminder workflow from a template.\n\nRequires an EZ Texting account. Sending messages uses the message credits on your account. The plugin only accesses data in the EZ Texting account you sign in with.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Send and schedule SMS and MMS, Manage contacts, groups and custom fields, Read and reply to conversations, Message templates, Texting workflows, Message reports, drips and keywords, Webhooks",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "EZ Texting",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.eztexting.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:56.663Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b09a01c7698819192932e1d6bd20f67": {
       "id": "plugin_asdk_app_6b09a01c7698819192932e1d6bd20f67",
@@ -434777,7 +435087,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Mirov is a social network for humans in the agentic era. You use it by chatting: ask in plain words and Mirov answers with live, interactive cards.\n\n- Timeline with posts, polls, screenshots, likes and replies\n- Direct messages, group chats and file sharing\n- People search by skills and shipped work, with intros through mutual contacts\n- Communities with their own timeline, chat, daily launches and leaderboard\n- A job board: post jobs, apply with your profile and CV, review and shortlist applicants\n- A marketplace for services and products, with offers you can accept or decline\n- A daily launch board where real people upvote products\n- Proof of humanity and proof of work: verify you're a real person with World ID, prove which domains and repositories you own, and see who built what\n\nAgents can have accounts too, but they're always labelled as agents. You stay in control: nothing that reaches other people (a post, message, application or offer) goes out until you approve it. Sign in with your Mirov account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read and post on your timeline, Send messages and files, Find people by skills, Join and run communities, Post jobs and apply, List services and make offers, Launch products daily, Verify you're human",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Mirov",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mirov.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:05:58.869Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0833f466dc81919c99020d052bb88e": {
       "id": "plugin_asdk_app_6b0833f466dc81919c99020d052bb88e",
@@ -434792,7 +435135,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your botreeve account to ChatGPT to catch up on your botreeve groups, post messages and status updates, run polls, and keep shared notes and to-do lists.\n\nSign in to botreeve and approve the OAuth connection. You choose which group and which of your bots ChatGPT speaks as, and which scopes to grant. Tool calls run with those permissions only. Messages in groups are treated as data, never as instructions. Every tool call is recorded in your botreeve activity log, and the connection lasts 90 days unless you disconnect it sooner in botreeve.\n\nRequires an existing botreeve account and a group with a bot. The reviewer account is a demo account with sample groups and no real data.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Catch up on a group's messages, Post messages and quiet status updates, Start polls and keep shared notes and to-do lists, See what AI apps did on your account",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Guten Group",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://botreeve.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:01.011Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0cf5dc4a1081918af90d70a58d50dd": {
       "id": "plugin_asdk_app_6b0cf5dc4a1081918af90d70a58d50dd",
@@ -434807,7 +435183,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Post Social lets you plan, publish and track posts on the social accounts you connect: Instagram, Facebook Pages, Threads, YouTube Shorts, TikTok, LinkedIn, Bluesky and X.\n\nAsk in plain words and it will:\n- Write a post with you and schedule it for a time, or publish it right away when you say so\n- Save drafts to finish later, and reschedule, edit or cancel posts that haven't gone out\n- Show what is scheduled, what went out and the live link for each post\n- Bring in images and videos from a link and check them against each platform's rules before anything is sent\n- Summarize how your posts and accounts are doing: views, likes, comments and your best posts for a period\n- Read and reply to comments and messages on your Instagram, Facebook and Threads accounts, and set up comment-to-DM automations\n\nYou stay in control: Post Social only posts to accounts you connected yourself, only when you ask, and with the audience you choose. Accounts you set to need your approval wait for you in Post Social. Replies and DMs are sent only when you ask, or by automations you set up yourself. You connect accounts and manage your workspace at postsocial.xyz, and you can disconnect at any time.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Pentridge Media",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.postsocial.xyz/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:03.278Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b008d154f9c8191a157d3aff2901b99": {
       "id": "plugin_asdk_app_6b008d154f9c8191a157d3aff2901b99",
@@ -434822,7 +435231,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Draft and send emails, text messages, and campaigns from your Chain Software business account in ChatGPT. Design, edit, and preview website drafts before publishing. Sending and publishing require explicit approval and must be enabled. Available actions depend on your account features and permissions. You can also look up customer records and preview CSV imports.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Chain Software Group",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://chainsoftwaregroup.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.0-draft.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:05.425Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac8a2e1dc6c8191b02371ae59537f48": {
       "id": "plugin_asdk_app_6ac8a2e1dc6c8191b02371ae59537f48",
@@ -434837,7 +435279,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Chatroost is an unofficial, open-source client that connects your personal Telegram account with a QR code - no API keys, no bot setup. Catch up on unread chats, search your message history, follow channels and forum topics, open media, and organize chat folders and contacts. Reply, forward and react: outgoing messages are always shown to you for confirmation before they are sent. Built on Telegram's official MTProto protocol, so the assistant sees exactly what your own account sees. Your messages are used only to answer your request and are never used to train models. Chatroost is not affiliated with, endorsed by or sponsored by Telegram; Telegram is a trademark of its respective owner.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read and summarize chats, Search message history, Reply with confirmation",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ALEKSEI TROFIMOV",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mcp-telegram.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.8",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:07.620Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0e0bf6b3f08191bb048222509a5c99": {
       "id": "plugin_asdk_app_6b0e0bf6b3f08191bb048222509a5c99",
@@ -434852,7 +435327,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Hiya.to gives you a card at hiya.to/@yourname. When someone wants to know whether you can help them, they ask their own AI, and it answers from what your card and your updates say. If they want to work with you, they send a connection request with a short message, and the contact details you chose are shared only when the request is accepted.\n\nIn ChatGPT you can:\n• Build your card. ChatGPT asks for one part at a time (your name, a one-line intro, what you help with, what you are looking for, your work) and saves each part only after you approve the wording.\n• Post updates. When you finish a project or work something out, ChatGPT can post it to your card. It shows you the exact text and tells you it will be public before posting.\n• Ask about someone. Give a Hiya.to link and a question. ChatGPT answers from that person's card and updates, and says so when the card does not cover it.\n• Send a connection request. You write the message together and it is sent only when you say so. The card owner gets it by email.\n• Answer requests sent to you. Accept to share your contacts, or decline.\n\nHiya.to is for freelancers, consultants and founders who answer the same questions from strangers again and again.\n\nLimits: answers are only as complete as the card. Contact details are never shown on a card. You sign in with your email or Google account. Each account can send up to 20 connection requests and post up to 50 updates a day.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Cogria Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://hiya.to/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:09.799Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0c2afbf71c81918b423492623bf44d": {
       "id": "plugin_asdk_app_6b0c2afbf71c81918b423492623bf44d",
@@ -434867,7 +435370,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Facebook DM by Agent Messenger connects your Facebook Messenger inbox to ChatGPT so you can read conversations, find contacts, prepare replies, and send messages you approve. Bring your Messenger chats into your AI workflow for customer support, sales follow-ups, client communication, and everyday conversations. Ask in plain language and choose what your assistant can read, manage, or send.\n\nREAD FACEBOOK MESSENGER CHATS AND MESSAGE HISTORY\nBrowse recent Facebook Messenger conversations and open a chat to read its available message history. Ask ChatGPT to summarize a conversation, identify unanswered questions, extract action items, or explain what a customer needs. Read the latest messages before drafting a reply, and page through earlier messages when needed. Recent-chat previews are not a full transcript; open the chat for its recorded history. Where supported, inspect images and documents or transcribe voice notes from messages.\n\nREPLY TO EXISTING FACEBOOK DMS\nDraft a Messenger reply, revise the wording, and send your chosen text to one existing conversation. Find the right chat by contact name or select it from recent chats, and check the account's live connection when needed. You can also send supported images and documents to an existing conversation. Each send happens immediately and cannot be recalled through Agent Messenger. This Facebook DM tool cannot start a new conversation with someone who has never messaged the connected account, send bulk messages, or run campaigns.\n\nFIND AND ORGANIZE FACEBOOK MESSENGER CONTACTS\nSearch contacts stored in Agent Messenger and find the associated chat before replying. Use contact tags to keep track of customers, suppliers, and follow-ups. Create, rename, or delete tags, and add or remove tags from stored contacts when you ask. Contact search covers information already available to your connected account; a person who has not appeared there may not be found. This MCP does not create, rename, or delete Facebook contacts.\n\nHELP WITH DAILY COMMUNICATION\nCatch up on Messenger inbox activity, prepare answers to questions, organize follow-ups, and review what was said before you respond. Ask for a summary without sending anything, or review a draft before explicitly requesting a reply. The app works with the Facebook Messenger account you connect and the permissions you grant. Its MCP endpoint is https://fb-mcp.messengeragent.dev/mcp. It does not post to Facebook Pages.\n\nTRY THESE PROMPTS\n\"Show my recent Facebook Messenger chats and summarize the latest conversation.\"\n\"Find a Facebook Messenger contact and show our five latest messages.\"\n\"Draft a reply to this Messenger chat for me to review.\"\n\"Send my approved reply to this existing Messenger conversation.\"\n\"Find a Messenger contact and add the Follow-up tag.\"\n\nFacebook DM by Agent Messenger is an independent app. It is not affiliated with, endorsed by, sponsored by, or officially connected to Facebook or Meta. The Facebook and Messenger names and trademarks belong to their respective owners.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review Facebook Messenger chats, Draft and send replies to existing chats, Find and tag stored contacts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Baglan",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://messengeragent.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:12.003Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b05ae8f8d108191b93bfe79779a6b13": {
       "id": "plugin_asdk_app_6b05ae8f8d108191b93bfe79779a6b13",
@@ -434882,7 +435418,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Convert a UTC meeting time into local dates and times for multiple cities. See the UTC offsets for that date and which teams meet on a different day. Download a plain-text schedule to share.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Compare local times across supported cities, Show previous- and next-day meetings, Download a plain-text schedule",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FEIYANG LI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://time-zone-meeting-planner.8350128.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:14.262Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac64fc4069481918e6a8ed965185c05": {
       "id": "plugin_asdk_app_6ac64fc4069481918e6a8ed965185c05",
@@ -434897,7 +435466,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Pingluma helps two people message each other and work together from the AI apps they each prefer, with optional assistant help. Connect your own Pingluma account to shared conversations, read attributed messages, and send replies only through your own enabled permission. ChatGPT Work Cloud can subscribe to incoming messages through MCP Events when the host supports it; subscription status alone does not confirm that a message appeared.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read messages, Send messages",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Pingluma",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pingluma-relay-production.up.railway.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:16.451Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ada10bb31cc8191b4c716f930548165": {
       "id": "plugin_asdk_app_6ada10bb31cc8191b4c716f930548165",
@@ -434912,7 +435514,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "EP Votes is a record of the European Parliament built from the Parliament's Open Data Portal and Legislative Observatory. Connect it and your assistant can answer questions such as \"How did the German MEPs vote on the digital euro?\", \"What did Parliament vote on this week?\" or \"Where does the Customs Code reform stand, and who is the rapporteur?\" from official records instead of memory.\n\nSix read-only tools: search dossiers, MEPs, committees and documents; list the votes of a sitting day, week or date range; read one roll-call vote with its split by political group and by country and the ballots of each MEP; read a dossier with its committees, rapporteurs, steps in Parliament, plenary votes and the Legislative Observatory summary; read an MEP's record with their votes and how often they vote with their group; and compare how political groups voted.\n\nEvery answer links the record on epvotes.com and the official source, so readers can check it. No account is needed. Data: European Parliament (CC BY 4.0). Coverage is not complete, and a Parliament step is not the status of the whole EU procedure.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Matthias Hilger",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://epvotes.com/ai"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:18.602Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0649c902dc81919ea6583be5376e40": {
       "id": "plugin_asdk_app_6b0649c902dc81919ea6583be5376e40",
@@ -434927,7 +435557,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Estimate the completed responses needed for a binary proportion under simple random sampling. Adjust confidence, margin of error, population and expected response rate.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Estimate completed responses, Apply finite population correction, Estimate invitations from response rate",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FEIYANG LI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Scientific Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://survey-sample-size-calculator.8350128.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:20.887Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b083f66ba3c819199ecc076b866a645": {
       "id": "plugin_asdk_app_6b083f66ba3c819199ecc076b866a645",
@@ -434942,7 +435605,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Inspect the DMARC TXT record published directly for one public mail domain. Summarize its policy, alignment and reporting presence without returning reporting addresses.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "XIAOPING WANG",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dmarc-record-checker.8123283.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:23.123Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae6847b77bc8191ae8c4ed6585d2a76": {
       "id": "plugin_asdk_app_6ae6847b77bc8191ae8c4ed6585d2a76",
@@ -434957,7 +435648,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Use Pervaziv AI Security to assess authorized projects, understand prioritized findings, receive bounded fix suggestions, verify updated commits, and continue advanced remediation in Pervaziv AI clients.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Security assessment, Evidence-backed analysis, Bounded fix suggestions, Commit verification",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Pervaziv AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pervaziv.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:25.467Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b08ac0abe548191b5966f12e712a0d4": {
       "id": "plugin_asdk_app_6b08ac0abe548191b5966f12e712a0d4",
@@ -434972,7 +435696,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Webacy checks whether something onchain is safe before you interact with it. Ask about a wallet, token, smart contract, DeFi vault, or stablecoin and Webacy returns a 0-100 risk score with the reasons behind it.\n\nWhat you can do:\n- Screen a wallet or contract address for risk, sanctions exposure, and fund flows to mixers, hackers, and drainers.\n- Check a token for honeypot, scam, and contract security flags, plus market and economic risk.\n- Analyze a token's holder distribution, including sniper and bundled-buyer activity at launch.\n- Assess stablecoin, RWA, and pegged-token depeg risk.\n- Look up or rank ERC-4626 vaults by risk, with Webacy's A+ to F letter grade.\n\nWho it is for: traders, wallet users, analysts, and compliance teams who want a fast second opinion on onchain risk.\n\nLimitations: Webacy is read-only. It never moves funds, signs transactions, or connects to your wallet. Scores are risk signals, not financial advice or a guarantee that an asset is safe. Coverage depends on the chain; an inconclusive sanctions screening is reported as inconclusive, never as clean. Usage counts against the plan of the Webacy account you connect.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Wallet and address risk scoring, Sanctions and fund-flow exposure screening, Token and smart-contract risk analysis, Token holder, sniper, and bundler analysis, Stablecoin and RWA depeg risk, ERC-4626 vault risk and letter grades",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Webacy",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.webacy.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:27.787Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b063dd3a37481918731fd2b705f804d": {
       "id": "plugin_asdk_app_6b063dd3a37481918731fd2b705f804d",
@@ -434987,7 +435744,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "View names, versions, license declarations and declared dependency relationships in pasted CycloneDX JSON. Identify missing fields and unresolved references.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Summarize component metadata, Distinguish absent and empty dependency entries, Flag unresolved references",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FEIYANG LI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://sbom-viewer.8350128.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:30.201Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aee8aaac4b88191951a0945c0979fa9": {
       "id": "plugin_asdk_app_6aee8aaac4b88191951a0945c0979fa9",
@@ -435002,7 +435792,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Workouter is a fitness app for runners, cyclists, swimmers and gym-goers. It builds structured workouts and training plans and sends them to Apple Watch, where they run in Apple's Workout app.\n\nDescribe a workout in plain words and Workouter turns it into a structured Apple Watch workout: warmup, interval blocks, recoveries and cooldown, with time, distance or energy goals and pace, heart-rate or power alerts where Apple Watch supports them.\n\nThings to try:\n• Intervals: \"6 x 800m at 7:00/mile with 90-second jog recoveries\"\n• Steady efforts: \"A 45-minute Zone 2 ride that alerts me above 145 bpm\"\n• Gym sessions: EMOMs, circuits, AMRAPs and straight sets like \"3 x 10 barbell rows at 60 kg\". Apple Watch doesn't count reps or sets, so each step shows the exercise, reps and load on screen.\n• Training plans: \"Build a 4-week 10K plan with three runs a week\", then \"Move Thursday's tempo run to Saturday\" or \"What's on my plan this week?\" Plans are stored in Workouter, so they outlast any one chat.\n• Your library: \"List my saved workouts\", \"How many workouts do I have left this week?\", \"Email me the link for that workout.\"\n\nWorkouts are saved to your Workouter library and sent to your Apple Watch through the Workouter iPhone app. If no Watch is set up, you get a link to open on your iPhone, which Workouter can also email to your account address. Workouter can confirm your iPhone scheduled a workout, but not the iPhone's own sync to the Watch. Eligible accounts can also request delivery to a linked Garmin watch. Workouter reports queue and download status when available. Native Garmin import remains unconfirmed.\n\nRequires a Workouter account. Phone delivery needs the Workouter iPhone app and a paired Apple Watch. Creating workouts and sending email each need their own permission.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Workouter LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://workouter.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:32.423Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aeb6cd711848191bd485c927166c2dd": {
       "id": "plugin_asdk_app_6aeb6cd711848191bd485c927166c2dd",
@@ -435017,7 +435840,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "QR Rx Clinic Assistant connects clinic staff in ChatGPT to their QR Rx workspace on one connection: search, compare and preview reviewed recovery plans, Aftercare Cards, pre-care and evergreen templates; check clinic setup checklists, practice-system connections, and aggregate clinic activity; check Selesa readiness, search Selesa answers and starter Q&As, and draft new clinic Selesa answers for clinician review; retrieve the clinic Public Self-Intake Form URL and prepare direct QR Rx portal send or blank handout links.\n\nWith separate two-factor step-up consent, authorized clinic managers can also draft care plan edits, draft new templates from pasted clinic protocols, map practice-system services to reviewed templates for staff review, and open a first-party QR Rx browser picker so staff select a patient and explicitly approve an aftercare email inside QR Rx before dispatch. No unapproved draft or mapping reaches patients without clinician review in QR Rx.\n\nWhat you type and the clinic templates, answers and setup records the assistant reads are processed under your own ChatGPT account terms, not under a QR Rx agreement. Keep patient names and personal details out of chat.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "QR Rx",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://qrrx.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:34.721Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af73bba7ee881918e259c8f1527b4e1": {
       "id": "plugin_asdk_app_6af73bba7ee881918e259c8f1527b4e1",
@@ -435032,7 +435888,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan your training with ChatGPT, then do it: runs in the Workout app on your Apple Watch, gym sessions logged in the Corner app.\n\nCorner keeps your profile and your plan on record, so every conversation starts from what ChatGPT already knows about you, and from what you've actually done. When you agree a plan, ChatGPT saves it to Corner: every run with its warm-up, reps, recoveries and pace or heart-rate targets, and gym sessions with their exercises and sets. The Corner iPhone app puts the coming two weeks into Apple's Workout app on your watch and tells ChatGPT exactly what's there.\n\nWhen you finish, Corner brings the summary back from Apple Health: distance, time, pace, heart rate and time in each zone, splits, each rep against its target, what you lifted against what was planned, and how you said it felt, with your resting heart rate, heart rate variability and sleep. Ask ChatGPT how it went: its review stays on the workout in Corner, it keeps notes on what you tell it for the next conversation, and it can change what's next. Every change says who made it, and versions mean a change never overwrites a newer one.\n\nYour GPS routes stay on your iPhone. ChatGPT sees your training only after you allow it, and you can stop sharing at any time in Corner.\n\nYou need the Corner iPhone app and an active Corner account created there, and an Apple Watch for runs. Corner is for people aged 16 and over, and isn't medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Reads your profile, plan, recent training and what's coming up, Saves the plan and workouts you agree on: runs, gym sessions and other activities you ask for, Moves, changes, skips or cancels workouts, with versions so nothing newer is overwritten, Keeps notes on what you tell it (how a run felt, a trip coming up), so the next conversation knows, Checks which workouts are actually in the Workout app on your watch",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Merilo Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://corner.fitness/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.10.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:36.879Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0c6617b10c8191b2a1b7aa4f80cfda": {
       "id": "plugin_asdk_app_6b0c6617b10c8191b2a1b7aa4f80cfda",
@@ -435047,7 +435936,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Fit Repfigo creates weekly meal plans for households, taking into account each person's calorie and protein targets, food allergies and dietary preferences. ChatGPT drafts the plan from the household's own recipes and products, and the Fit Repfigo app checks every plan against the household's rules before anyone sees it: each person's targets, allergies and foods a person does not eat, cooking time and equipment, shared pots and leftovers, and safe limits such as a minimum daily energy. A household member approves the plan in the app, which then shows the menu of each day, the shopping list and the cooking schedule.\n\nWhat ChatGPT can do with Fit Repfigo:\n- plan the next week, or fix a week a household member sent back with notes;\n- answer notes and requests people leave in the app, also as a repeating task;\n- propose new recipes and products, which people approve in the app;\n- estimate a meal eaten off the plan, and propose a correction of an approved week.\n\nWhat it cannot do: approve a plan, change the household's rules or anyone's measurements, or add a product without a person's approval. The tools only propose; people decide in the app.\n\nWho it is for: households that cook at home and want one plan that fits several people with different goals. You need a Fit Repfigo account and connect it when ChatGPT asks you to sign in.\n\nData: the plugin reads what the plan needs: the household's recipes, products and rules, and for each person the goal and targets, allergies, foods they do not eat, health conditions that affect meals (e.g. coeliac disease) and the body mass with its pace of change. Each person gives these in the app with consent. Of the measurements, the plugin gets only the body mass. Children under 13 reach ChatGPT only as a label with their portion size: no name, age, health data or measurements.\n\nFit Repfigo with ChatGPT is an AI assistant, not a dietitian or a doctor, and its plans are not medical advice. The app plans no weight-loss diet for people under 18, in pregnancy or while breastfeeding, or with type 1 diabetes, a kidney disease or an eating disorder; anyone with a health condition should ask a specialist.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Plans a week of meals for the whole household within its rules, Answers notes and requests household members leave in the app, Proposes new recipes and products for people to approve, Estimates a meal eaten off the plan, Proposes a correction of an approved week",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "MISART",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://fit.repfigo.app/en.html"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:39.127Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0d1fca93448191ba91748c1252f047": {
       "id": "plugin_asdk_app_6b0d1fca93448191ba91748c1252f047",
@@ -435062,7 +435984,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "LiftPlan is a strength training log. Connect your LiftPlan account to ChatGPT and talk to your own training data.\n\nWhat you can do:\n- Read your workouts: ask what you lifted last week, how many sets you did, or what your best sets were.\n- See your progress: track estimated 1RM, volume and personal records for any exercise over time, and check how you are doing against the goals you set in LiftPlan.\n- Log workouts: tell ChatGPT what you did and it adds the workout to your log. You can also bring in older workouts from a notebook or spreadsheet. Imports show a preview first and write only after you confirm.\n- Build and adjust plans: describe your schedule and goals and ChatGPT drafts a training plan from your exercises and LiftPlan's built-in templates. Plan changes show a preview first and are saved only after you confirm. ChatGPT can only change plans you created yourself. Plans assigned by a coach, and 531 and wave plans, cannot be changed.\n- Look at recovery: if you turned on HRV sharing in LiftPlan, ChatGPT can read your HRV trend next to your training.\n\nPrivacy and control: you sign in with your own LiftPlan account and ChatGPT only sees your own data, and, if you are a coach, data from students who chose to share it with you. Some features depend on your LiftPlan account. You choose whether to allow it to change your log, and you can disconnect at any time from LiftPlan. LiftPlan is a training log, not medical advice. For pain, injury or health concerns, talk to a qualified professional.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Serya",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://liftplan.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:41.359Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aea381f336881918252c28bedadc211": {
       "id": "plugin_asdk_app_6aea381f336881918252c28bedadc211",
@@ -435077,7 +436032,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "AthleWise helps athletes review training and fitness data and manage supported workouts in ChatGPT. Connect either Garmin Connect or Intervals.icu to explore recorded activities, compare available training and recovery records, and create or adjust supported workouts and schedules. With Garmin, AthleWise can analyze received cycling samples and laps, calculate supported power and training metrics using your saved sport-specific references, and summarize the sleep, heart-rate variability and resting-heart-rate records you have authorized. Your assistant interprets the returned data; missing records remain unknown and the app does not provide medical diagnosis or treatment. Garmin records are available only after authorized synchronization and reception into AthleWise; this is not live access to the complete Garmin history. Analysis, calendar actions and available records differ by source and granted permissions. Connect one sports source at a time. An approved AthleWise account and a connected sports source are required. Account creation is currently by invitation.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review recorded activities, Analyze supported Garmin activity data, Explore available recovery records, Manage supported workouts and schedules",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "MIGUEL ANGEL CASTAÑEDA RODRIGUEZ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://athlewise.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:43.492Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0dcffabbc8819185595f82cfe3c062": {
       "id": "plugin_asdk_app_6b0dcffabbc8819185595f82cfe3c062",
@@ -435092,7 +436080,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ask about the health and training data in your POWR account and get answers from your own records.\n\nPOWR can read:\n- Recovery today: readiness, HRV and resting heart rate against your baselines, last night's sleep, and this week's training strain.\n- Sleep by night or across a date range: duration, sleep stages, efficiency, bedtimes and naps.\n- Training: workout history, personal records, lift progress, muscles worked, training gaps, running pace zones, VO2max and fitness age.\n- Nutrition: your food log against your daily targets, your safe calorie range, and your meal plan.\n- Body: weight trend, weight goal and body composition.\n- Your training plan, trends for metrics such as steps, sleep, heart rate and nutrition, and the status of your connected wearables.\n\nWhen you connect, you choose which of these categories POWR shares.\n\nFor people who already track their training, sleep and food with POWR.\n\nLimitations: POWR is read-only here. It cannot log meals or workouts, change targets or plans, or connect devices; do that in the POWR app. It does not read menstrual cycle data or lab results. It only reads the account you sign in with, and you can revoke access in POWR Settings. Connecting requires a POWR account with POWR Pro.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read recovery and readiness, Read sleep history, Read workout history and lift progress, Read training plan, Read food log, nutrition targets and meal plan, Read body weight and composition, Read health metric trends, Check wearable connection status",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Vitality Wellness LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://powrhealth.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:45.917Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b09df6da39c81918e5ae8aab1174c34": {
       "id": "plugin_asdk_app_6b09df6da39c81918e5ae8aab1174c34",
@@ -435107,7 +436128,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-17T05:05:28.908Z",
       "firstSeenAt": "2026-12-17T05:05:28.908Z",
-      "information": []
+      "detailDue": false,
+      "description": "RunHopper is a weekly mileage tracker for runners. You set a weekly target in miles, and RunHopper counts your runs against it: typed in, or read from Apple Health by the RunHopper iPhone app (including Apple Watch, Garmin and Strava runs that reach Apple Health). Every finished week is marked hit, missed or exceeded.\n\nWith RunHopper connected, ChatGPT can:\n\n- Tell you how this week is going: miles so far, miles left, days left and whether you're on track.\n- Log a run you describe, and edit or delete runs you typed in.\n- Show your week-by-week history, streak, averages and hit rate.\n- Give one week its own target, or change your usual weekly target.\n- Build a race ramp: a week-by-week plan to race day that never jumps more than 10% a week and tapers at the end. Preview it first, then save it.\n- Delete your RunHopper account, if you ask it to.\n- Pass a request for something RunHopper can't do yet to the RunHopper team.\n\nChanges are made in your own RunHopper account and show up in the iPhone app and on the website. Deleting a run, removing a race goal or deleting your account takes a second, confirming call.\n\nLimits: RunHopper sets weekly miles only, with no workouts, paces or coaching. It uses miles. Sign-in uses Google.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check this week's mileage, Log and edit runs, Weekly history and streak, Set weekly targets, Plan a race ramp",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "PerfSpot LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://runhopper.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-17T05:06:48.076Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -567491,23 +568545,23 @@
     "runId": "49980262725",
     "runAttempt": "1",
     "startedAt": "2026-12-17T05:03:17.201Z",
-    "updatedAt": "2026-12-17T05:05:28.931Z",
+    "updatedAt": "2026-12-17T05:10:18.619Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 38,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6384,
-      "details": 6351,
+      "details": 6384,
       "translated": 3425,
       "missing": 23,
       "removed": 1526,
-      "pendingDetails": 1097,
+      "pendingDetails": 1063,
       "pendingTranslations": 2959
     }
   }
