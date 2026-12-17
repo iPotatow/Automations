@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-16T15:04:14.556Z",
-  "total": 6365,
-  "details": 6365,
-  "translated": 3435,
-  "missing": 27,
-  "removed": 1512,
-  "pendingDetails": 1048,
-  "pendingTranslations": 2930,
+  "generatedAt": "2026-12-17T05:05:29.581Z",
+  "total": 6384,
+  "details": 6351,
+  "translated": 3425,
+  "missing": 23,
+  "removed": 1526,
+  "pendingDetails": 1097,
+  "pendingTranslations": 2959,
   "lastRun": {
-    "runId": "49826464805",
+    "runId": "49980262725",
     "runAttempt": "1",
-    "startedAt": "2026-12-16T15:01:07.150Z",
-    "updatedAt": "2026-12-16T15:04:08.027Z",
-    "mode": "translate",
+    "startedAt": "2026-12-17T05:03:17.201Z",
+    "updatedAt": "2026-12-17T05:05:28.931Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
     "blocked": false,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 0,
     "stats": {
-      "total": 6365,
-      "details": 6365,
-      "translated": 3435,
-      "missing": 27,
-      "removed": 1512,
-      "pendingDetails": 1048,
-      "pendingTranslations": 2930
+      "total": 6384,
+      "details": 6351,
+      "translated": 3425,
+      "missing": 23,
+      "removed": 1526,
+      "pendingDetails": 1097,
+      "pendingTranslations": 2959
     }
   },
   "lastScan": {
-    "id": "49784349523",
-    "at": "2026-12-16T11:23:00.671Z",
+    "id": "49980262725",
+    "at": "2026-12-17T05:05:28.908Z",
     "complete": true,
-    "seen": 6338,
-    "previous": 6352,
+    "seen": 6361,
+    "previous": 6365,
     "categories": [
       {
         "category": "featured",
@@ -55,22 +55,22 @@
       },
       {
         "category": "productivity",
-        "count": 577,
-        "status": "stable-observed"
-      },
-      {
-        "category": "creativity",
         "count": 576,
         "status": "stable-observed"
       },
       {
+        "category": "creativity",
+        "count": 578,
+        "status": "stable-observed"
+      },
+      {
         "category": "developer-tools",
-        "count": 455,
+        "count": 454,
         "status": "stable-observed"
       },
       {
         "category": "business-and-operations",
-        "count": 651,
+        "count": 650,
         "status": "stable-observed"
       },
       {
@@ -80,22 +80,22 @@
       },
       {
         "category": "communication",
-        "count": 351,
+        "count": 362,
         "status": "stable-observed"
       },
       {
         "category": "education-and-research",
-        "count": 517,
+        "count": 519,
         "status": "stable-observed"
       },
       {
         "category": "scientific-research",
-        "count": 94,
+        "count": 95,
         "status": "stable-observed"
       },
       {
         "category": "security",
-        "count": 196,
+        "count": 200,
         "status": "stable-observed"
       },
       {
@@ -105,12 +105,12 @@
       },
       {
         "category": "healthcare",
-        "count": 395,
+        "count": 403,
         "status": "stable-observed"
       },
       {
         "category": "travel",
-        "count": 634,
+        "count": 635,
         "status": "stable-observed"
       },
       {
