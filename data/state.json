@@ -230036,10 +230036,10 @@
         "reviewedAt": "2026-12-17T17:30:35.544Z",
         "translatedAt": "2026-12-17T17:30:35.544Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-12-17T11:23:41.099Z",
+      "detailFailures": 19,
+      "detailNextAttemptAt": "2026-12-19T04:34:11.362Z",
       "detailError": {
-        "at": "2026-12-16T11:23:41.099Z",
+        "at": "2026-12-18T04:34:11.362Z",
         "message": "Redirected to another plugin; keeping previous record"
       }
     },
@@ -230095,10 +230095,10 @@
         "reviewedAt": "2026-12-17T17:30:35.557Z",
         "translatedAt": "2026-12-17T17:30:35.557Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-12-17T11:24:18.531Z",
+      "detailFailures": 19,
+      "detailNextAttemptAt": "2026-12-19T04:34:48.870Z",
       "detailError": {
-        "at": "2026-12-16T11:24:18.531Z",
+        "at": "2026-12-18T04:34:48.870Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230159,10 +230159,10 @@
         "reviewedAt": "2026-12-17T17:30:35.557Z",
         "translatedAt": "2026-12-17T17:30:35.557Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-12-17T11:25:26.033Z",
+      "detailFailures": 19,
+      "detailNextAttemptAt": "2026-12-19T04:35:56.452Z",
       "detailError": {
-        "at": "2026-12-16T11:25:26.033Z",
+        "at": "2026-12-18T04:35:56.452Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230283,10 +230283,10 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 18,
-      "detailNextAttemptAt": "2026-12-17T11:26:33.530Z",
+      "detailFailures": 19,
+      "detailNextAttemptAt": "2026-12-19T04:37:04.040Z",
       "detailError": {
-        "at": "2026-12-16T11:26:33.530Z",
+        "at": "2026-12-18T04:37:04.040Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
@@ -369987,15 +369987,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-11-05T05:45:02.952Z",
-      "detailDue": true,
-      "detailFailures": 2,
-      "detailNextAttemptAt": "2026-11-06T07:56:49.201Z",
-      "detailError": {
-        "at": "2026-11-06T05:56:49.201Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-11-07T05:11:16.254Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Webuy Travel Pte. Ltd.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.wetrip.global/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-11-07T05:11:16.254Z",
+      "description": "Browse WeTrip's multi-day China itineraries — from Beijing, Xi'an and Shanghai to Chengdu's pandas, Zhangjiajie and Tibet. See day-by-day routes and highlights, then ask WeTrip's China travel consultants for a tailor-made proposal.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:32:59.883Z"
     },
     "plugin_asdk_app_6ae9bc2b890081919f04fab46b308d28": {
       "id": "plugin_asdk_app_6ae9bc2b890081919f04fab46b308d28",
@@ -397474,15 +397500,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-11-25T07:37:34.917Z",
-      "detailDue": true,
-      "detailFailures": 9,
-      "detailNextAttemptAt": "2026-12-05T02:41:03.231Z",
-      "detailError": {
-        "at": "2026-12-04T02:41:03.231Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-05T06:43:11.638Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create style directions, palettes and fonts, Design page layouts and wireframes, Design homepages and landing pages, Review designs with scored fixes, Make designs accessible and responsive, Build small design systems in CSS, Turn designs into HTML and CSS, Open your design brief in a website builder",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.5",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-05T06:43:11.638Z",
+      "description": "Website Design helps you design and redesign websites by chat, from style and layout to design-ready code and reviews, and when you want your site built, it prepares a personalized build link after 5 quick questions.\n\nWhat you can do:\n- Find your style: 2 to 3 design directions with mood, color palettes with hex codes and checked contrast, and font pairings.\n- Lay out every page: section-by-section wireframes for home, about, services, pricing, contact, blog and landing pages.\n- Design key pages: homepages, landing pages and portfolio sites, with the copy that goes in the design.\n- Review a design: paste a page's HTML or text to get scores for content, conversion, accessibility, mobile and SEO basics, with a prioritized list of fixes.\n- Redesign an existing page: what to keep, what to change and a before and after of the hero section.\n- Design for everyone and every screen: accessibility fixes based on WCAG and mobile-first responsive layouts.\n- Build a small design system: color and type tokens, spacing and components as CSS variables.\n- See it as code: design-ready single-file HTML and CSS pages.\n- Get a build link: answer 5 quick questions and get a personalized link that opens an online website builder with your design brief already filled in.\n\nWho it is for: business owners, designers, freelancers, creators and marketers who want a website that looks great and works.\n\nHow the tools work: the page checker analyzes only the HTML or text you share in the conversation. It never opens web addresses, and the pages and briefs you send are not stored. The build link opens an online website builder with your brief and includes the plugin creator's affiliate code. Website Design is an independent plugin by AI Research Plus.\n\nLimitations: Website Design writes design directions, layouts, copy and code in the conversation. It does not host or publish websites, create image files or connect to your website's dashboard. Details it cannot know about your business are marked for you to confirm or fill in.\n\nThe reply with the build link ends with a one-line sponsor disclosure.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:02.270Z"
     },
     "plugin_asdk_app_6ae88058c21c81918ecc0aa669f9e97c": {
       "id": "plugin_asdk_app_6ae88058c21c81918ecc0aa669f9e97c",
@@ -436199,7 +436251,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Titan Email helps small business owners manage email, calendars, and tasks in ChatGPT. Summarize unread mail; search past conversations by sender, subject, keyword, or date; prepare replies and send email; inspect sent threads for unanswered messages; check attendee availability and create calendar invitations; create and complete tasks; and organize messages and threads with labels.\n\nRequires an existing Titan account on a plan that includes Titan MCP. Eligibility varies by provider. This connection supports accounts served by api.titan.email. EU-hosted accounts requiring api-euc1.titan.email are not supported by this connection. Drafts can be composed in chat, but cannot be saved to the Titan mailbox through the currently listed tools. Unanswered-email results depend on the messages and threads available to the connected account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search email, Read email, Send email and replies, Manage calendar events, Manage tasks, Manage labels",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Titan Email",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://titan.email/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:04.475Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac78975e8f88191a560eae2595e3634": {
       "id": "plugin_asdk_app_6ac78975e8f88191a560eae2595e3634",
@@ -436214,7 +436299,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Use electricity when it is cheap – and get more out of your devices.\n\nclever-PV connects your home energy management with ChatGPT. Ask about your consumption, compare energy data and change settings right in the conversation. With or without a solar system, clever-PV helps you use electricity more efficiently and lower your energy costs.\n\nOne platform for your devices\nclever-PV supports more than 800 devices from over 100 manufacturers. Connect compatible PV systems, battery storage, wallboxes, electric cars, heat pumps and other appliances in one energy management system – cloud-based and without additional hardware.\n\nOptimise automatically for sunshine and electricity prices\nUse your own solar power with PV surplus control and shift suitable consumption to cheap periods of your dynamic electricity tariff. PV and energy forecasts let clever-PV take expected production and consumption into account.\n\nUnderstand your energy and adjust settings\nWith the plugin you can check devices and their current state, analyse energy data, and look up electricity prices, tariffs and forecasts. Visual views bring your devices and energy data straight into the chat. On your explicit request, you can change supported device functions and optimisation settings.\n\nFor example, try:\n• \"How has my electricity consumption changed compared with last month?\"\n• \"What is currently preventing my battery from charging?\"\n• \"When will grid electricity be particularly cheap for me tomorrow?\"\n\nclever-PV keeps optimising automatically outside the chat as well.\n\nA clever-PV app account is required. Available functions depend on your devices; the plugin can query and adjust a subset of them.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "clever-PV",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.clever-pv.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:06.687Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0ef8baae708191a4fb5570f3a3717d": {
       "id": "plugin_asdk_app_6b0ef8baae708191a4fb5570f3a3717d",
@@ -436229,7 +436347,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Faceless Video by Genlira turns a topic into a finished narrated video with nobody on camera: explainers, history, kids videos, fairy tales and myths, and sung kids songs, for YouTube, Shorts, TikTok and Reels.\n\nHow it works:\n1. Tell ChatGPT the topic, or ask for ideas. Say how long the video should be (30 seconds or more), widescreen 16:9 or vertical 9:16, and whether you want captions and a thumbnail.\n2. Pick one of 22 illustrated styles, such as Whiteboard Doodle, Stickman Cartoon, Watercolor Chronicle, Paper Collage or Claymotion, from picture and clip previews in the chat. Pick a narrator by listening to samples, or let ChatGPT choose both.\n3. Faceless Video writes the script, makes the scenes as animated clips or still pictures, records the English narration, adds music where it fits, checks every part and gives you a link to the finished MP4.\n\nAt the end you get a short block to paste into a new chat, so the next video keeps the same style, characters and narrator.\n\nRequires a Genlira AI account. Videos are paid from the balance on that account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Make a finished narrated video, Pick a style from pictures and clips, Pick a narrator by listening, Add captions and a thumbnail",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Jiakang Yin",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://genlira.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:08.913Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0f3c2fb7e08191b67f3d440ef4b04c": {
       "id": "plugin_asdk_app_6b0f3c2fb7e08191b67f3d440ef4b04c",
@@ -436244,7 +436395,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "AI-Powered website generator and business assistant. Create professional websites with AI and get practical business guidance.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "AIEveryDay.net",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://aieveryday.net/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:11.350Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af209fd8b7c819196aa6a6c84df776e": {
       "id": "plugin_asdk_app_6af209fd8b7c819196aa6a6c84df776e",
@@ -436259,7 +436438,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Sekai is a platform where anyone creates and plays AI-made games. The Sekai plugin lets your coding agent ship a game to sekai.ai without leaving the conversation.\n\nWhat it does:\n- Searches Sekai's asset library (images, music, sound effects, 3D models, fonts) and returns CDN URLs you can reference directly in your game.\n- Uploads a single-file HTML game as a private draft on your Sekai account, with a short creation summary (what you asked to build and the main steps) that the assistant writes for that project only. It does not collect conversation history.\n- Runs Sekai's static checks on the upload and reports what to fix.\n- Publishes the draft to sekai.ai after Sekai's safety validation, and reports status until it is live.\n- Returns the step-by-step workflows Sekai's own game agent follows, so your agent builds to the same rules.\n\nTypical flow: describe a game idea, let the agent build it as one HTML file, call Sekai to search assets, upload, fix any check findings, then publish. Your game gets a sekai.ai/play link you can share.\n\nRequires a Sekai account. Sign in with OAuth when prompted. Reading tools (whoami, search, guide, status) never change your account; upload and publish tools create drafts and publish games on your account only.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Sekai",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://sekai.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:13.485Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6addaea68388819195f6ed7ab4894094": {
       "id": "plugin_asdk_app_6addaea68388819195f6ed7ab4894094",
@@ -436274,7 +436486,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Lawgical gives ChatGPT the actual text of Vietnamese law. Search more than 150,000 legal documents: Luật, Nghị định, Thông tư, Nghị quyết and provincial regulations — sourced from official government publications; read a document's outline (Chương / Mục / Điều); pull the full text of a specific instrument by its reference number (số ký hiệu) or title; and browse which Luật are currently in force.\n\nAnswers are grounded in the stored statutory text, so ChatGPT can quote the exact Điều and Khoản and cite the document it came from instead of paraphrasing from memory. Ask in Vietnamese or English; legal terms stay in Vietnamese.\n\nBuilt for founders checking a compliance question, in-house teams researching a regulation, and individuals verifying their rights.\n\nLawgical is a research tool, not legal advice. Always confirm a cited provision against the official text before acting on it. It covers Vietnamese law only and holds no foreign statutes.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "VƯƠNG MINH NGUYEN",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://lawgical.vn/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:15.667Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb": {
       "id": "plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb",
@@ -436289,7 +436529,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Square brings your business information into ChatGPT so you can see what's happening and get answers as questions come up. Get the details you need to plan ahead, help a customer, or understand how the day went.\n\nStart with \"Who's booked for tomorrow?\" or \"Which invoices are still unpaid?\" Follow up in your own words to get more specific or take a closer look. When you want to make a change, request it in the same conversation and review the details before confirming. Access depends on the permissions you grant and the Square features available to your account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up bookings, orders, invoices, customers and catalog items, Check stock counts and why an item shows as sold out, Review team members, jobs, shifts and timecards, Make changes you review and confirm, such as updating a customer",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Block, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://squareup.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.7.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:17.997Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac38147b35c8191a8b7e35fac2e6670": {
       "id": "plugin_asdk_app_6ac38147b35c8191a8b7e35fac2e6670",
@@ -436304,7 +436577,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "BuzzSearch is a customer research tool for marketing teams, copywriters, and product teams. Search comments on Reddit, TikTok, YouTube, and Facebook to understand buyer pain points, objections, and desired outcomes. Retrieve verbatim customer quotes with source links, inspect the underlying comments, and use that evidence to draft ad hooks and campaign messaging. You can also find and reuse saved research from your connected BuzzSearch account. A BuzzSearch account is required. Results depend on source availability and coverage; individual comments do not establish how common an opinion is across a market.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search social comments, Read customer quotes, Inspect saved research, Generate ad hooks",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "BuzzSearch",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://buzzsearch.ai/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.8",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:20.349Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aec8588ee60819185808198512d9ce5": {
       "id": "plugin_asdk_app_6aec8588ee60819185808198512d9ce5",
@@ -436319,7 +436625,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "OpenApps connects ChatGPT to live charts of the AI app stores: what ranks, launches and gets featured in the ChatGPT, Claude, Cursor, Grok Bot, Perplexity and Muse stores, and which tools their apps' MCP servers expose. Works without signing in.\n\nCommon uses:\n- the top apps in a ChatGPT category, in the United States or another of 48 countries, with each app's rank change\n- research an app idea before you build it: who already does it, how they rank, how they word their listings\n- track your own app after launch: its rank in every store, featuring and listing changes\n- which apps launched in a store this week\n- what changed in a store: chart moves, featuring, new listings, listing edits and removals\n- one app's listings across stores, its place in every chart and its MCP tools\n- an MCP server's tools at a past date, and what was added, removed or changed\n\nAnswers use OpenApps data and give the date it refers to. Each row links to its page on theopenapps.com. A chart position is a store rank, not a download count: OpenApps doesn't estimate installs, users or revenue.\n\nWho it's for: builders and studios shipping apps into AI assistants, growth teams tracking their placement, developers studying MCP tool design, and analysts who need dated numbers on AI app stores.\n\nWorks without signing in: United States charts, the top 200 rows of each list, 30 days of launches, and 7 days of rank, change and featuring history. Signing in to an existing OpenApps account opens the other countries and the history that account includes.\n\nLimits:\n- Read-only, except one tool that sends the OpenApps team a feedback report when you ask for it.\n- ChatGPT charts are per country (48 countries); each other store has one catalog.\n- It covers the stores inside AI assistants, not phone app stores.\n\nGuides, docs and every chart: theopenapps.com",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write, Top charts in 48 countries with each app's rank change, New launches per store, by launch date, Store changes: chart moves, featuring, new and removed listings, Featuring history on store home pages, One app's listings and ranks across six AI app stores, MCP server tools and how they changed, Research an app idea before you build it, Track your own app's ranks after launch, Works without signing in",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "The Open Apps, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://theopenapps.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:22.476Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a99713f65648191ad45fdd90f2851ca": {
       "id": "plugin_asdk_app_6a99713f65648191ad45fdd90f2851ca",
@@ -436334,7 +436673,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Encontre as melhores ofertas de planos, apps e celulares. Descubra o que combina com você e converse diretamente com a Vivo.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Telefonica",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.vivo.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:24.722Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b20f4408c7c819195202ae0c91367ff": {
       "id": "plugin_asdk_app_6b20f4408c7c819195202ae0c91367ff",
@@ -436349,7 +436716,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Read and send messages through your connected Photon account. View recent Inbox messages, open existing conversations, identify participants, and send replies through messaging channels configured in your Photon projects.\n\nFor teams and developers using Photon to manage messaging, the plugin also helps find projects, inspect existing messaging lines, and review messaging activity. Available channels include iMessage, SMS, WhatsApp, WhatsApp Business, email, and Telegram; supported actions depend on each channel's configuration.\n\nSign in to Photon with OAuth and select the organization to authorize. Access follows your Photon permissions. Sending requires an existing configured channel and an eligible recipient. You choose the destination and message content.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read messaging projects, Read messages, Query messaging activity, Create projects, Send messages",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Photon",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://photon.codes/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.9",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:26.892Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6adb91dd95d0819199cc8f4912174d6e": {
       "id": "plugin_asdk_app_6adb91dd95d0819199cc8f4912174d6e",
@@ -436364,7 +436764,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "blü is a business messaging platform: a shared inbox for customer chats, AI agents that answer customers, and message campaigns. Developed and maintained by blü. Works with your existing blü account.\n\nInbox: read the chats on your connected numbers, mark them read, pause the AI agent on a chat, and send a message or an approved template.\nAI agents: review an agent's instructions and FAQs, and update its settings.\nCampaigns: see sent, delivered, read and failed totals, failure reasons and message costs, and draft, start or cancel campaigns.\n\nWhen connecting, you choose which permissions to grant; operators reach only their assigned numbers. The app asks for your confirmation before it sends a message, starts a campaign or changes an AI agent.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "blü",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://blu.direct/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:29.010Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21303ec7348191928650d28ddcc5d4": {
       "id": "plugin_asdk_app_6b21303ec7348191928650d28ddcc5d4",
@@ -436379,7 +436812,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect ChatGPT to your Pumble workspace to find people and channels, read channel conversations and threads, search messages, send and edit messages, reply in threads, react to messages, create channels, add members to channels, schedule and manage scheduled messages, retrieve files, and create Pumble call links. Actions that send, edit, schedule, or delete content require clear user intent. Availability depends on the permissions granted to the connected Pumble account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "CAKE.com",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pumble.com/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:31.220Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b09c21c66908191b8aef7e5ded1a8e7": {
       "id": "plugin_asdk_app_6b09c21c66908191b8aef7e5ded1a8e7",
@@ -436394,7 +436860,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Knudge is the top-rated platform for advice engagement. It helps professionals manage client action items with automated follow-up, a shared to-do list, and messaging tied to each task.\n\nA knudge is a record of a task or event with an associated history and message thread. Knudges have senders (service providers, like financial advisors) and recipients (most often, clients of the sender). Actionable knudges can be marked complete and send reminders by email, text, or push notification. Informational knudges document work done on a client's behalf without requiring client action.\n\nClients do not need to register to receive reminders. Those who do can set preferences for when and how they receive communications and see a shared list of assigned tasks.\n\nThis plugin connects ChatGPT to your Knudge organization through OAuth and the Knudge Public API (Model Context Protocol, version 2026-07-28). You control what the connection may do when authorizing it: create, edit, or delete contacts; manage webhooks; and whether knudges it creates post immediately, wait before sending, or stay drafts until you send them.\n\nKnudge only exposes data your connected account is allowed to access. It does not provide investment advice and cannot bypass your organization's authorization or scope settings.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List and search knudges, contacts, and templates, Create and update client action items, Draft or schedule knudge delivery per your OAuth scopes, Read organization data authorized to your account",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Knudge",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.knudge.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:33.399Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b098b7853ec8191a802b12f52f96aff": {
       "id": "plugin_asdk_app_6b098b7853ec8191a802b12f52f96aff",
@@ -436409,7 +436908,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your Taalk account to find past calls, search available transcripts, summarize conversations, identify decisions and action items, and catch up on text chats. Find people by name or username to locate shared conversations. Access is read-only and limited to conversations you participate in. Transcripts are available only for calls that were transcribed. Draft replies appear in chat; the plugin cannot send messages, place calls, schedule calls, or edit Taalk data.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search calls, Read transcripts, Read chats",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Asynchronous Global AB",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.taalk.app/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:35.590Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21aa776f1481919759969fc13f0301": {
       "id": "plugin_asdk_app_6b21aa776f1481919759969fc13f0301",
@@ -436424,7 +436956,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Give ChatGPT access to your Beside business lines: calls with summaries and full transcripts, text conversations with their photos and files, your contacts and what the AI receptionist knows about each caller.\n\nAsk ChatGPT to catch you up on missed calls, prepare a callback, pull the details of a quote out of a long text thread, or check what callers hear after hours. ChatGPT can also search Beside's help center to explain how a feature works.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read calls, their summaries and transcripts, Read text conversations, photos and files, Read phone number and AI receptionist settings, Search Beside's help center",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Beside",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://beside.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:37.863Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b10486cddb481919f0ea7c9d82b5b6d": {
       "id": "plugin_asdk_app_6b10486cddb481919f0ea7c9d82b5b6d",
@@ -436439,7 +437004,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Your next customer could already be in your DMs. Winly helps you find the conversation, follow up, and move it toward a sale.\n\nBuilt for creators, coaches, and sales teams, Winly connects your Instagram and Facebook inbox and sales pipeline to ChatGPT. Get answers from your actual conversations and take action in the same chat.\n\nAsk:\n\n- “Which leads asked about pricing but haven’t heard back?”\n- “Who went quiet this week? Draft a follow-up for each.”\n- “Where are we losing people in our pipeline?”\n\nRead the conversation, review the suggested reply, and ask ChatGPT to send it. Update existing tags and pipeline stages, assign leads to teammates, and keep your notes current. You can also reply to comments and create workflows for comments or incoming DMs, with activation approved by you.\n\nSee how quickly your team responds, compare messaging activity, and find conversations that need attention. Give your team a clear next step for each lead.\n\nRequires a Winly account with Instagram or Facebook connected. Access stays within the workspace you authorize. Available actions follow your permissions and each platform’s messaging rules.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Winly",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://getwinly.ai/mcp/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:40.087Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af0a6f64a448191beb9b8e680562102": {
       "id": "plugin_asdk_app_6af0a6f64a448191beb9b8e680562102",
@@ -436454,7 +437047,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Research & Citations Bibliora looks papers up in public scholarly databases instead of answering from memory: OpenAlex (about 250 million works), Crossref, PubMed, arXiv and Open Library.\n\nWhat it can do:\n- Search papers: find journal articles, reviews, books, chapters, conference papers, preprints and theses by topic or keywords, filter by year, type and open access, and sort by relevance, most cited or newest.\n- Paper details: look up a work by DOI, PMID, PMCID, arXiv ID, ISBN or title for its authors, venue, volume, pages, abstract, citation count and open-access PDF.\n- Related work: the papers that cite a work, the papers it cites, and similar papers, for literature reviews and the newest follow-up research.\n- Researcher profiles: affiliation, ORCID, number of works, citations, h-index and most cited papers.\n- Citations: reference lists with matching in-text citations in APA 7, MLA 9, Chicago author-date, Harvard, IEEE, Vancouver and AMA, from identifiers (the details are fetched automatically) or from works you describe, including books, chapters, reports, theses and web pages.\n- Reference checking: finds the real record for each reference in a list and flags references that cannot be found (possibly made up), DOIs that do not exist or point to a different work, and wrong years or authors, with a corrected citation.\n- Export: BibTeX, RIS or CSL-JSON files for Zotero, Mendeley, EndNote and LaTeX.\n\nFormatted lists open on a page where you can copy them with their formatting into Word or Google Docs, or download them.\n\nPrivacy: search words and identifiers are sent to the public scholarly services listed above to find the records, and nothing is stored on our server. Formatted lists travel inside the page address after the # sign, so only your browser reads them.\n\nLimits: metadata and abstracts come from publishers and can be incomplete; full texts are not read. Check the final list against your instructor's or journal's requirements.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search scholarly papers by topic, year, type and open access, Look up papers by DOI, PMID, arXiv ID, ISBN or title, Find papers that cite a work, its references and similar papers, Show researcher profiles with h-index and most cited papers, Format citations in APA, MLA, Chicago, Harvard, IEEE, Vancouver and AMA, Create in-text citations that match the reference list, Check reference lists for made-up, wrong or incomplete citations, Export BibTeX, RIS and CSL-JSON for Zotero, Mendeley and EndNote",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:42.224Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0ec511a78881919b4b119d23a638a5": {
       "id": "plugin_asdk_app_6b0ec511a78881919b4b119d23a638a5",
@@ -436469,7 +437095,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "disclosedby is a public record of who processes whose data, built from the subprocessor lists software companies publish under GDPR art. 28. Which of your vendors list OpenAI, or a subprocessor in the US? And since when? Every row is quoted from a company's own page, with the day the page was checked. A change is what the page said on one date against what it said on another, never a guess about when a company was added.\n\nFive tools need no account:\n- list: what one company's published subprocessor list says, row by row.\n- named_by: which companies name one subprocessor on their lists, with the name each prints and since when.\n- changes: the dated changes to one company's list, each between two versions held of that list.\n- resolve: which company a name printed on a list refers to, by exact match against a hand-checked table of names, never a guess.\n- check: given the companies you buy from, which of their lists name one company, or a company headquartered in a given country.\n\nThe other three tools, as_of, in_chain and changes_across, return records only when called with a key, which this plugin does not send; here they say what they add and return no records.\n\nAnswers say what the record does not hold as well as what it does: a company with no list on record, or a name with no page here, is stated as such. The record holds the lists it has checked, not every company's, so an empty answer is not evidence that a company names no subprocessors. \"First seen\" is the earliest version this record holds, not the day a subprocessor was added. The record holds companies, never people. It may be read, cited and linked, and may not be compiled into a lead list or a sales tool.\n\nEvery tool reads and none writes. The server counts, by day, the name a client's software gives itself, which tools it called and whether with a key; never what was asked, the caller's address or a key. What is passed to check is used to answer and not kept. The hosting provider keeps request logs (address, browser, page and time) for 30 days to run and secure the service.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read one company's GDPR subprocessor list, row by row, with the day it was checked, Find which companies name one subprocessor on their lists, and since when, Read the dated changes to one company's subprocessor list, Check which of your vendors' lists name one company, or a company headquartered in a given country, Match a name printed on a list to the company it refers to, exact match only",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Pivotalpoint OÜ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://disclosedby.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:44.490Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0d56471b1081919bdd6179ebac68a8": {
       "id": "plugin_asdk_app_6b0d56471b1081919bdd6179ebac68a8",
@@ -436484,7 +437143,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Before paying at an online shop you don't know, ask who runs it. Fidem looks the shop's domain up in public sources and returns dated facts, each with its source.\n\nWhat you get:\n- which company the website says it is, and whether that company is in the official register (EU VIES for VAT numbers, UK Companies House)\n- whether the shop has proved to Fidem that it controls the domain and represents that company, with a signature anyone can check\n- when the domain was registered and the first archived copy of the site\n- the TLS certificate, and the organisation it names when there is one\n- the return window the shop states, quoted from its own pages\n- whether the domain is on an open list of active phishing sites\n\nFidem gives no scores, reviews or buying advice, and says nothing about product quality or delivery. A shop it cannot verify is reported as not verified, never as fraudulent. Most shops have no verification yet, so the facts are what matter.\n\nNo account or sign-in is needed. One read-only tool, check_shop, answers from fidemcheck.com.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Find which registered company runs an online shop, Check a shop's company against EU and UK registers, Flag domains on open phishing lists, Show domain age and the shop's stated return window",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Fidem",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://fidemcheck.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:46.625Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ada3f4fa21c8191805d8c0f3d55bedf": {
       "id": "plugin_asdk_app_6ada3f4fa21c8191805d8c0f3d55bedf",
@@ -436499,7 +437191,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ask nextcard which statement credits expire soon, how your cards earn rewards, and what your points are worth. Look up card-linked offers and search restaurant and hotel maps by location, rewards program, and other supported filters.\n\nYou can also update card details and credit usage in your nextcard wallet. These updates change your tracking records only. Hotel results show cached nightly prices, not booking quotes. An existing nextcard account is required. Available search filters depend on your account access.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Affil.ai",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.nextcard.com/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:48.730Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afd4d3a82288191a122fbff407d8724": {
       "id": "plugin_asdk_app_6afd4d3a82288191a122fbff407d8724",
@@ -436514,7 +437239,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "CalcEat is a calorie and nutrition tracker. In ChatGPT it does two things.\n\nLook up nutrition. Describe a meal in your own words, in any of 17 languages, and CalcEat shows a card with each food, its portion, its calories, and the meal's protein, carbs and fat. The numbers come from CalcEat's food catalog, where many common foods are verified against USDA FoodData Central and similar references; verified foods carry a green shield.\n\nKeep your diary. Connect your CalcEat account to log meals, water and your weight, and ask how your day is going: calories, protein, carbs, fat, fiber, water and exercise, each next to your goal. Everything you log in ChatGPT appears in the CalcEat app on iPhone and Android.\n\nWho it is for: people who already track food with CalcEat, and anyone who wants calorie numbers for a meal without counting by hand.\n\nLimitations: calorie figures are estimates for typical portions, not medical advice. Logging and the daily summary need a CalcEat account; you sign in with Apple, Google or email and can disconnect at any time from ChatGPT's settings. CalcEat does not read your chat history.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up meal nutrition, Log meals, Log water, Log weight, Daily nutrition summary",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Adir Elmakais",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://calceat.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:50.928Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0d6b271b5481918a9e01c6d60c503e": {
       "id": "plugin_asdk_app_6b0d6b271b5481918a9e01c6d60c503e",
@@ -436529,7 +437287,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "TrainTrack connects your assistant to your own training data in TrainTrack, the coaching and gym app. Ask about your recent workout results, personal records and benchmark progress, your runs with lap splits, the classes you booked and attended, and how you rank on your gym's leaderboard. With your explicit consent you can also share body scan measurements.\n\nThe connector is read-only: it cannot log workouts, book classes or change anything. It only sees your own data and the leaderboards of gyms you belong to. You choose what is shared when you connect, can revoke access any time in Settings > Connected apps, and can delete the log of questions we keep (180 days). We never store the data we return.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Summarise your recent workout results, Show your personal records and benchmark history, List your runs with lap splits, Count the classes you booked and attended, Show your gym's daily leaderboard, Track body scan measurements (optional permission)",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "funfit.dev",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://traintrack.funfit.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:53.237Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b110a2a50d48191ae8f17b82d422918": {
       "id": "plugin_asdk_app_6b110a2a50d48191ae8f17b82d422918",
@@ -436544,7 +437335,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Blys connects you with independent massage providers who travel to homes, hotels and workplaces. Use Blys in your chat to explore massage services, check whether Blys covers your area, view public provider profiles and see starting prices in Australia and the United States. To choose a time and send a booking request, continue on the Blys website.\n\nA booking request is confirmed only when a provider accepts it. Prices shown in chat are starting prices. Review the final price, including any applicable additional fees, at checkout on Blys. This plugin can't place bookings or take payments in chat. Don't share health details or card details in chat.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search massage services, Check area coverage, Find providers",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Blys",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://getblys.com.au/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:55.599Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afa3ba062d48191b48d906f5849b6ab": {
       "id": "plugin_asdk_app_6afa3ba062d48191b48d906f5849b6ab",
@@ -436559,7 +437383,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "PhysioOS is consumer fitness and wellness software for personal training, endurance coaching, cardio and running logs, nutrition, and body-composition tracking with persistent history. A connected assistant uses it as structured memory for your own workouts, PRs, progression, meals, runs, and consumer body-composition logs. Initial availability: United States only.\n\nEach person signs in with their own PhysioOS account. PhysioOS never trusts a user id invented by the model. Permanent program changes and some nutrition-target changes wait for your explicit approval. A logged run is saved as its own session and does not change a stored running plan.\n\nBody-composition values you enter are consumer tracking data. Estimated skeletal muscle mass is an estimate and can move with hydration and glycogen. PhysioOS is not a medical device and does not diagnose, treat, cure, or prevent disease.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Persistent workout and PR history, Next-workout and progression context, Endurance coaching and cardio / running logs, Nutrition logging and daily totals, Body-composition and water-aware estimates, Approval-gated program edits",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ERMINIO NICOLA LALLI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://physioos.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:33:57.978Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af48de5ce348191914bd7767964dcbc": {
       "id": "plugin_asdk_app_6af48de5ce348191914bd7767964dcbc",
@@ -436574,7 +437431,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your Tracked account to ask about the fitness data you already log. Get read-only summaries of your completed workouts, per-exercise history, session reviews, personal records and streaks, your upcoming plan and where you are in your program, your workout templates, nutrition, bodyweight trends, steps and daily activity, sleep and recovery data, and check-ins, including each question's wording and your written answers. Coaches can also read overview, training, nutrition, bodyweight, check-in and recovery summaries for clients who have chosen to share their data with the coach's connection. Tracked reports the period, units, and data coverage so you can distinguish logged results from missing information. You choose the data permissions during sign-in and can disconnect at any time. The plugin cannot create, edit, or delete records, send messages, or read anyone's data without that person's permission. Results are informational, not medical advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Tracked",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://tracked.gg/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:34:00.172Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b00961c8a0c8191b42f80fff6ba8274": {
       "id": "plugin_asdk_app_6b00961c8a0c8191b42f80fff6ba8274",
@@ -436589,7 +437474,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Set a weekly goal for walks, runs or workouts. See how many you’ve done, compare this week with last week, or log a walk you forgot. You can also adjust goals and reminders. Sign in or create a Heia account to get started. You review each change before confirming it. New activity entries are private. Use the Heia app for live GPS tracking. Activity lists and totals exclude sleep scores and workouts imported from or linked to Apple Health or Health Connect.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "SKOGHEIM TECHNOLOGIES",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://heia.io/en/chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.7",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:34:02.326Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ace9e5bf6a08191a0d338443f7d809f": {
       "id": "plugin_asdk_app_6ace9e5bf6a08191a0d338443f7d809f",
@@ -436604,7 +437517,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Rezto connects diners with restaurants, bars and cafes, mostly in Georgia and Italy.\n\nAsk ChatGPT to find a place by name or city, see which times are free for your party size, and send a reservation request without leaving the chat. You tell ChatGPT who the booking is for and a phone number (plus an email if your number is outside Georgia), and it checks the details with you before anything is sent.\n\nA reservation made here is a request: the restaurant has to accept it, usually within 15 minutes, and you are told by SMS or email. ChatGPT will not call a table reserved until the restaurant has confirmed. You can ask ChatGPT at any time whether your booking has been confirmed, and cancel it.\n\nSome restaurants let you pre-order dishes from their menu. Choosing dishes and paying by card happens on the Rezto website, not in the chat, and ChatGPT gives you the link to finish there.\n\nRezto only receives what a booking needs: your name, phone number, optional email, party size, date and time, and any request you ask ChatGPT to pass on to the restaurant.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Rezto",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://rezto.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:34:04.927Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac9f1749f508191a2453ad614536004": {
       "id": "plugin_asdk_app_6ac9f1749f508191a2453ad614536004",
@@ -436619,7 +437565,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-18T04:32:51.339Z",
       "firstSeenAt": "2026-12-18T04:32:51.339Z",
-      "information": []
+      "detailDue": false,
+      "description": "Solmi turns songs into lip-synced AI music videos, right from chat. Connect your Solmi account, then:\n\n- Write an original AI song from a description or your own lyrics.\n- Turn a Solmi song, or a public link to your own MP3 or WAV, into a full music video. Solmi analyzes the track, writes the brief and shot list, designs the characters, storyboards every scene and renders it with lip-sync, in 16:9 for YouTube or 9:16 for TikTok, Reels and Shorts.\n- Approve before anything starts: Solmi tells you what a video will use from your account, and waits for your yes.\n- Play songs and videos inline, follow a render scene by scene, and browse your recent work and Solmi's gallery of example videos.\n\nSongs and videos are made on your own Solmi account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "VEGA GROUP PTE. LTD.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://solmi.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-18T04:34:07.230Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -569105,23 +570084,23 @@
     "runId": "50224973808",
     "runAttempt": "1",
     "startedAt": "2026-12-18T04:30:45.381Z",
-    "updatedAt": "2026-12-18T04:32:51.366Z",
+    "updatedAt": "2026-12-18T04:37:36.815Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 35,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6395,
-      "details": 6364,
+      "details": 6395,
       "translated": 3412,
       "missing": 19,
       "removed": 1544,
-      "pendingDetails": 1106,
+      "pendingDetails": 1075,
       "pendingTranslations": 2983
     }
   }
