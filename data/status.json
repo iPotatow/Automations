@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:16:16.313Z",
+  "generatedAt": "2026-12-19T04:25:10.131Z",
   "total": 6395,
   "details": 6395,
   "translated": 3412,
@@ -8,19 +8,19 @@
   "pendingDetails": 1075,
   "pendingTranslations": 2983,
   "lastRun": {
-    "runId": "50346285143",
+    "runId": "50442933844",
     "runAttempt": "1",
-    "startedAt": "2026-12-18T17:13:06.228Z",
-    "updatedAt": "2026-12-18T17:16:09.893Z",
-    "mode": "translate",
+    "startedAt": "2026-12-19T04:24:27.183Z",
+    "updatedAt": "2026-12-19T04:25:09.466Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
-    "blocked": false,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 1,
     "stats": {
       "total": 6395,
       "details": 6395,
@@ -32,92 +32,11 @@
     }
   },
   "lastScan": {
-    "id": "50224973808",
-    "at": "2026-12-18T04:32:51.339Z",
-    "complete": true,
-    "seen": 6376,
-    "previous": 6384,
-    "categories": [
-      {
-        "category": "featured",
-        "count": 45,
-        "status": "stable-observed"
-      },
-      {
-        "category": "new-and-noteworthy",
-        "count": 23,
-        "status": "stable-observed"
-      },
-      {
-        "category": "small-business",
-        "count": 17,
-        "status": "stable-observed"
-      },
-      {
-        "category": "productivity",
-        "count": 575,
-        "status": "stable-observed"
-      },
-      {
-        "category": "creativity",
-        "count": 579,
-        "status": "stable-observed"
-      },
-      {
-        "category": "developer-tools",
-        "count": 454,
-        "status": "stable-observed"
-      },
-      {
-        "category": "business-and-operations",
-        "count": 650,
-        "status": "stable-observed"
-      },
-      {
-        "category": "data-and-analytics",
-        "count": 656,
-        "status": "stable-observed"
-      },
-      {
-        "category": "communication",
-        "count": 369,
-        "status": "stable-observed"
-      },
-      {
-        "category": "education-and-research",
-        "count": 519,
-        "status": "stable-observed"
-      },
-      {
-        "category": "scientific-research",
-        "count": 95,
-        "status": "stable-observed"
-      },
-      {
-        "category": "security",
-        "count": 202,
-        "status": "stable-observed"
-      },
-      {
-        "category": "finance",
-        "count": 577,
-        "status": "stable-observed"
-      },
-      {
-        "category": "healthcare",
-        "count": 409,
-        "status": "stable-observed"
-      },
-      {
-        "category": "travel",
-        "count": 635,
-        "status": "stable-observed"
-      },
-      {
-        "category": "other",
-        "count": 650,
-        "status": "stable-observed"
-      }
-    ]
+    "id": "50442933844",
+    "at": "2026-12-19T04:25:09.458Z",
+    "complete": false,
+    "seen": 0,
+    "previous": 6395,
+    "categories": []
   }
 }

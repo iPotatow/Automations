@@ -437609,95 +437609,6 @@
   },
   "scans": [
     {
-      "id": "39196340485",
-      "at": "2026-10-19T03:49:35.241Z",
-      "complete": true,
-      "seen": 4569,
-      "previous": 4558,
-      "categories": [
-        {
-          "category": "featured",
-          "count": 50,
-          "status": "stable-observed"
-        },
-        {
-          "category": "new-and-noteworthy",
-          "count": 15,
-          "status": "stable-observed"
-        },
-        {
-          "category": "small-business",
-          "count": 16,
-          "status": "stable-observed"
-        },
-        {
-          "category": "productivity",
-          "count": 619,
-          "status": "stable-observed"
-        },
-        {
-          "category": "creativity",
-          "count": 285,
-          "status": "stable-observed"
-        },
-        {
-          "category": "developer-tools",
-          "count": 380,
-          "status": "stable-observed"
-        },
-        {
-          "category": "business-and-operations",
-          "count": 668,
-          "status": "stable-observed"
-        },
-        {
-          "category": "data-and-analytics",
-          "count": 364,
-          "status": "stable-observed"
-        },
-        {
-          "category": "communication",
-          "count": 64,
-          "status": "stable-observed"
-        },
-        {
-          "category": "education-and-research",
-          "count": 379,
-          "status": "stable-observed"
-        },
-        {
-          "category": "scientific-research",
-          "count": 19,
-          "status": "stable-observed"
-        },
-        {
-          "category": "security",
-          "count": 37,
-          "status": "stable-observed"
-        },
-        {
-          "category": "finance",
-          "count": 565,
-          "status": "stable-observed"
-        },
-        {
-          "category": "healthcare",
-          "count": 133,
-          "status": "stable-observed"
-        },
-        {
-          "category": "travel",
-          "count": 475,
-          "status": "stable-observed"
-        },
-        {
-          "category": "other",
-          "count": 580,
-          "status": "stable-observed"
-        }
-      ]
-    },
-    {
       "id": "39367112890",
       "at": "2026-10-20T04:01:04.376Z",
       "complete": true,
@@ -442623,6 +442534,14 @@
           "status": "stable-observed"
         }
       ]
+    },
+    {
+      "id": "50442933844",
+      "at": "2026-12-19T04:25:09.458Z",
+      "complete": false,
+      "seen": 0,
+      "previous": 6395,
+      "categories": []
     }
   ],
   "events": [
@@ -570087,19 +570006,19 @@
     }
   },
   "lastRun": {
-    "runId": "50346285143",
+    "runId": "50442933844",
     "runAttempt": "1",
-    "startedAt": "2026-12-18T17:13:06.228Z",
-    "updatedAt": "2026-12-18T17:16:09.893Z",
-    "mode": "translate",
+    "startedAt": "2026-12-19T04:24:27.183Z",
+    "updatedAt": "2026-12-19T04:25:09.466Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
-    "blocked": false,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 1,
     "stats": {
       "total": 6395,
       "details": 6395,
