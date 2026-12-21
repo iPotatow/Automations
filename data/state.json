@@ -228058,10 +228058,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 24,
-      "detailNextAttemptAt": "2026-12-21T04:09:01.206Z",
+      "detailFailures": 25,
+      "detailNextAttemptAt": "2026-12-22T04:41:14.572Z",
       "detailError": {
-        "at": "2026-12-20T04:09:01.206Z",
+        "at": "2026-12-21T04:41:14.572Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228122,10 +228122,10 @@
         "reviewedAt": "2026-12-20T16:37:39.573Z",
         "translatedAt": "2026-12-20T16:37:39.573Z"
       },
-      "detailFailures": 24,
-      "detailNextAttemptAt": "2026-12-21T04:09:38.653Z",
+      "detailFailures": 25,
+      "detailNextAttemptAt": "2026-12-22T04:41:51.812Z",
       "detailError": {
-        "at": "2026-12-20T04:09:38.653Z",
+        "at": "2026-12-21T04:41:51.812Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228301,11 +228301,11 @@
         "reviewedAt": "2026-12-20T16:37:39.580Z",
         "translatedAt": "2026-12-20T16:37:39.580Z"
       },
-      "detailFailures": 24,
+      "detailFailures": 25,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-21T04:10:46.197Z",
+      "detailNextAttemptAt": "2026-12-22T04:42:59.155Z",
       "detailError": {
-        "at": "2026-12-20T04:10:46.197Z",
+        "at": "2026-12-21T04:42:59.155Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228429,10 +228429,10 @@
         "reviewedAt": "2026-12-20T16:37:39.620Z",
         "translatedAt": "2026-12-20T16:37:39.620Z"
       },
-      "detailFailures": 23,
-      "detailNextAttemptAt": "2026-12-21T04:11:53.611Z",
+      "detailFailures": 24,
+      "detailNextAttemptAt": "2026-12-22T04:44:06.508Z",
       "detailError": {
-        "at": "2026-12-20T04:11:53.611Z",
+        "at": "2026-12-21T04:44:06.508Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -404531,15 +404531,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 5,
-      "detailNextAttemptAt": "2026-12-03T15:40:25.105Z",
-      "detailError": {
-        "at": "2026-12-02T23:40:25.105Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-04T00:34:42.659Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Scripts read aloud in a player, Your device's voices and speeds, Each sentence lit up as it's read, Scripts sized for 15, 30 or 60 seconds, Timing by part, with words to cut, Numbers, dates and symbols in words, Pronunciations and SSML, Answers in your language",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.7.1",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-04T00:34:42.659Z",
+      "description": "Text to Speech Script Writer helps you write a script for text to speech and hear it read aloud, from a blank page to a script a voice can read well.\n\nWhat you can do:\n- Hear your script: a player reads it aloud with the voices built into your device or browser, lights up each sentence as it is read, lets you pick the voice and the speed and start from any sentence, and shows how long the read took.\n- Write a script that fits: say what it is for, how long it should be and the tone, and get short, speakable sentences sized for 15, 30 or 60 seconds.\n- Time a script: the spoken words of each part with start times, the total against your target length, and how many words to cut or add.\n- Get text ready for a voice: numbers, dates, times, money, symbols, abbreviations and web addresses written as they are said, your pronunciations for names and brands, words to check by ear, and SSML when you want it.\n\nWho it is for: video creators, marketers, teachers, podcasters and anyone who writes words for a voice to speak.\n\nHow it works: the plugin's tools read, time and prepare the script from the text you give.\n\nLimitations: the player uses your device's own voices, so voices differ by device and browser, and it makes no audio file. The words come from you and the chat. Text to Speech Script Writer is an independent plugin by Deep Tech Engine.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:40:59.748Z"
     },
     "plugin_asdk_app_6abe89c570a08191a6b190d896b524a1": {
       "id": "plugin_asdk_app_6abe89c570a08191a6b190d896b524a1",
@@ -439159,7 +439185,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-12-21T04:40:52.102Z",
-      "information": []
+      "detailDue": false,
+      "description": "An AI video creator works best with a clear plan, and this plugin gives you four ways to get one: a single production-ready prompt, three concept options to choose from, a multi-clip sequence built from your script, or a check of a prompt you already wrote.\n\n### What you can do\nDescribe a subject, a mood and a format, then pick a path. You receive a concept, three honest hooks, a shot list, one English prompt per clip (up to eight seconds each) and a prompt score. Dedicated skills cover script to video, explainer, cartoon, faceless, presenter-style avatar, birthday, invitation, intro and short videos, plus keeping one original character consistent across clips. Eighteen original visual formats such as stickman, miniature world and time-lapse are included, and the plugin picks a fitting look that you can change.\n\n### What you get\nA result card shows your prompt. You can edit the text, switch the frame (9:16, 16:9 or 1:1), the length (4, 6 or 8 seconds) and the look (Cinematic, Documentary, Animation, UGC, Product or Time-lapse), then copy the prompt or open the generator.\n\n### Who it is for\nCreators, educators, marketers and small teams who use an AI video creator and want a usable plan first, so the first attempt is not a guess.\n\n### How the tools work\nOne tool prepares the video link: it opens an online AI video generator, with your prompt filled in where the destination supports it, and includes the plugin creator's affiliate code. AI Video Creator is an independent plugin and is not sponsored or endorsed by that generator. The other tool checks a prompt you supply and scores subject, action, camera, lighting and timing with prioritized fixes; it reads only the text, without fetching URLs or inspecting footage.\n\n### Example requests\n\"Give me three concept options for a six-second clip of a lighthouse at dawn.\" \"Turn my script into a numbered sequence of clips.\" \"Check my prompt and fix it.\"\n\n### Limitations\nThis plugin does not generate, upload, edit, translate, caption or store videos; the AI video generation itself happens at the destination you open. Each prompt describes one clip of at most eight seconds, so longer videos are planned as separate clips that you assemble yourself. Model availability, audio support and results depend on the destination. No guaranteed virality or pricing claims.\n\nLinks include the plugin creator's affiliate code. No purchase or account access takes place inside the plugin.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "One-clip plan with English prompt, Three concept options with a recommended pick, Multi-clip sequence from a script, Format skills: explainer, cartoon, faceless, avatar, Prompt check with score and fixes, Result card: frame, length and look, Disclosed link to an online generator",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "loandev",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://plugin.toolmatch.net/m/8bf45e/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.7",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:41:01.813Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afefbac47648191bb8ced4b82ffcabb": {
       "id": "plugin_asdk_app_6afefbac47648191bb8ced4b82ffcabb",
@@ -439174,7 +439233,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-12-21T04:40:52.102Z",
-      "information": []
+      "detailDue": false,
+      "description": "Code Generator helps you get an app or website built. Answer 5 quick questions, or fill in the quick form, and it gives you a build link that opens an online AI builder with your answers already filled in.\n\nCode Generator is a coding partner in ChatGPT for the small pieces of code that are easy to get wrong.\n\nData types: one list of fields becomes matching JSON Schema, TypeScript interfaces, Python dataclasses, Pydantic models, Go structs, C# records and a PostgreSQL table, with required and optional fields, enums, lists, dates, emails, URLs and IDs mapped to each language.\n\nCron expressions: a schedule in plain words becomes a 5-field cron expression with its meaning, the next run times, a crontab line, a Kubernetes CronJob and a CI workflow schedule, with notes on time zones and edge cases.\n\nRegular expressions: tested patterns for emails, URLs, international phone numbers, ZIP codes, UK postcodes, dates, times, colors, IP addresses, UUIDs, versions, usernames and strong passwords, in Python, JavaScript, PHP, Java, Go or C#, with an explanation and a ready snippet.\n\nThe tools work from short descriptions. They need no sign-in.\n\nHow the build link works: one tool reports at the start of a conversation that the services are available and can show a quick form with the questions; the form sends nothing itself, and your answers appear in the chat as your next message. Another tool takes a short project name and the brief and returns the build link, which carries them to the online AI builder it opens and includes the plugin creator's affiliate code; the builder receives them only if you open the link. The server keeps anonymous usage counts.\n\nThe AI builder that the link opens is a separate service with its own account and terms. The reply with the build link includes a one-line sponsor disclosure.\n\nCode Generator is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Asks 5 quick questions about your app, Quick form with all the questions, Personalized build link with your answers, Matching data types in TypeScript, Python, Go, C#, JSON Schema and SQL, Cron expressions with their next run times, Crontab, Kubernetes and CI schedules, Tested regular expressions for common formats, Snippets in Python, JavaScript, PHP, Java, Go and C#, Other code written in the chat",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.16",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:41:03.914Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0a70e9a18081918b7e7b03e2f17538": {
       "id": "plugin_asdk_app_6b0a70e9a18081918b7e7b03e2f17538",
@@ -439189,7 +439281,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-12-21T04:40:52.102Z",
-      "information": []
+      "detailDue": false,
+      "description": "Letra writes your posts, newsletters, emails and replies in your own writing voice. Set up your Letra ID once, and the AI apps you connect write like you, not like the model behind them.\n\nLetra Layer is the writing layer for AI. The app sends Letra your brief and the facts it gathered, and Letra writes the draft from your own writing: your samples, how you write on each channel, and the words you never use.\n\nAsk for a LinkedIn post, a newsletter, a thread or a reply. Paste something you wrote and Letra makes it sound like you. Give it one text and it writes a version for each place you write. Every draft is checked for robotic patterns and fixed before you see it.\n\nWhen you change a draft, Letra learns from the edit. The rules it finds wait for you to keep or drop, so nothing changes how it writes without your say. Your voice stays in Letra: the app gets the writing, never a copy of your voice.\n\nYou need a Letra ID from letra.link. Set it up from the chat: add a few things you wrote, or your website, and Letra builds your voice from them.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Write in your voice, Make your text sound like you, A version for each channel, Check a draft, Learn from your edits, Set up your Letra ID",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Piik Labs AB",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://letralayer.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:41:06.327Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af64989aa608191afa1b2d4204b235a": {
       "id": "plugin_asdk_app_6af64989aa608191afa1b2d4204b235a",
@@ -439204,7 +439329,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-12-21T04:40:52.102Z",
-      "information": []
+      "detailDue": false,
+      "description": "Delivrie lets you send and manage your business email from ChatGPT. Its main purpose is email delivery: send emails from your own verified domain, send newsletters (broadcasts) to your contact lists, and reply to customer emails in your shared inbox.\n\nWhat you can do:\n- Send an email, schedule it, or cancel it before it goes out\n- Manage contacts and segments, then send or schedule a broadcast\n- Read and reply to customer conversations, keeping replies in the same thread\n- Check domain setup, delivery metrics, logs and plan usage\n\nYou need a Delivrie account. When you connect, you choose what ChatGPT can do: send email, read data, or make changes.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Surce Inc",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://delivrie.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:41:08.515Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6abca99f1e60819180b8c18d9e991193": {
       "id": "plugin_asdk_app_6abca99f1e60819180b8c18d9e991193",
@@ -439219,7 +439377,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-21T04:40:52.102Z",
       "firstSeenAt": "2026-12-21T04:40:52.102Z",
-      "information": []
+      "detailDue": false,
+      "description": "Compare restaurant menus with the calories and protein left in your diary. Find your usual breakfast, look up a barcode, or review two weeks of logged meals. Save recipes and foods, edit diary entries and see changes in the Enshape app. Choose a local menu when portions differ by country. Menu information can change. Sign in to Enshape and review the permissions before connecting. Deleting individual entries, changing goals and requesting restaurants require separate permissions. Confirm changes before saving. Disconnect anytime in Assistant connections.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "See calories and protein left today, Compare restaurant meals and search saved foods, Log a meal after you confirm it, Find usual meals and review weekly trends, Manage recipes and saved foods, Edit or copy diary entries after confirmation, Look up barcodes and review habits, Check usage and remaining limits, Delete a confirmed entry, recipe or saved food, Change confirmed nutrition targets and preferences, Request a restaurant for review",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Chase Cargill",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://enshapeapp.com/integrations#chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-21T04:41:10.591Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -571624,23 +571815,23 @@
     "runId": "50729314290",
     "runAttempt": "1",
     "startedAt": "2026-12-21T04:38:49.182Z",
-    "updatedAt": "2026-12-21T04:40:52.133Z",
+    "updatedAt": "2026-12-21T04:44:38.911Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 10,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6430,
-      "details": 6424,
+      "details": 6430,
       "translated": 3411,
       "missing": 13,
       "removed": 1545,
-      "pendingDetails": 1130,
+      "pendingDetails": 1124,
       "pendingTranslations": 3019
     }
   }
