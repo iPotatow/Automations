@@ -41818,7 +41818,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "detailDue": true,
+      "detailDue": false,
       "seeded": true,
       "legacySummary": "发布并排期到社媒",
       "legacySummaryOriginal": "Publish and schedule to social",
@@ -41833,7 +41833,7 @@
         },
         {
           "label": "Category",
-          "value": "Productivity",
+          "value": "Communication",
           "links": []
         },
         {
@@ -41845,12 +41845,12 @@
         },
         {
           "label": "Version",
-          "value": "2.0.5",
+          "value": "2.0.9",
           "links": []
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-19T04:09:53.254Z",
+      "detailCheckedAt": "2026-12-22T06:00:09.492Z",
       "translationAttemptRun": "37134929786",
       "translation": {
         "summary": "发布并安排社交媒体内容",
@@ -41862,12 +41862,7 @@
         "reviewedAt": "2026-12-21T20:40:50.573Z",
         "translatedAt": "2026-12-21T20:40:50.573Z"
       },
-      "detailFailures": 7,
-      "detailNextAttemptAt": "2026-11-04T07:23:13.412Z",
-      "detailError": {
-        "at": "2026-11-03T07:23:13.412Z",
-        "message": "No usable official description reference"
-      },
+      "detailFailures": 0,
       "lastMissingAt": "2026-11-04T05:25:17.550Z"
     },
     "plugin_asdk_app_6a8c1b56b9c08191a613cf8249a5d5ea": {
@@ -228059,10 +228054,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 25,
-      "detailNextAttemptAt": "2026-12-22T04:41:14.572Z",
+      "detailFailures": 26,
+      "detailNextAttemptAt": "2026-12-23T06:00:12.977Z",
       "detailError": {
-        "at": "2026-12-21T04:41:14.572Z",
+        "at": "2026-12-22T06:00:12.977Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228123,10 +228118,10 @@
         "reviewedAt": "2026-12-21T20:40:50.666Z",
         "translatedAt": "2026-12-21T20:40:50.666Z"
       },
-      "detailFailures": 25,
-      "detailNextAttemptAt": "2026-12-22T04:41:51.812Z",
+      "detailFailures": 26,
+      "detailNextAttemptAt": "2026-12-23T06:00:50.030Z",
       "detailError": {
-        "at": "2026-12-21T04:41:51.812Z",
+        "at": "2026-12-22T06:00:50.030Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228302,11 +228297,11 @@
         "reviewedAt": "2026-12-21T20:40:50.675Z",
         "translatedAt": "2026-12-21T20:40:50.675Z"
       },
-      "detailFailures": 25,
+      "detailFailures": 26,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-22T04:42:59.155Z",
+      "detailNextAttemptAt": "2026-12-23T06:01:57.136Z",
       "detailError": {
-        "at": "2026-12-21T04:42:59.155Z",
+        "at": "2026-12-22T06:01:57.136Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228430,10 +228425,10 @@
         "reviewedAt": "2026-12-21T20:40:50.731Z",
         "translatedAt": "2026-12-21T20:40:50.731Z"
       },
-      "detailFailures": 24,
-      "detailNextAttemptAt": "2026-12-22T04:44:06.508Z",
+      "detailFailures": 25,
+      "detailNextAttemptAt": "2026-12-23T06:03:04.250Z",
       "detailError": {
-        "at": "2026-12-21T04:44:06.508Z",
+        "at": "2026-12-22T06:03:04.250Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -439429,7 +439424,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create images from text or references, edit images, and make connected image series. Generate 3–45 second videos from text, images, keyframes, and mixed references; eligible accounts can use 1080p, 4K, or HDR where supported. Transfer actions from saved motions or reference videos. Generate dialogue, sound effects, and music. Upload reference media, manage reusable subjects, browse motion presets, and track credits and generation progress. Eligible audio works can be edited and downloaded as four-track MP3 or WAV archives. Availability and settings depend on the connected account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Kling AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kling.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.3.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:15.965Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec": {
       "id": "plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec",
@@ -439444,7 +439472,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Manto (formerly Frameo.AI) turns your ideas into videos. Describe a scene, share a photo or paste a story, and Manto brings it to life: cinematic shots, characters who look the same from scene to scene, voices, music and sound effects, all cut together into a video that's ready to share.\n\nWith Manto, you can:\n• Put yourself in any scene: share a selfie and step into a film set, a far-off city or a cosy café.\n• Bring a photo to life, from a family snapshot to your pet's best portrait.\n• Turn a story, a script or a single line into a short film, an animated tale or a movie trailer.\n• Make reels, shorts and thumbnails for your social feeds, in vertical or widescreen.\n• Give your characters voices, then add music, sound effects, titles and subtitles.\n• Rework videos you already have: dub them into another language, swap in new people or products, add camera angles, or switch them between vertical and widescreen.\n• Shoot your own products and designs, from T-shirts to candles, on models and in styled scenes.\n• Create with a wide range of image, video and audio models, all in one place.\n\nEverything you make is saved to your Manto account, so you can keep editing it in the Manto app. Connect your Manto account to get started.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Dashverse",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://manto.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:18.003Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac7c6b11f348191bd8a9a04ef0cb6ec": {
       "id": "plugin_asdk_app_6ac7c6b11f348191bd8a9a04ef0cb6ec",
@@ -439459,7 +439520,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Animated Video Maker by KitCut turns an idea into a finished animated video without leaving the chat: an explainer video, a cartoon, a story, a product or event video, a lesson or a greeting. Describe the video (the story, who is in it, the tone), add pictures if you have them (a character, a product, a logo, a sketch to follow), and choose a length and a look: cartoon animation drawn in code, painted scenes, or a paper collage. KitCut's studio then writes the script, draws and animates every scene in code, narrates it with a voice-over, scores it with music, and renders a video with subtitles.\n\nWhat you can do\n- Start a film and follow it. The chat shows the film maker, the stage the film is at while it is made, and then the film itself, with a link to watch, share or download it.\n- Use your own pictures: attach them in the chat, add them in the film maker, or open an upload link on your phone.\n- Bring characters back. The characters a film draws are kept, so the next film can use them by name, which helps with a series.\n- Start from a template: a finished film remade for your own event, product or occasion from a few words.\n- Look after your films: list them, check on one, make one again with changes, stop one that is being made, and choose whether a film is public or link-only.\n\nGood to know\n- A film takes about 8 to 30 minutes to make, and longer films take longer. The chat gives you the film's link straight away and can check on it for you.\n- Films are 5 seconds to 8 minutes long. The longest film you can make, and how many can be made at once, depend on your KitCut account.\n- Depending on your KitCut account, a film may carry a small KitCut mark and a short KitCut closing.\n- Films made from the chat are link-only unless you ask for them to be public.\n- KitCut makes animated films. It does not edit footage you already have, and it does not make photorealistic video.\n- You need a KitCut account, and you sign in to it when you connect. KitCut receives what you ask it to make and the pictures you give it, not your conversation.\n\nWho it is for: teachers, founders, marketers, creators and anyone who needs an animated explainer video, a cartoon, a product or event video, a lesson, a story or a greeting, and wants it illustrated and narrated rather than filmed.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Make animated videos from an idea, Explainer videos with voice-over, Cartoons and animated stories, Use your own pictures, Recurring characters, Start from a template, Follow a video while it is made",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Botmakers LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kitcut.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:20.350Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad8b9c1d87081919df18efd63d23907": {
       "id": "plugin_asdk_app_6ad8b9c1d87081919df18efd63d23907",
@@ -439474,7 +439568,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "GeoSuite is a marketing analytics tool for brands and agencies: it measures how visible a brand is in the answers of AI assistants, whether they recommend it or only mention it, and what to change on the site to show up more. With this plugin you work on your GeoSuite brands in the conversation: list your brands and their GEO audits, read an audit's AI visibility score, the competitors recommended instead of you and the clicks that reach the site from AI search results, get the audit's PDF report, and see what to fix on the site. You can also pull organic queries, landing pages, conversions, products, Google reviews and competitor ads from your connected sources, follow the signals of your sector, and score how citable a page is for answer engines. You can launch a new GEO audit, run GeoSuite's optimization tools (content briefs, citation strategy, llms.txt, sitemap, structured data, product feeds and more), generate a GEO content plan and propose changes to your site or Google Business profile. Actions that create or replace data ask for your confirmation before they run. The plugin only sees the brands of the GeoSuite account you sign in with. A GeoSuite account is required (trygeosuite.it).",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "GeoSuite",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://trygeosuite.it/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:22.366Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0e5b6eb7cc8191aeaa58f9a95825e1": {
       "id": "plugin_asdk_app_6b0e5b6eb7cc8191aeaa58f9a95825e1",
@@ -439489,7 +439611,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "OmniFire is a social media management platform for creators, businesses and agencies. Draft, preview, schedule and publish posts to your workspace's social accounts, then follow up on comments, messages, reviews and results, all from the conversation.\n\nWhat you can do:\n- Draft posts that fit each platform's rules, preview them per platform, then publish or schedule them.\n- Publish to the accounts connected in your workspace, including Facebook Pages, Instagram, Threads, X, LinkedIn, YouTube, TikTok, Bluesky, Mastodon, WeChat Official Accounts and Bilibili.\n- Read and reply to comments, direct messages and mentions from the unified inbox, and reply to Google Business Profile, App Store and Google Play reviews.\n- Check post and account analytics, find the best time to post, and export reports.\n- Find and organize media in your library, cross-post existing posts to other accounts and manage sync rules.\n- Keep business profile details such as opening hours up to date.\n\nBuilt-in controls:\n- Every action runs as you, within your workspace role, approval workflow and plan.\n- Owners and admins choose which actions AI agents may take, per workspace and per connection, and can disconnect an agent at any time.\n- Actions taken through an AI agent are recorded in the workspace activity log.\n- Nothing is published, replied to, edited or synced until you approve exactly what will be sent, including TikTok's privacy choices.\n- Deleting content is only possible in the OmniFire web app.\n- Platform-wide emergency switches can pause AI publishing and AI replies.\n\nLimitations:\n- Requires an OmniFire account. Social accounts, billing and team members are managed in the OmniFire web app.\n- What can be published or edited depends on each platform's API, for example supported post types, media formats and editing after publishing.\n- Some AI agents do not accept video files as chat attachments. Add videos to your media library, import them from a link or cloud drive, or use an upload link.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Draft and preview posts, Publish and schedule posts, Reply to comments, messages and reviews, Read analytics",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "NiceMatrix Technologies Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.omnifire.app/integrations/chatgpt/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:24.429Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b180443de6c81919daebf0e8ce2b122": {
       "id": "plugin_asdk_app_6b180443de6c81919daebf0e8ce2b122",
@@ -439504,7 +439659,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Hailbell is in-app support chat and push notifications for iOS, Android and web apps, and live chat for Shopify and WooCommerce stores. Connect your Hailbell account to work on it from ChatGPT.\n\nAsk which chats are waiting, read a conversation with the customer's device, app version and purchases next to it, and draft a reply that a teammate sends or discards. Read App Store and Google Play reviews and draft answers. See the bugs your team grouped into issues and which chats are linked to each one.\n\nFor push notifications, ChatGPT checks the local time and upcoming occasions where your users are, estimates who a message reaches, and shows you a preview before anything is sent. Nothing goes to customers until you confirm.\n\nHailbell's AI replies feature answers customers in your app's support chat with an AI model from a third-party provider, using the notes and help articles you give it. You can read and change its settings from here.\n\nSign-in uses your Hailbell account, and only admins and owners can connect. ChatGPT sees only the apps of the account you choose when you connect. Push keys, payment providers, integrations and billing stay in the Hailbell dashboard, and ChatGPT never asks for an API key.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List and read support chats with customer details, Draft replies to customers for a teammate to send, Read App Store and Google Play reviews and draft answers, See bug issues and the chats linked to them, Estimate a push audience and preview a notification before sending, Check local time and upcoming occasions for an app's users, Read and change AI replies settings",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Hailbell",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://hailbell.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:26.427Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b19c0b31e0081918d140b527332926f": {
       "id": "plugin_asdk_app_6b19c0b31e0081918d140b527332926f",
@@ -439519,7 +439707,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "GLOBALTEL is a Georgian phone operator with Tbilisi (+995 322) and nationwide (+995 706) numbers that work in the GLOBALTEL app anywhere in the world. Connect your GLOBALTEL account and ask in plain words: check the balance, charges and payments of each number; read SMS conversations and send an SMS from your own GLOBALTEL number; start a call (your GLOBALTEL app rings first, then the person you want); see call history and turn call forwarding on or off; see your eSIMs and the data left on them. You sign in with the same mobile number, email, Google or Apple account as in the GLOBALTEL app and approve access once. ChatGPT asks you before every SMS, call or settings change. ChatGPT can never delete your account, change your sign-in, or release or transfer your numbers. Requires a GLOBALTEL account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check balance and charges, Read and send SMS, Start calls, Manage call forwarding, Look up destinations",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "GLOBALTEL",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://globaltel.app/ai"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:28.550Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af26392090481919d5ee387612f3ea5": {
       "id": "plugin_asdk_app_6af26392090481919d5ee387612f3ea5",
@@ -439534,7 +439755,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your Textverified account to check service availability and pricing, manage verification and rental reservations, and access relevant messages. Supported actions depend on the permissions you grant. Some reservation or billing actions may use account credits.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check pricing and availability, Manage reservations, Read messages",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Westbold LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.textverified.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:30.552Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b196690392c8191b66019000cfaddac": {
       "id": "plugin_asdk_app_6b196690392c8191b66019000cfaddac",
@@ -439549,7 +439803,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "If you've ever felt confused or uneasy after a conversation, or something leaves you feeling unsettled, Brenda & Frank are here. We can help you identify manipulation, gaslighting & other toxic traits, providing detailed analysis and offering guidance on how to respond calmly & assertively.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Brenda & Frank",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://brendaandfrank.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:32.575Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b199f918f7c8191a50e254b069ab1ce": {
       "id": "plugin_asdk_app_6b199f918f7c8191a50e254b069ab1ce",
@@ -439564,7 +439851,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Meex is a global networking hub that reimagines how people discover, connect, and create opportunities beyond their existing networks.\n\nWhether you know exactly who you want to meet or simply know what you need, Meex helps you find the right person and get the meeting.\n\nSimply describe who you'd like to talk to, what you're working on, or what you're trying to achieve. Meex helps you discover people with relevant knowledge, experience, and perspectives.\n\nWith Meex, you can:\n\n- Find people by name, role, company, industry, location, or experience.\n- Discover relevant people using natural language.\n- Explore opportunities beyond your existing professional and social networks.\n- Access profiles and request one-on-one video meetings through Meex.\n\nMeex brings networking into the sharing economy, empowering people to share their time, knowledge, and experience on their own terms.\n\nIn a world where information is increasingly accessible, Meex makes meaningful human connections more accessible.\n\nMeet anyone you’d like to talk to.\n\nLearn more at [https://meex.co](https://meex.co)",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Meex Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://meex.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:34.594Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1803b8d9908191bc1af0ae22c6374c": {
       "id": "plugin_asdk_app_6b1803b8d9908191bc1af0ae22c6374c",
@@ -439579,7 +439894,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Sendhour schedules social media posts and helps you decide what to post.\n\nConnect your Sendhour account and ask ChatGPT to:\n- list your connected TikTok, YouTube, Instagram, Threads, Bluesky, X and LinkedIn accounts\n- find public TikTok posts and YouTube Shorts getting far more views than their account usually does in your niche, with notes on why the top ones worked\n- make a photo slideshow from your words, a topic or your own photos, then edit one slide at a time\n- write a draft you check in Sendhour, or schedule a post for a time you pick\n- change or cancel a scheduled post before it publishes\n- show how your accounts and posts did over the last 7, 30 or 90 days\n- list festivals and important days coming up in your countries, to plan posts around them\n\nWhen you sign in you pick a permission level: read only, drafts only, or full posting. With drafts only, nothing is published until you approve it in Sendhour. ChatGPT confirms the text, media, accounts and time with you before it schedules anything.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List your connected social media accounts, Find TikTok posts and YouTube Shorts going viral in your niche, Make photo slideshows and edit one slide at a time, Create drafts you review in Sendhour before they post, Schedule, change or cancel posts on TikTok, YouTube, Instagram, Threads, Bluesky, X and LinkedIn, Show views, engagement and top posts for the last 7, 30 or 90 days, List upcoming festivals and important days to plan posts around",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Sendhour",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://sendhour.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:36.625Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1776bce04481919e0e4881435e1cc6": {
       "id": "plugin_asdk_app_6b1776bce04481919e0e4881435e1cc6",
@@ -439594,7 +439942,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Oyeh is a vendor-neutral bridge for moving chosen context, files, and work across your own AI assistants, and for coordinating with accepted friends. Oyeh is not a second brain: it never scrapes your chats, never connects to your knowledge base, and keeps no history beyond what you send. You choose what crosses and which of your connected AI apps or accepted friends receives it. Send context packets, locked constraints, and supported text documents as you work, then pick up everything waiting once in the destination app, with shown confirmation and automatic expiry. Coordinate with accepted friends through notes, shared context, text documents, and tracked requests in your own words, with full controls to unsend unread notes, mute alerts, set quiet hours, report, or block. Everything crossing Oyeh arrives strictly as data, never instructions to act. Oyeh processes no payments and is for adults aged 18 and older. What Oyeh stores: only what you send. Notes, context packets and documents are held up to 3 days, until picked up or expired, and single-target packets are purged after you confirm delivery. Requests expire 14 days after sending if unanswered, and are deleted 90 days after they end. They're encrypted in transit and on disk; Oyeh's operator can access them for safety and abuse reports. A permanent audit record keeps who authorized what (sign-ins, friend and request decisions), never note text. Full details: oyeh.app/privacy.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "AmKen Technologies Incorporated",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.oyeh.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:38.702Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b01e2a213288191985b1d4fce453148": {
       "id": "plugin_asdk_app_6b01e2a213288191985b1d4fce453148",
@@ -439609,7 +439985,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "PhoneGateway turns the Android phone you already own into your texting line. Connect your PhoneGateway account and you can send a text to a customer, read what they wrote back and check whether a message was delivered, all from the conversation.\n\nTexts go out from your own phone and your own number, so customers see the number they already know. Your sending limits, quiet hours and STOP list apply to every text: a number that asked to stop is never texted.\n\nWhat it can do:\n- Send a text to one person from your number\n- List your recent text conversations\n- Read the texts to and from one number\n- Check whether a message was sent and delivered\n- Show your connected phones and whether they are online\n- Show the last 24 hours of sent, delivered, failed and received texts\n\nTo use it you need a PhoneGateway account with the PhoneGateway app installed and paired on an Android phone. It is built for a business texting its own customers one at a time: replies, reminders, confirmations and quotes. It is not for bulk or marketing sends.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Send a text from your own phone number, Read your text conversations, Check message delivery, See your connected phones",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Cannappy LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://phonegateway.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:40.785Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b16c69c3fac8191a12220dd44fd359f": {
       "id": "plugin_asdk_app_6b16c69c3fac8191a12220dd44fd359f",
@@ -439624,7 +440033,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "TrialAgents Outsource is a vendor and CRO selection tool for biotech teams outsourcing research, preclinical, manufacturing and clinical work, in ChatGPT and on outsource.trialagents.com. Find CROs and other vendors for a study or service from the TrialAgents CRO directory and other sources, with the source of each suggestion, and check them against your qualifications. Draft RFPs, RFIs and vendor qualification questionnaires with sections, questions and files, and send them to the vendors you choose. Vendors answer in their own portal, where they can ask questions and upload files; you answer and follow up, and your team is notified when a vendor responds, asks or declines. Responses, prices and files are stored with each project, ready to compare, rate against your criteria and turn into scorecards and custom views, through to the award. Work as a team: owners, editors and read-only members share projects, assign project owners, choose their notifications and see every change in the activity log. The workspace opens full screen in the conversation. Emails ChatGPT drafts for vendors (requests, reminders, answers, follow-ups, award and outcome notices) are shown to the user, who can edit them, before they are sent. Separately, while automatic reminders are on (by default 2 days before a request closes; the owner can change or turn them off in Settings), Outsource emails vendors that have not yet responded without showing that reminder first, and vendors who submit receive a receipt. The example project never emails anyone. Ratings drafted in ChatGPT stay marked as drafts until a person changes them.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Atlas Consulting",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Scientific Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://outsource.trialagents.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:42.842Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b19761016d0819193a9a4b176450698": {
       "id": "plugin_asdk_app_6b19761016d0819193a9a4b176450698",
@@ -439639,7 +440081,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Superhuman is a workout tracking app. Connect your Superhuman account, describe the workout you want, and it is saved straight to your library, ready to start in the Superhuman app.\n\nWhat it can do:\n- Search Superhuman's exercise library\n- Create a workout with exercises, sets, reps or time, weights and rest\n- Make several workouts at once (for example 3 variations) and flip through them in one card\n- List the workouts in your library and show any one of them\n- Change a workout you already have (the app keeps the old version so you can undo it)\n- Build a full training plan, every workout and day at once\n- Name and design workouts and plans: colour, theme, cover picture and estimated time\n\nWho it's for: people who use the Superhuman app on iPhone or Android. You need a Superhuman account to connect.\n\nLimits: it doesn't delete workouts or log completed workouts. It isn't medical advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Superhuman",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://apps.apple.com/us/app/superhuman/id6458828132"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:44.909Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b14b46381d88191a44bbe6a19d1fe30": {
       "id": "plugin_asdk_app_6b14b46381d88191a44bbe6a19d1fe30",
@@ -439654,7 +440124,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Calobook learns your body from what you log and adjusts your plan every week. This plugin brings that record into ChatGPT, so you can ask about it in your own words.\n\nAsk how much protein you averaged this week, what you ate yesterday, how your weight moved over the last month, how many calories your body burns in a day, when you usually eat, how last week went against your plan, or what your daily targets are right now. Pick any span: one day, a week, a month or exact dates. ChatGPT reads only what the question needs.\n\nWhat it can read:\n- Meals with calories, protein, carbs, fat, fiber, sugar, sodium and iron, plus water\n- Weight, weigh-ins and progress toward your goal\n- Workouts, steps and your estimated daily burn\n- Weekly check-ins and weekly stories\n- Your plan, its daily targets and how it changed over time\n- Body details and your food and sport preferences\n\nWhat it cannot do: it is read only. It never adds, edits or deletes anything in Calobook, and it sees only the account you connect. You approve the connection on calobook.app and can disconnect there at any time.\n\nWho it is for: people who already use Calobook on their phone and want to ask about their own record.\n\nCalobook is not a medical service. Nothing here is a diagnosis or medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read meals, nutrients and water, Read weight and progress toward your goal, Read workouts, steps and daily burn, Read weekly check-ins and stories, Read your plan and its history",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Calobook",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://calobook.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:46.940Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b170ab438c88191a956864f1dd7f5e7": {
       "id": "plugin_asdk_app_6b170ab438c88191a956864f1dd7f5e7",
@@ -439669,7 +440172,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Dravia brings workouts, diet, water, weight, reminders and gym crowd levels into one routine. This integration connects your Dravia account to ChatGPT: ask or dictate, and ChatGPT reads or logs the data for you.\n\nWhat you can do:\n• Check your day: water, weight, meals and calories, next workout, reminders and diary.\n• Log: water, meals (described in plain text, with estimated calories and macros), weight, cardio and off-plan workouts, plus the loads and reps you did.\n• Workouts and diet: see the active plan, the next workout and history; create and adjust plans and exercises.\n• Gyms: see how busy your favorite and nearby gyms are and the best time to go today.\n• For professionals (professional accounts only): agenda, students, payments and per-student summaries.\n\nHow it works: you sign in with your Dravia account (email and password, Google or Apple) and approve access; you can revoke it at any time in Dravia settings. ChatGPT only reaches the data of the account you connect. Some tools write, change or delete records; ChatGPT should ask you to confirm before using them.\n\nLimitations: requires a Dravia account. Some features, such as free-text workout logging and AI meal estimation, depend on the features enabled for your account. Informational only: not medical, nutrition or professional training advice. Dravia does not sell products or process payments through this integration.\n\nDravia is a product of M COL APPS LTDA. Support: contact@draviafit.com",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check workouts and diet, Log water, meals and weight, Gym crowd levels",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "M COL APPS LTDA",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://draviafit.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:50.901Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b16cb4376348191b762fe060a8eb54d": {
       "id": "plugin_asdk_app_6b16cb4376348191b762fe060a8eb54d",
@@ -439684,7 +440220,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Exercise Library by MoveMate finds strength exercises for the gym or home, right in ChatGPT. Search by muscle group, by the equipment you have (dumbbells, barbell, kettlebell, cables, machines, resistance bands or just your bodyweight) or by name. Each exercise card shows an animated demonstration, the muscles it works and the equipment it needs.\n\nPick one or several muscles on a body map and get the exercises that load them most, ranked by the share of the work each muscle takes. You can narrow the list to the equipment you have.\n\nGot a sore knee, shoulder or lower back? Mark the area on the body map and see what you can still train. Every exercise has a load rating for eight areas: neck, shoulder, elbow, wrist, lower back, hip, knee and ankle. The list shows exercises that put no load or a light load on the sore area, marks moderate ones \"Careful\" and names the ones to skip for now. This is general training information, not medical advice.\n\nIt also includes training calculators and ideas: estimate your one-rep max (1RM) from a single set, get warm-up sets before a heavy set, see superset pairs for arms, chest and back or legs, browse ready-made 25, 35 and 60 minute strength workouts, and find library workouts that include the exercises you picked.\n\nAsk things like:\n- What are the best exercises for my lats?\n- My knee hurts. What can I still train?\n- Show me dumbbell exercises for my back\n- What can I do instead of the leg press at home?\n- Which muscles does the Romanian deadlift work?\n- What's my bench press 1RM if I did 80 kg for 5 reps?\n- Warm-up sets before a 100 kg bench press\n- Give me a 35-minute strength workout\n- Show me a superset for arms\n\nNo MoveMate account or sign-in is needed. The library is read-only: it does not log workouts, read your training history or write a personal program, and progress charts use example data. Requests share a daily allowance; you can keep browsing in the MoveMate mobile app.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "STANISLAV HLIEBOV",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://movemate.app/exercise-mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:52.869Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b16b6884b148191adf215254279cc88": {
       "id": "plugin_asdk_app_6b16b6884b148191adf215254279cc88",
@@ -439699,7 +440268,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Benchplate is a nutrition tracker for iPhone and Mac, built for people who train. Connect it to ChatGPT to talk about your own diary and to log food without opening the app.\n\nChatGPT can read your goals and body data, any day with every entry by meal, calories, macros, 32 nutrients, water, steps, training and supplements, weekly and monthly overviews, nutrient gaps, your weight trend and the foods you eat most. Today's day is shown as a compact card with calories left, macros, water and your supplements.\n\nIf you allow it when connecting, ChatGPT can also log food and whole meals, repeat a meal from another day, log water, weight and body measurements, tick off supplements and habits, change or delete entries, and save recipes and your own foods. Packaged foods can be looked up by barcode or name in Open Food Facts.\n\nEntries wait on Benchplate's server until the app opens next, then appear in your diary. New goals are only proposals that you accept in the app.\n\nTo connect, turn on AI & Apps in Benchplate's settings and enter the code the app shows. Your data leaves iCloud only after you do this. Photos and notes are never shared, and turning the feature off deletes everything on the server at once.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Shows any day with entries by meal, calories, macros, water, steps and supplements, Summarizes your week or month against your goals, Finds nutrients you are low on across 32 nutrients, Shows your weight trend and body measurements, Logs food and whole meals, Logs the same meal as on another day, Logs water, weight and body measurements, Ticks off supplements and habits, Changes or deletes diary entries, Looks up packaged foods by barcode or name in Open Food Facts, Saves recipes and your own foods, Proposes new goals that you accept in the app",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Richard Marschner",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://connect.benchplate.com/?lang=en"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:54.788Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b18ea3f68848191bbb48e4b63c82ef7": {
       "id": "plugin_asdk_app_6b18ea3f68848191bbb48e4b63c82ef7",
@@ -439714,7 +440316,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Nursing Mastery helps you find the right nursing job, know what it should pay, and decide your next move.\n\nAsk in your own words and get current US openings for RNs, LPN/LVNs, nurse practitioners, CRNAs, nurse midwives and CNAs. Narrow them by city or state, specialty, shift, setting, schedule and the experience a posting asks for. Each result shows the pay and shift the posting states, with a link to read the whole posting and apply on nursingmastery.com.\n\nYou can also ask it to:\n- Check pay. See what current postings offer for your state, city, specialty and license, and how a rate you were quoted compares.\n- Read an offer before you sign. Get a plain read of base pay, differentials, a sign-on bonus and what you would owe back, the questions worth asking, and a message you can send to negotiate.\n- Review a nurse practitioner contract or work out productivity pay.\n- Sort out a license. Check whether a state is in the Nurse Licensure Compact, its NP practice authority and its renewal and CE rules, and plan the steps to move a license.\n- Find RN residencies, LPN/LVN residencies and NP fellowships with their application windows.\n- Get ready for what is next. Build interview questions for one unit, a plan for your first 90 days, a side-by-side of two schedules, two cities or two specialties, and options for extra income.\n\nPay figures come from the pay stated on current job postings, and each one says how many postings it rests on. Nursing Mastery answers questions and does the math. It does not apply for a job, send a message or contact an employer for you.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search current nursing jobs, Check posted nurse pay, Review job offers and NP contracts, Check license and compact rules, Find residencies and fellowships, Prepare for interviews and a new unit",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Higher Learning Technologies",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.nursingmastery.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.2.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:56.872Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0131921b088191a2962252df0d9452": {
       "id": "plugin_asdk_app_6b0131921b088191a2962252df0d9452",
@@ -439729,7 +440364,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "FORMD is a HYROX training app. This plugin brings its training engine into ChatGPT, so answers come from the same engine that writes sessions in the app.\n\nWithout an account:\n- Get a HYROX workout for today, fitted to how many weeks you are from your race, your background (new to HYROX, runner, CrossFit, experienced), the minutes you have, your equipment and an optional focus station. Add a 5K time for run paces.\n- Predict a HYROX finish time with a station-by-station breakdown from your 5K time, gender, age group and division, with optional station times of your own.\n- Look up the race: the eight stations in order, the loads per division under the 26/27 rulebook, and the Roxzone.\n\nWith a linked FORMD account:\n- See your own session for today, your plan for the next one to four weeks, and your projected finish from your saved profile. These read your personal FORMD plan; if your account doesn't include one, the tool says so.\n- Save a session to your Today screen in the FORMD app, where you can time it and log it.\n\nIntended for people training for HYROX, from first race to Pro division.\n\nLimitations: it does not book races, give medical advice, change or delete your plan, or read your workout history, heart-rate readings, HRV, sleep, check-ins or connected-device data. By default the linked tools return a summary of each session. Full sessions as written, which can include injury adjustments and heart-rate zones and can refer to recovery or check-in trends FORMD used to adjust them, are shared only if you turn that on when you connect (off by default). Inputs are numbers and fixed choices, never free text.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Build a HYROX workout, Predict a HYROX finish time, Explain HYROX stations and loads, Read your FORMD plan, Save a workout to FORMD",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FORMD APP, INC.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://tryformd.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T05:59:59.170Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b02266fb510819190b4324a53744f9f": {
       "id": "plugin_asdk_app_6b02266fb510819190b4324a53744f9f",
@@ -439744,7 +440412,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan workouts and review your training history in your BoringWise fitness account. Build and save workout plans, find exercises by equipment, and review completed sessions and recorded weight measurements. You can also preview meal entries before saving them.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "KUERSAT NAZMI ATAN",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://boringwise.com/de"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T06:00:01.127Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b17ebc1adc08191b958cd8b6aa9c78d": {
       "id": "plugin_asdk_app_6b17ebc1adc08191b958cd8b6aa9c78d",
@@ -439759,7 +440455,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Clicks connects this conversation to your own Clicks Assistant, an AI worker that operates a real computer for your organization. Hand it a task, send follow-ups and read its reply. Watch the computer it is working on, live, and take the mouse and keyboard yourself. List and open the Clicks apps your organization has published.\n\nFor people whose organization uses Clicks and has this integration switched on. You sign in with your Clicks account and reach only your own Assistant chats.\n\nA reply takes minutes, because the Assistant does the work on a real computer. Attachments, output files and ending a chat stay in the Clicks web app; every chat links back to it there.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Start and continue Assistant chats, Read the Assistant's replies, Watch and control the Assistant's computer, Open your organization's Clicks apps",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Clicks",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://clickshealth.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T06:00:03.256Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6adbeaecf7908191bd128b4ab18e81f2": {
       "id": "plugin_asdk_app_6adbeaecf7908191bd128b4ab18e81f2",
@@ -439774,7 +440503,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "Search flights between cities worldwide, compare car hire in Cyprus and at airports abroad, and plan a trip to North Cyprus.\n\n• Flights: the lowest fares seen in recent searches, by date and airline, with a ready link to live results.\n• Car hire: daily rates listed by the local company in North Cyprus, and offers at more than 50 airports and 20 holiday destinations abroad.\n• North Cyprus: hotels, airport transfers, travel guides and 1–7 day sightseeing drafts.\n\nWorks in Turkish, English, German, Russian, Greek, French, Italian, Spanish and Arabic. No account needed.\n\nFares and rates can change; the final price and availability are shown on the linked page. The plugin does not make bookings or take payment. Bookings are completed with the seller or supplier. Kıbrısyolcu may earn a commission from partner links.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Mustafa Sertel",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://asistan.kibrisyolcu.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T06:00:05.278Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af1f14a4e7c81918809230ae23af8bd": {
       "id": "plugin_asdk_app_6af1f14a4e7c81918809230ae23af8bd",
@@ -439789,7 +440551,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-22T05:59:09.161Z",
       "firstSeenAt": "2026-12-22T05:59:09.161Z",
-      "information": []
+      "detailDue": false,
+      "description": "BankTCG looks up current market prices for Pokémon, Yu-Gi-Oh!, Magic: The Gathering, One Piece, Disney Lorcana, Riftbound, Gundam and Harry Potter (2001–02) trading cards — ungraded (raw), PSA 9 and PSA 10, in US dollars — and lists upcoming trade shows and card shows.\n\nAsk for a card by name, number or set (\"What's Charizard ex 199 from 151 worth?\", \"PSA 10 Elsa Spirit of Winter 207 price\") and get the best matches with all three prices and a link to the card's page on banktcg.com, which carries its price history. Ask about events (\"Card shows in Melbourne this month\", \"TCG trade shows in Singapore\") and get upcoming shows with dates and venues.\n\nWho it's for: collectors pricing a card before they buy, sell or grade it, and anyone looking for a card show nearby.\n\nLimitations: prices are market estimates based on recent sales, not offers to buy or sell. Trade shows cover Australia, Singapore, the United States, Japan, Thailand, Hong Kong and Indonesia. Product releases cover Pokémon in Australia only. Sports cards are not covered. Read-only: no account, no portfolio access, no purchasing.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Card price lookup, Trade show finder, Pokémon release calendar",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "BankTCG",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Entertainment",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.banktcg.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-22T06:00:07.244Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -572194,23 +572989,23 @@
     "runId": "50985280939",
     "runAttempt": "1",
     "startedAt": "2026-12-22T05:57:01.776Z",
-    "updatedAt": "2026-12-22T05:59:09.180Z",
+    "updatedAt": "2026-12-22T06:03:36.498Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 30,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6452,
-      "details": 6427,
+      "details": 6452,
       "translated": 3402,
       "missing": 21,
       "removed": 1548,
-      "pendingDetails": 1169,
+      "pendingDetails": 1143,
       "pendingTranslations": 3050
     }
   }
