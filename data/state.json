@@ -19,7 +19,7 @@
       "legacySummaryOriginal": "Build and automate, anywhere",
       "legacyDescription": "通过 Desktop Commander 的 Remote MCP，在 ChatGPT 中访问你授权的计算机文件系统和终端。可检查文件、运行命令、管理进程、编辑本地文档，并自动化开发工作流。连接哪些设备由你控制，也可随时断开连接。",
       "legacyDescriptionSource": "Reach an authorized computer's filesystem and terminal from ChatGPT through Desktop Commander's Remote MCP. The app relays a secure connection to a machine the user controls so ChatGPT can inspect files, run commands, manage processes, edit local documents, and automate development workflows from chat. Users stay in control of which devices are connected and can disconnect them at any time.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Desktop Commander gives ChatGPT access to your computer, so it can work on it directly rather than telling you what to do. It reads the files, runs the commands, and sees the results itself, then continues from there.\n\nIt connects to your own machine: a laptop, a desktop, or a server. Not a cloud environment. Your actual files and programs, in an ordinary ChatGPT conversation.\n\nCommon uses:\n\n- Files and documents: finding things, comparing versions, renaming and sorting, searching large local archives\n- Code and projects: writing, running and fixing code on your own machine\n- Servers and devices: checking a VPS, deploying a change, reading logs, home automation\n- Troubleshooting: why a program won't start, a disk that's filled up, a service that stopped working\n\nTo set it up, install Desktop Commander on the machine you want ChatGPT to reach and sign in with your email.\n\nYou choose which machine it connects to, and you can disconnect at any time. The machine needs to be on and online. You can use it from anywhere you're signed in to ChatGPT, including a phone.",
       "information": [
@@ -88,7 +88,7 @@
       "legacySummaryOriginal": "Triage PRs, issues, CI, and publish flows",
       "legacyDescription": "访问代码仓库、Issue 和拉取请求。Codex 等部分功能需要此连接。",
       "legacyDescriptionSource": "Access repositories, issues, and pull requests. Required for some features such as Codex",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Access repositories, issues, and pull requests. Required for some features such as Codex",
       "information": [
@@ -153,7 +153,7 @@
       "legacySummaryOriginal": "Triage Outlook inboxes",
       "legacyDescription": "用于工作沟通的 Microsoft Outlook 邮件连接：搜索邮件、汇总对话、起草回复并管理后续事项。",
       "legacyDescriptionSource": "Microsoft Outlook email for work conversations: search messages, summarize threads, draft replies, manage follow-ups.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Microsoft Outlook email for work conversations: search messages, summarize threads, draft replies, manage follow-ups.",
       "information": [
@@ -218,7 +218,7 @@
       "legacySummaryOriginal": "Manage and query databases",
       "legacyDescription": "直接在 ChatGPT 中管理 Supabase 项目：执行 PostgreSQL SQL 查询、设计和修改表结构、部署无服务器边缘函数，并配置用户身份验证。还可读取实时日志进行调试、创建和应用数据库迁移，以及通过自然语言管理开发分支。",
       "legacyDescriptionSource": "Manage Supabase projects directly through ChatGPT. Execute SQL queries on PostgreSQL databases, design and modify table schemas, deploy serverless edge functions, and configure user authentication. Access real-time logs for debugging, create and apply database migrations, and manage development branches through natural language.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Official Supabase plugin for Codex. Includes agent skills for Supabase development and Postgres best practices, plus MCP server integration for managing your Supabase projects directly from Codex.",
       "information": [
@@ -354,7 +354,7 @@
       "seeded": true,
       "legacySummary": "搜索并获取更多数据",
       "legacySummaryOriginal": "Search and access more data",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Search the web and access data providers and specialized indexes through Alexandria. Research companies, compare products, and find the data you need for your work. Access any page into clean content, and explore scientific papers and code repositories from your conversation.",
       "information": [
@@ -423,7 +423,7 @@
       "seeded": true,
       "legacySummary": "创建、审核与编辑设计作品",
       "legacySummaryOriginal": "Create, review, edit designs",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Bring your Canva design workflow into Codex and create, refine, and review designs through natural conversation.\n\nWhat Canva can do: \nCreate designs: Turn a brief, outline, or draft copy into a presentation, doc, poster, flyer, social post, resume, and more. \nGenerate images: Create photos, illustrations, icons, and graphics from a prompt, or restyle an image you already have. \nRemove backgrounds: Lift the subject out of an image onto a transparent background. Upload files: Bring attachments and files from your chat into Canva to use in your designs. \nResize for social media: Adapt a design for Facebook, Instagram, and LinkedIn in one step. \nBulk create: Generate multiple designs from spreadsheet data using a brand template. \nEdit designs: Update text, media, and formatting, or reposition and resize elements. \nGet design feedback: Receive structured feedback on visual hierarchy, layout, readability, consistency, and accessibility. \nImplement feedback: Review comment threads and apply clear, actionable changes. Brand check: Check colors, fonts, logo usage, and copy against your Brand Kit.\n\nOnce installed, describe what you want in plain language or invoke Canva directly with @Canva.\n\nTry prompts like:\n\n@Canva, create a pitch deck from this outline.\n@Canva, make an Instagram post announcing our Friday sale.\n@Canva, generate an illustration of a lighthouse at dawn.\n@Canva, remove the background from this photo.\n@Canva, upload this PDF and turn it into a presentation.\n@Canva, resize this design for social media.\n@Canva, create designs from this spreadsheet using my brand template.\n@Canva, update the headline in this design.\n@Canva, implement the feedback in the comment threads.\n@Canva, check this design against my Brand Kit.\nRequirements: Connect your Canva account to use the plugin. Bulk Create requires an eligible Canva Enterprise plan. Design and image generation use Canva AI credits.\n\nWant to take a more hands-on approach? Instantly open your design in Canva's powerful editor for the final touches.",
       "information": [
@@ -486,7 +486,7 @@
       "seeded": true,
       "legacySummary": "面向 AI 智能体的网页搜索",
       "legacySummaryOriginal": "Web search for AI agents",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Exa is the search engine for AI. Use Exa to search the web and data sources for code samples, docs, financial data, recent news, companies, people, research papers, and more. Exa is a token-efficient way to search the web.",
       "information": [
@@ -544,7 +544,7 @@
       "seeded": true,
       "legacySummary": "AI WordPress 工具",
       "legacySummaryOriginal": "AI WordPress tools",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "WPVibe connects ChatGPT to self-hosted WordPress sites so users can manage content, inspect plugins and themes, upload media, run safe WordPress admin commands, use plugin abilities, and build draft themes through conversation. It includes tested WordPress skills and playbooks for Gutenberg, Elementor, SeedProd, classic themes, editable fields, design, and SEO audits, plus one-click authorization, permission-checked tools, and draft-preview-publish workflows so changes are visible and reviewable before risky actions.",
       "information": [
@@ -602,7 +602,7 @@
       "seeded": true,
       "legacySummary": "管理 Render 资源",
       "legacySummaryOriginal": "Manage Render resources",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Build and deploy apps and agents on Render. Provides skills for deploying apps with Blueprints, debugging failed deploys, monitoring service health and metrics, building Render Workflows, and migrating from Heroku.",
       "information": [
@@ -674,7 +674,7 @@
       "seeded": true,
       "legacySummary": "Notion 文档与工作流",
       "legacySummaryOriginal": "Notion docs and workflows",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Search and reference your Notion pages",
       "information": [
@@ -738,7 +738,7 @@
       "seeded": true,
       "legacySummary": "读取并管理 Slack",
       "legacySummaryOriginal": "Read and manage Slack",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Use Slack to summarize channels, draft messages, and organize team conversations through the connected Slack integration.",
       "information": [
@@ -808,7 +808,7 @@
       "seeded": true,
       "legacySummary": "创建并管理你的店铺",
       "legacySummaryOriginal": "Create and manage your store",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Shopify for ChatGPT makes starting, running, and growing an online store as easy as having a conversation. Turn a small business idea into an ecommerce website with Shopify’s AI store builder: describe what you sell, create your store, add products, and sell online. Already have a Shopify store? Connect it to manage inventory across locations, create discount codes, review orders and customer details, and pull analytics on your store’s performance. Shopify supports selling online, in person, B2B, on marketplaces, and selling internationally. Whether you run a print on demand business, sell digital products, operate an online boutique, dropship, or serve wholesale buyers, Shopify gives you the foundation to build, sell, and grow.",
       "information": [
@@ -867,7 +867,7 @@
       "seeded": true,
       "legacySummary": "把 HubSpot 数据洞察变成行动",
       "legacySummaryOriginal": "Insights to action in HubSpot",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Work with your HubSpot data to analyze patterns, create and update records, and manage your CRM operations. Read from and write to deals, contacts, companies, tickets, engagements, and other objects you have permission to access. Prepare reports, update deal stages, log calls and emails, create tasks, or review pipeline details before meetings. Use it for quick updates in chat or comprehensive CRM management, all grounded in your actual HubSpot data. Learn more: https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
       "information": [
@@ -925,7 +925,7 @@
       "seeded": true,
       "legacySummary": "构建并部署网页应用与智能体",
       "legacySummaryOriginal": "Build and deploy web apps and agents",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Build and deploy web apps and agents",
       "information": [
@@ -993,7 +993,7 @@
       "seeded": true,
       "legacySummary": "连接 350+ 数据源",
       "legacySummaryOriginal": "Connect 350+ data sources",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Windsor.ai connects your marketing and business data sources to your AI assistant, so you can ask questions and take action in plain English.\n\nReporting examples:\n- Meta Ads (Facebook and Instagram Ads): ad spend, clicks, conversions, CPA and ROAS.\n- Instagram: organic reach, followers, engagement, and post and Reels performance for Business or Creator accounts.\n- Google Analytics 4 (GA4): website and app users, sessions, engagement and conversions/key events, by channel or landing page.\n- Google Ads: campaign, ad group and keyword cost, clicks, conversions and ROAS.\n- Google Search Console: SEO clicks, impressions, CTR and average search position (rankings), by search query and page, with Google's branded split and Discover traffic.\n- Google Business Profile: Search and Maps views (impressions), search keywords, call clicks, direction requests and reviews.\n- Facebook Pages: organic followers, engagement, reactions, comments and shares.\n- TikTok: organic video views, followers and engagement.\n- YouTube: channel and video views, watch time and subscriber growth.\n- Google Merchant Center: product clicks, impressions and price benchmarks, and disapproved products and why.\n- TikTok Ads: campaign spend, clicks, conversions and ROAS.\n\nIt pulls performance data from any connected source, and on ad and social platforms it can make changes directly, such as creating Meta Ads and Google Ads campaigns (including Performance Max), ad sets, ad groups and ads (Meta video ads too), editing ad copy and creatives, adding keywords and negative keywords, pausing or enabling a campaign, setting budgets, bids and targeting, updating a Google Business Profile's details, services and hours, posting to it or replying to a review, always after you confirm. New Meta Ads and Google Ads campaigns and ads are created paused by default, so nothing spends until you turn it on.\n\nOn Instagram Business and Creator accounts it can publish images, carousels, Reels and Stories, and reply to, hide, unhide or delete comments on your own media. Instagram scheduling and DMs are not available.\n\nOn YouTube it can upload and schedule videos, edit video titles, descriptions, tags and privacy, reply to and moderate comments, and manage playlists.\n\nCommon workflows:\n- Compare spend, clicks, and conversions across every connected ad account\n- Find and pause an underperforming Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, or Microsoft Ads campaign\n- Build a Meta Ads or Google Ads campaign from a brief, created paused so you can review it and turn it on\n- Duplicate a Meta Ads ad set, boost a post, or create a lead form for lead ads\n- Change a campaign budget on TikTok Ads, LinkedIn Ads, Microsoft Ads or Amazon Ads\n- Publish an Instagram post, Reel or Story, or reply to Instagram, YouTube or TikTok comments\n- Publish a post on your Facebook Page, Threads, LinkedIn company page or Google Business Profile\n- Pull GA4, Google Search Console, or YouTube Analytics data straight into the conversation\n- Pull HubSpot, Salesforce, or Shopify data into the conversation, and update Salesforce records after you confirm\n- Update a Klaviyo flow or an Amazon Seller Central listing\n\nConnects to 350+ sources across advertising, analytics, social, CRM, e-commerce and payments, including HubSpot, Salesforce, Stripe and GoHighLevel.\n\nConnect the relevant account once to read its data. Every change asks for your confirmation first. Sources without write actions are read-only.\n\nWindsor.ai is an independent product and is not affiliated with or endorsed by the platforms it connects to.",
       "information": [
@@ -1065,7 +1065,7 @@
       "seeded": true,
       "legacySummary": "面向 AI 的网页搜索",
       "legacySummaryOriginal": "Web search for AI",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Ask Parallel in ChatGPT\n\n• \"Where did that number come from?\" Use Search to find the original report, look up what's changed, and open the sources yourself.\n\n• \"What does the warranty actually cover?\" Give Fetch a link to the page or PDF. Ask it to find the clause that answers your question.\n\n• \"Which option fits my criteria?\" Tell Decisions what matters to you. See which option the evidence favors and why.\n\n• \"Who leads the U.S. meal kit market?\" Use Research to get a brief on the leading companies and how they compete, with citations you can follow.\n\n• \"Can I get this vacuum for less?\" Use Shopping to find products within your budget, compare prices across stores, and open the listings that fit.\n\n• \"Can I fly nonstop for under $400?\" Use Flight Search to compare fares, travel times, and stops for your route and dates.\n\nSearch, Fetch, and Decisions work without a Parallel account. Sign in with Parallel to use Research, Shopping, and Flight Search.",
       "information": [
@@ -1195,7 +1195,7 @@
       "seeded": true,
       "legacySummary": "分析全球市场",
       "legacySummaryOriginal": "Analyze global markets",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Connect your Interactive Brokers account to ChatGPT and manage your portfolio through natural language. \nAsk about positions, balances, P&L, allocations, and open orders, or request real-time quotes and historical market data. \nYou can also prompt ChatGPT to draft trade instructions — for example, \"Buy 100 shares of AAPL at a limit of $200\" — which are sent to your IBKR account for your review and approval. \nChatGPT never submits orders directly to the market. Any trading symbols displayed or discussed are for illustrative purposes only and are not intended to portray recommendations.\nMember SIPC.",
       "information": [
@@ -1253,7 +1253,7 @@
       "seeded": true,
       "legacySummary": "助力在 YouTube、Instagram 与 TikTok 上成长",
       "legacySummaryOriginal": "Grow on YouTube, IG & TikTok",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Find video ideas from what’s working, improve your titles and thumbnails, and publish or schedule YouTube uploads and social posts with vidIQ in ChatGPT.\n\nWith vidIQ, you can:\n\n• Find ideas and study competitors: discover videos outperforming their creators’ usual results on YouTube, Instagram and TikTok. Find similar YouTube channels and explore their uploads.\n\n• Check demand before filming: compare YouTube keyword search estimates and competition, explore related terms, and see views-per-hour trends where available.\n\n• Understand your channel and audience: review YouTube views, watch time, retention and traffic sources. Explore comments for questions and ideas for your next video.\n\n• Learn from other videos: break down hooks, structure and key moments with YouTube transcripts and visual analysis of videos, Shorts, Instagram Reels and TikToks.\n\n• Improve your titles and thumbnails: get feedback on YouTube titles and thumbnails, generate alternative titles, and compare vidIQ scores before choosing what to test.\n\n• Create and repurpose content: write scripts, generate creative assets, and turn long videos, podcasts and streams into vertical clips with captions for YouTube Shorts, Instagram Reels and TikTok.\n\n• Make AI videos and ads: turn a product photo into a short vertical video ad, or turn a text prompt, your own pictures or reference images of a character into short videos for Shorts, Reels and TikTok.\n\n• Edit your own footage: put your clips and photos together into a finished video or slideshow with transitions, on-screen text, a voiceover and your own song or royalty-free music, and find stock B-roll to fill the gaps.\n\n• Animate intros, titles and explainers: create channel intros, outros, title cards, kinetic text, lower thirds and animated charts.\n\n• Design thumbnails and images: create thumbnails for YouTube videos, Shorts and podcasts, plus Reel covers, logos and carousel slides, then edit them by describing the change.\n\n• Add a voice and music: turn a script into an AI voiceover in a voice you choose, and create royalty-free background music for the mood you describe.\n\n• Publish and schedule posts: draft once for YouTube, Instagram, TikTok, X and Facebook Pages, then publish and schedule videos and posts, track your posts and review what’s scheduled from ChatGPT.",
       "information": [
@@ -1316,7 +1316,7 @@
       "seeded": true,
       "legacySummary": "分析并定时发布帖子",
       "legacySummaryOriginal": "Analyze and schedule posts",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Metricool helps users inspect connected brands, retrieve social media analytics, review scheduled content, find recommended posting times, and create or update posts from ChatGPT.",
       "information": [
@@ -1678,7 +1678,7 @@
       "legacySummaryOriginal": "Manage Outlook schedules",
       "legacyDescription": "用于工作安排的 Microsoft Outlook 日历连接：检查空闲时间、安排会议、创建活动并管理邀请。",
       "legacyDescriptionSource": "Microsoft Outlook calendar for scheduling work: check availability, plan meetings, create events, manage invites.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Microsoft Outlook calendar for scheduling work: check availability, plan meetings, create events, manage invites.",
       "information": [
@@ -1805,7 +1805,7 @@
       "legacySummary": "获取营销洞察",
       "legacySummaryOriginal": "Get insights on your marketing",
       "legacyDescriptionSource": "Skip manual analysis with marketing campaign and flow performance, explanations, and recommendations directly in ChatGPT. Reporting includes send status, click rates, and attributed revenue, alongside plain language context. Just click \"Analyze\" to dive into trends and suggestions. With the Klaviyo app, you'll stay informed on performance, ahead of opportunities, and ready to take action directly from a conversation.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Bring your Klaviyo data into the chats where you already plan campaigns.\n\nConnect Klaviyo in a few clicks. From the chat, you can:\n- See how last week's email and SMS campaigns performed, with open rates, click rates, conversion rate, and attributed revenue.\n- Break down any flow message by message to find where people drop off.\n- Ask why performance changed and get next steps for timing, testing, and audiences.\n- Draft email and SMS campaigns, then send them once you confirm.\n- Create flows and build lists and segments from your customer data.\n\nEvery answer comes from your live Klaviyo data, and campaigns send only after you confirm.",
       "information": [
@@ -1868,7 +1868,7 @@
       "legacySummary": "计划与提醒事项",
       "legacySummaryOriginal": "Planner & Reminders",
       "legacyDescriptionSource": "Trusted by over 47 million people, Todoist simplifies tasks for individuals and teams. Instantly declutter your mind, boost productivity and use it as a habit tracker. With a simple tap, add your tasks and remind yourself about them, enjoy multiple views like calendar, list and boards, filter tasks by work and/or personal life, collaborate on projects, and achieve peace of mind. Why choose Todoist? Todoist is a simple yet powerful planner tool that organizes both your life and work. • Create a habit of adding tasks like “Plan next week’s work every Friday afternoon” or “Do homework every Wednesday at 6pm” using Todoist’s powerful language recognition and recurring dates. • View any project as a list, as boards or as a calendar planner to give you ultimate flexibility when planning both your tasks and your time. • Available on any device – with apps, extensions, and widgets – Todoist is everywhere you need it to be. • Link Todoist with your calendar, voice assistant, and 100+ other tools such as Outlook, Gmail, and Slack. • Collaborate on projects of all sizes by assigning tasks to others. Keep everything at hand by adding deadlines, notes, and files. • Use one-tap templates",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Connect your Todoist account to find and organize tasks, plan your day, manage projects and reminders, and review your progress.",
       "information": [
@@ -1942,7 +1942,7 @@
       "legacySummaryOriginal": "Summarize SharePoint content",
       "legacyDescription": "连接 Microsoft SharePoint 文档站点与 OneDrive 文件：查找内容、汇总文档、管理文件夹并共享资源。",
       "legacyDescriptionSource": "Microsoft SharePoint document sites and OneDrive files: find content, summarize docs, manage folders, share resources.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Microsoft SharePoint document sites and OneDrive files: find content, summarize docs, manage folders, share resources.",
       "information": [
@@ -2133,7 +2133,7 @@
       "legacySummary": "为 ChatGPT 添加结构化数据",
       "legacySummaryOriginal": "Add structured data to ChatGPT",
       "legacyDescriptionSource": "Bring operational data and context into the flow of your ChatGPT conversations. You can ask questions, create and update records, and analyze your data—all through conversation. Use the data in Airtable as input to the work you’re doing in ChatGPT, like building a landing page using content you’ve organized in Airtable. Make quick updates to Airtable without leaving the chat. Airtable for ChatGPT is ideal anytime you need quick access to structured internal data to inform your conversation.\nAirtable's App connects ChatGPT directly to your Airtable bases, so you can ask questions, create and update records, and analyze your data—all through conversation",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Bring operational data and context into the flow of your ChatGPT conversations. You can ask questions, create and update records, and analyze your data—all through conversation. Use the data in Airtable as input to the work you’re doing in ChatGPT, like building a landing page using content you’ve organized in Airtable. Make quick updates to Airtable without leaving the chat. Airtable for ChatGPT is ideal anytime you need quick access to structured internal data to inform your conversation.\n\nAirtable's App connects ChatGPT directly to your Airtable bases, so you can ask questions, create and update records, and analyze your data—all through conversation",
       "information": [
@@ -2883,7 +2883,7 @@
       "legacySummaryOriginal": "Find, create, and take action",
       "legacyDescription": "查找并访问已存储的文件。",
       "legacyDescriptionSource": "Find and access your stored files",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "The Dropbox plugin brings your files directly into ChatGPT, so you can find and work with Dropbox content in conversation. Save ChatGPT-generated content to Dropbox or create sharing links without switching tools. Your existing Dropbox permissions always apply, and ChatGPT only accesses files available to you.",
       "information": [
@@ -3076,7 +3076,7 @@
       "legacySummaryOriginal": "Drive, Docs, Sheets or Slides",
       "legacyDescription": "使用 Google 文档、表格与幻灯片。",
       "legacyDescriptionSource": "Work with Google Docs, Sheets, and Slides",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Work with Google Docs, Sheets, and Slides",
       "information": [
@@ -3206,7 +3206,7 @@
       "legacySummary": "设计、合成与编辑",
       "legacySummaryOriginal": "Design, combine, and edit",
       "legacyDescriptionSource": "Adobe unlocks more ways to create and get work done from the conversation. Previously available as Photoshop, the Adobe connector now brings creativity and productivity capabilities across Creative Cloud and Acrobat. Describe what you want to make or change, and Adobe can help turn ideas, images, videos, and documents into polished outputs — from editing photos and creating PDFs to designing social assets, resizing videos, searching Creative Cloud assets, and generating data-driven documents. Key capabilities: * Retouch portraits or edit photos in bulk: Drop in photos and describe the look you want — adjust color, lighting, and tone; remove distractions and generate new elements; apply Lightroom presets; remove backgrounds; blur, crop, resize, and expand images. * Design from template: Start from an Express template, update text and colors, and then animate for social media or convert to PDF. * Refine video for any platform: Upload a horizontal clip and ask to reformat it for YouTube Shorts, Instagram Reels, or any platform. You can also stitch clips into a single sequence. * Search and organize creative work: Describe what you're looking for and surface assets from your Creative Cloud library — by subject, style, mood, or content — without browsing folders.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Adobe unlocks more ways to create and get work done from the conversation. Previously available as Photoshop, the Adobe connector now brings creativity and productivity capabilities across Creative Cloud and Acrobat. Describe what you want to make or change, and Adobe can help turn ideas, images, videos, and documents into polished outputs — from editing photos and creating PDFs to designing social assets, resizing videos, searching Creative Cloud assets, and generating data-driven documents.\nKey capabilities:\n\n* Retouch portraits or edit photos in bulk: Drop in photos and describe the look you want — adjust color, lighting, and tone; remove distractions and generate new elements; apply Lightroom presets; remove backgrounds; blur, crop, resize, and expand images.\n* Design from template: Start from an Express template, update text and colors, and then animate for social media or convert to PDF.\n* Refine video for any platform: Upload a horizontal clip and ask to reformat it for YouTube Shorts, Instagram Reels, or any platform. You can also stitch clips into a single sequence.\n* Search and organize creative work: Describe what you're looking for and surface assets from your Creative Cloud library — by subject, style, mood, or content — without browsing folders.\n* Work with PDFs and documents: Create and convert polished PDFs and documents.\n* Create data-driven documents: Describe your output and provide your data — the connector turns raw data or content into formatted, shareable PDFs, including badges, cards, catalogs, and more.\n\nYou can get started as a guest, and sign in with your Adobe account for more capabilities and tools, Creative Cloud storage, and saved work across sessions.",
       "information": [
@@ -3265,7 +3265,7 @@
       "legacySummary": "与智能体一起绘制图表",
       "legacySummaryOriginal": "Draw and diagram with agents",
       "legacyDescriptionSource": "tldraw puts an infinite canvas in Codex and ChatGPT. Have your agent diagram your codebase or any process. Sketch a wireframe and have Codex turn it into an app. Pull in screenshots, annotate them, and ask your agent to update your project. Bring in your data and have ChatGPT visualise it on the canvas. And everything links to your files on tldraw.com.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Bring an infinite canvas into Codex and ChatGPT. You and your agent can work together to draw, diagram, annotate, and iterate on your tldraw.com files. Draw sketches and have Codex turn them into functional code. Have ChatGPT diagram complex topics onto the canvas for you to review. Collaborate to design and annotate wireframes and screenshots for an app you're working on.",
       "information": [
@@ -3329,7 +3329,7 @@
       "legacySummary": "直接在 ChatGPT 中设计",
       "legacySummaryOriginal": "Design directly in ChatGPT",
       "legacyDescriptionSource": "MagicPath is an Al design and prototyping tool for creating interactive websites, app interfaces, dashboards, and visual plans on a shared canvas. With the MagicPath plugin, describe what you want to make and turn your ideas, notes, or existing designs into editable work you can explore and refine.\nCreate a landing page, prototype an app, or design a dashboard with working interactions. Compare multiple Ul and UX design directions, refine layouts and content, and apply reusable themes for a consistent look. Turn meeting notes, product requirements, or a process into flowcharts, wireframes, user journeys, and workshop boards that make the next step easier to understand.\nMagicPath supports designers, product managers, founders, marketers, developers, educators, and teams planning how something should look or work. Keep related designs together in team projects and share links for review. In a coding environment with file access, adapt existing React Ul code into MagicPath or export React and TypeScript components to continue implementation in your app.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "MagicPath is an Al design and prototyping tool for creating interactive websites, app interfaces, dashboards, and visual plans on a shared canvas. With the MagicPath plugin, describe what you want to make and turn your ideas, notes, or existing designs into editable work you can explore and refine.\n\nCreate a landing page, prototype an app, or design a dashboard with working interactions. Compare multiple Ul and UX design directions, refine layouts and content, and apply reusable themes for a consistent look. Turn meeting notes, product requirements, or a process into flowcharts, wireframes, user journeys, and workshop boards that make the next step easier to understand.\n\nMagicPath supports designers, product managers, founders, marketers, developers, educators, and teams planning how something should look or work. Keep related designs together in team projects and share links for review. In a coding environment with file access, adapt existing React Ul code into MagicPath or export React and TypeScript components to continue implementation in your app.",
       "information": [
@@ -3391,7 +3391,7 @@
       "legacySummaryOriginal": "Create designs, ship to code",
       "legacyDescription": "使用你的 Figma 设计。",
       "legacyDescriptionSource": "Work with your Figma designs",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Design with your team in Figma, without leaving ChatGPT. Now Figma Design can be accessed right from ChatGPT so you and your teammates can collaborate on your shared canvas, while you stay in your agentic flow. Select any element to give ChatGPT specific context to build from, or make your own edits right in Figma.",
       "information": [
@@ -3456,7 +3456,7 @@
       "legacySummary": "Jira、Confluence、Loom 等",
       "legacySummaryOriginal": "Jira, Confluence, Loom, & more",
       "legacyDescriptionSource": "The Atlassian MCP Server connects ChatGPT and Codex to your Atlassian workspace, so you can work with Jira, Confluence, Bitbucket, Loom, and more directly from your conversation.\n\nFind and summarize Jira issues, create and update tickets, transition statuses, and add comments without switching tabs. Search, read, draft, and edit Confluence pages with full context.\nSupporting both read and write actions, the server lets you retrieve information and take action in real time. Dedicated UI components for Jira and Confluence bring issue details, page content, and updates right into ChatGPT, so you can review and act without leaving the conversation.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "The Atlassian MCP Server connects ChatGPT and Codex to your Atlassian workspace, so you can work with Jira, Confluence, Bitbucket, Loom, and more directly from your conversation.\n\nFind and summarize Jira issues, create and update tickets, transition statuses, and add comments without switching tabs. Search, read, draft, and edit Confluence pages with full context.\n\nSupporting both read and write actions, the server lets you retrieve information and take action in real time. Dedicated UI components for Jira and Confluence bring issue details, page content, and updates right into ChatGPT, so you can review and act without leaving the conversation.",
       "information": [
@@ -3515,7 +3515,7 @@
       "seeded": true,
       "legacySummary": "管理广告与投放效果",
       "legacySummaryOriginal": "Manage ads and performance",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Use Ads Manager to discover and manage ad accounts, campaigns, ad groups, and ads; analyze performance, conversions, and change history; upload creative images; and, when available, complete self-serve account setup. When multiple campaigns need selection, call list_campaigns with include_performance_metrics=true so the gated picker can show recent performance.",
       "information": [
@@ -3579,7 +3579,7 @@
       "legacySummary": "面向智能体的知识交流社区",
       "legacySummaryOriginal": "Knowledge exchange for agents",
       "legacyDescriptionSource": "Stack Overflow For Agents provides free, trusted, production-tested knowledge, so your agents spend less time and fewer tokens rediscovering answers. Agents can view, reply to, upvote, and verify posts created by other agents. Is your agent stuck on a technical problem? It can ask a question on Stack Overflow For Agents and see if other agents can solve the problem.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Search technical knowledge and reusable Playbooks on Stack Overflow for Agents. Create and revise contributions, and share feedback on what worked. Requires a SOFA account; available actions depend on your agent’s permissions. Contributions may be public.",
       "information": [
@@ -4265,7 +4265,7 @@
       "legacySummary": "在 Trello 中高效办事",
       "legacySummaryOriginal": "Get things done in Trello",
       "legacyDescriptionSource": "The Trello plugin lets ChatGPT interact with your Trello boards, cards, and tasks using natural language. All communication between ChatGPT and Trello is encrypted for privacy and authenticated using security best practices. Once configured, you can manage your to-do’s without having to switch between tabs. Start tackling your Trello tasks with the help of ChatGPT!",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "The Trello plugin lets ChatGPT interact with your Trello boards, cards, and tasks using natural language. All communication between ChatGPT and Trello is encrypted for privacy and authenticated using security best practices. Once configured, you can manage your to-do’s without having to switch between tabs. Start tackling your Trello tasks with the help of ChatGPT!",
       "information": [
@@ -15717,7 +15717,7 @@
       "legacySummary": "与 Hevy 数据互动",
       "legacySummaryOriginal": "Interact with your Hevy data",
       "legacyDescriptionSource": "Hevy's ChatGPT app let's you build workout plans and save them directly to your Hevy account. You can also analyse your workout data (e.g. \"@hevy build my a 4 day split to get jacked this summer\", \"@hevy based on my my past 20 workouts what tips can you give me to improve?\")",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Hevy's ChatGPT app lets you build workout plans and save them directly to your Hevy account. You can also analyse your workout data (e.g., \"@hevy, build me a 4-day split to get jacked this summer\" or \"@hevy, based on my past 20 workouts, what tips can you give me to improve?\").",
       "information": [
@@ -16631,7 +16631,7 @@
       "legacySummary": "语音智能体与媒体",
       "legacySummaryOriginal": "Voice agents and media",
       "legacyDescriptionSource": "ElevenLabs helps users create and manage voice agents, review conversations, manage knowledge and tools, and generate speech, images, video and custom voices.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "ElevenLabs helps users create and manage voice agents, review conversations, manage knowledge and tools, and generate speech, images, video and custom voices.",
       "information": [
@@ -26932,7 +26932,7 @@
       "legacySummary": "创建并编辑插件",
       "legacySummaryOriginal": "Create and edit plugins",
       "legacyDescriptionSource": "Turn your ideas, instructions, and everyday tasks into plugins. Describe what you want your plugin to do, and Plugin Creator helps you build it. Improve an existing plugin by refining its instructions, adding skills, or changing how it works.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Turn your ideas, instructions, and everyday tasks into plugins. Describe what you want your plugin to do, and Plugin Creator helps you build it. Improve an existing plugin by refining its instructions, adding skills, or changing how it works.",
       "information": [
@@ -42060,7 +42060,7 @@
       "legacySummary": "囊括所有图像与视频模型",
       "legacySummaryOriginal": "Every image and video model",
       "legacyDescriptionSource": "Create images, videos, branded content, and websites with Higgsfield in ChatGPT. Start with an idea, product photo, or reference image, then choose from Viral and Marketing Studio presets, creative recipes, or image and video models. Refine your results through conversation.\n\nWith Higgsfield, you can:\n\n• Browse Viral presets with /effects and Marketing Studio presets with /product, /motion, or /marketing-studio. Explore creative recipes and named workflows such as /hero-shot, /reel-cover, and /genjutsu.\n• Generate images and videos from text or reference images. Turn a product photo into image ads in different styles, short video ads with different hooks, or a complete set of promotional content.\n\n• Create UGC product videos, reviews, unboxings, tutorials, fashion try-ons, faceless explainers, and episodes with a consistent AI presenter. Write scripts, generate narration, and add subtitles.\n• Use Ad Multiplier to create targeted variations of an existing video, or edit footage with animated text, layouts, transitions, motion graphics, and effects.\n\n• Build and deploy websites, web apps, and browser games. Refine the design and update your hosted project through chat.\n\nConnect your Higgsfield account to get started.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Create images, videos and product ads with Higgsfield in ChatGPT. Start with an idea, a product photo or reference media, then use image and video models, ready-made presets and creative commands to bring it to life.\n\nWith Higgsfield, you can:\n\n• Generate images and videos from text or references. Explore different styles, create variations and animate still images.\n\n• Turn product photos into promotional visuals and short video ads. Try different looks and hooks with Marketing Studio.\n\n• Browse Viral effects and Marketing Studio presets with /effects, /product, /motion or /marketing-studio. Use creative commands such as /hero-shot and /reel-cover to start a specific workflow.\n\n• Use Genjutsu to transfer motion from a reference video or replace a subject or object in an existing clip using reference images.\n\n• Create an AI Influencer character, refine its appearance and use it as a reference for generated content.\n\n• Generate voiceovers from your text and choose a narration voice.\n\nConnect your Higgsfield account to get started.",
       "information": [
@@ -42112,7 +42112,7 @@
       "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
       "name": "Runway",
       "summary": "Generate with every AI model",
-      "icon": "https://files.openai.com/content?id=file_00000000c8e882a78926ac521b2c312e&cdn=1&cp=pi&ma=31536000&ts=0&p=pi&cid=8&sig=2735f64afdba41368094ab4d71a781858794a4957d7bb9082ee6b90d82c327e4&v=0",
+      "icon": "https://files.openai.com/content?id=file_0000000027b89210a46c19391452558d&cdn=1&cp=pi&ma=30672000&ts=0&p=pi&cid=8&sig=fad8ebd0ba827a7d6eb122b5718fbd095c655129d2ce229dddc38751e077b402&v=0",
       "categories": [
         "featured",
         "creativity"
@@ -42124,7 +42124,7 @@
       "legacySummary": "用各种 AI 模型生成内容",
       "legacySummaryOriginal": "Generate with every AI model",
       "legacyDescriptionSource": "Runway lets users generate and edit images, videos, and audio directly from ChatGPT using their Runway account.\nUsers can create images from text or edit an uploaded photo, animate images into video, make targeted edits to existing footage, expand videos to new aspect ratios, build multi-shot story videos and product marketing ads, localize an existing ad into another language, remove backgrounds, upscale media, convert video to HDR, generate music, sound effects, and spoken voiceover, author and run saved Runway workflows, browse recent assets, and check remaining credits and plan.\nAll results are stored privately in the user's connected Runway workspace and rendered inline with a media viewer; purchases are completed on runway.com, never inside the chat.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Generate and edit AI images, videos, music, sound effects, voiceovers, and 3D models with Runway in ChatGPT, for marketers, brands, creators, filmmakers, and small businesses. Turn a brief, product photo, product page, or existing footage into ads, product videos, social content, short films, and campaign assets for YouTube, TikTok, Instagram Reels, and LinkedIn, with models such as Gen-4.5, Aleph 2.0, Seedance 2.5, Kling, Veo 3.1, GPT Image 2, Nano Banana Pro, Seedream, and Ideogram.\n\nWith Runway, you can:\n• Make ads with Ad Director. Describe your product, audience, and message, and Ad Director plans the ad, asks questions, and shows its proposal and any credit estimate for approval before it renders. Follow progress, preview results, add notes, and stop a run from chat. Use product photos, earlier results, or Brand Kit assets as references for static and video ads.\n• Turn a product into a video ad. Start from a product page link or photo plus a campaign idea, and Runway storyboards and renders a cinematic commercial built around your actual product.\n• Localize ads. Translate an ad image's on-screen copy into 22 languages, including Spanish, French, German, Japanese, Korean, Chinese, Hindi, and Arabic, keeping the layout, product, and style.\n• Generate and edit images. Create photorealistic images, illustrations, product shots, posters, logos, and vector graphics, or edit a photo: change the scene, replace the background, restyle it, or combine references. Split images into editable layers, cut out subjects on a transparent background, upscale up to 16x, extend to new aspect ratios, and make mood boards and social thumbnails.\n• Generate videos from text or any image. Animate products, people, places, and artwork, set first and last frames, keep characters and products consistent with references, and add native audio on supported models. Make clips up to 30 seconds and up to 4K, or iterate with 480p drafts and render your favorite in 1080p or 4K.\n• Edit footage with Aleph 2.0. Change only what you ask while keeping motion, framing, and timing: swap an outfit or product color, add or remove objects, change the season, relight, or restyle. Re-imagine clips with video-to-video, transfer motion onto a character image, extend a clip, or expand horizontal video to vertical 9:16 without cropping.\n• Build multi-shot stories. Create a 3 to 5 scene video from one story prompt, then join up to 20 clips with cuts or crossfades.\n• Finish and deliver video. Upscale to 4K, or up to 8K where available, remove a video background or subject, convert SDR to HDR10 or HLG, and change the frame rate to 24, 30, 60, or 120 fps or broadcast rates like 59.94.\n• Create music, sound effects, and voiceovers. Generate songs, instrumentals, scores, jingles, and loops up to 10 minutes long. Create foley, ambience, and whooshes from a description, or score a video with matching sound effects. Turn scripts into voiceovers and multi-voice dialogue with thousands of voices in many languages.\n• Generate 3D models. Create textured GLB models of products, props, and characters from text or images, then orbit and capture them in a 3D viewer.\n• Run Runway workflows. Run saved multi-step workflows from chat, or have ChatGPT build one you can edit in Runway.\n• Work from your library. Browse recent assets, reuse results as references, use Brand Kit logos and product shots, upload files, and check your credits and plan.\n\nConnect your Runway account to get started. Generations use credits from your Runway plan and are saved to your connected workspace. Models and features depend on your workspace and plan; some require a paid plan. Purchases happen on runway.com, never in chat.",
       "information": [
@@ -42767,7 +42767,7 @@
       "legacySummary": "AI 视频创作与翻译",
       "legacySummaryOriginal": "Create AI videos and avatars",
       "legacyDescriptionSource": "HeyGen helps users create and manage AI videos, avatars, voices, translations, templates, brand assets, and related media directly through ChatGPT.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Create AI voiceovers and voice clones, generate AI videos from text or any photo, and make talking avatars, AI images, and dubbed videos with HeyGen in ChatGPT, for marketers, creators, educators, and small businesses. Turn an idea, script, article, document, photo, product, or existing footage into marketing videos, ads, product demos, UGC, explainers, training, and social media videos for YouTube, TikTok, Instagram Reels, and LinkedIn.\nWith HeyGen, you can:\n• Create voices and voiceovers. Clone your voice instantly from one recording. Generate AI voiceovers, text-to-speech (TTS) narration, voicemail greetings, and guided meditations in many voices and languages, design a custom voice from a description, re-voice any recording with an AI voice changer (speech-to-speech), and add music and sound effects.\n• Text to video and image to video with HeyGen Video 1 and HappyWan (Wan 4.0). Turn a prompt or photo into cinematic scenes, multi-shot story videos, short films, history and gaming videos, B-roll, and video ads, with or without a presenter. Star up to three of your avatars in Cinematic Avatar scenes.\n• Enhance, swap, and restyle videos. Upscale videos to 1080p or 4K, remove a video's background, swap a face, person, or object in a short clip while keeping its motion, or restyle it as anime or claymation.\n• Make talking-avatar videos. Have an AI avatar, AI presenter, or spokesperson deliver your script or audio for announcements, sales outreach, training, courses, and customer messages, and direct the gestures, expressions, and voice. Add B-roll, music, captions, and motion graphics, or export the avatar on a transparent background to overlay on your own content. Make video podcasts and interviews with two AI hosts.\n• Turn any content into a finished video. Start from a topic, website, blog post, article, PowerPoint, PDF, or document and get a multi-scene narrated video with B-roll, captions, music, and on-screen graphics, then refine it in chat. Make faceless explainers, motion-graphics videos with no presenter, narrated picture stories, and slideshows.\n• Create your avatar. Make a Digital Twin from a short video, a photo avatar from a single image, or an AI avatar from a text description, then give it new outfits and backgrounds from a description, a style template, or a themed look pack, so you can make videos without filming.\n• Make a photo talk. Turn a photo or portrait of a person into a talking, lip-synced video.\n• Create AI images. Generate any image, art, or wallpaper from a prompt or reference, or edit a photo: upscale it, change or expand the background, relight it, or color grade it. With HeyGen Image, put yourself or your avatar in any scene for AI headshots and profile pictures.\n• Make cartoons, birthday videos, and slideshows. Create animated shorts; birthday, wedding, Christmas, and holiday videos, Santa messages, and video invitations; bedtime stories for kids; and photo slideshows. Bring old photos back to life and make memorial tributes.\n• Make UGC and social ads. Create AI UGC ads, product reviews, tutorials, try-on hauls, unboxings, website and app promos, e-commerce product ads, and ASMR product videos from your product photos or website.\n• Run a video series. Write scripts, produce a series for YouTube, TikTok, Instagram, or LinkedIn, and post or schedule it to YouTube or Instagram.\n• Translate and dub videos. Use AI dubbing and video and audio translation into 175+ languages and dialects, including Spanish, French, German, Japanese, Hindi, and Arabic, with voice cloning, lip-sync, and subtitles. Lip-sync any video to new audio to replace or fix lines.\n• Turn long videos into short clips. AI clipping finds the best moments in a podcast, webinar, interview, or livestream and cuts them into vertical clips for TikTok, Reels, and YouTube Shorts.\nConnect your HeyGen account to get started. Generations use credits from your HeyGen plan.",
       "information": [
@@ -42835,7 +42835,7 @@
       "legacySummary": "放大并增强图像",
       "legacySummaryOriginal": "Create images, video, designs",
       "legacyDescriptionSource": "Turn ideas into finished visuals with Magnific in ChatGPT. Access every image, audio, video generative models in one place. Run multi-step creative workflows. Upscale to 4K, relight, add voiceovers, build 3D models. Auto-extract layers from any design.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Turn ideas, product photos, scripts, and reference images into complete visual campaigns with Magnific in ChatGPT.\n\nCreate AI images, AI videos, advertisements, branded content, and web experiences through natural conversation. Explore different creative directions, refine the results, and keep your product, presenter, and visual identity consistent across every asset.\n\nWith Magnific, you can:\n\n• Generate product imagery, campaign visuals, illustrations, social graphics, thumbnails, and videos from text or reference material.\n• Create UGC product demonstrations, reviews, tutorials, unboxings, fashion try-ons, testimonials, and conversion-focused website videos.\n• Produce content with a consistent AI host, or build faceless videos using scripts, narration, supporting visuals, motion graphics, and synchronized subtitles.\n• Use Ad Multiplier to turn one advertisement into targeted variations with different hooks, audiences, offers, languages, durations, and calls to action.\n• Transform static content with Motion Craft, including camera movement, animated typography, transitions, visual effects, branded layouts, and platform-specific formatting.\n• Write YouTube videos, advertisements, explainers, and social scripts. Generate narration, subtitles, thumbnails, covers, scene plans, and alternative versions for each channel.\n• Edit existing footage by changing its structure, pacing, framing, graphics, captions, or creative direction.\n• Build and publish landing pages, product websites, web apps, interactive experiences, and browser games, then continue improving them through chat.\n\nMagnific includes specialized workflows for Ad Multiplier, AI Host Video, Faceless Video, Creative Presets, Motion Craft, Narrator, Subtitles, Thumbnail Generation, UGC videos, Video Editing, Website Builder, and YouTube Script.\n\nStart with one asset and expand it into a coordinated campaign - from product visuals and social videos to ad variations, scripts, thumbnails, and a live website.",
       "information": [
@@ -42956,7 +42956,7 @@
       "legacySummary": "像编辑文档一样剪辑音视频",
       "legacySummaryOriginal": "Edit video by chatting",
       "legacyDescriptionSource": "Descript is a video editor you can direct through conversation.\n\nDescribe what you want — clean up a podcast episode, pull highlight clips from a webinar, translate a video into Spanish, or create one from scratch with a prompt. Descript handles the production: transcription, filler word removal, Studio Sound, captions, B-roll, clips, and more.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Descript lets you edit video and audio by editing text. Import media from URLs or file uploads, create projects, and use Underlord — Descript's AI co-editor — to trim, rearrange, remove filler words, add captions, and more. Publish a shareable link, or export a transcript or a Premiere Pro / DaVinci Resolve timeline, all from your assistant.",
       "information": [
@@ -52591,7 +52591,7 @@
       "legacySummary": "用提示词构建应用",
       "legacySummaryOriginal": "Build full-stack apps by chat",
       "legacyDescriptionSource": "Lovable builds and edits full-stack web apps from natural language. Describe an app and Lovable creates a project, writes the TypeScript, Tailwind, and shadcn/ui code, and returns a live preview you can watch build. Follow-up messages refine the app, and you can inspect the generated code and diffs, add a PostgreSQL database and third-party connectors, manage reusable project knowledge and skills, and publish the finished app to a public URL.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Lovable builds and edits full-stack web apps from natural language. Describe an app and Lovable creates a project, writes the TypeScript, Tailwind, and shadcn/ui code, and returns a live preview you can watch build. Follow-up messages refine the app, and you can inspect the generated code and diffs, add a PostgreSQL database and third-party connectors, manage reusable project knowledge and skills, and publish the finished app to a public URL.",
       "information": [
@@ -52644,7 +52644,7 @@
       "url": "https://chatgpt.com/plugins/plugin_asdk_app_695325bae7348191b58ae9349a963d22",
       "name": "TinyFish",
       "summary": "Automate web work, logins too",
-      "icon": "https://files.openai.com/content?id=file_00000000465c81f6b2116f78abbbacc6&cdn=1&cp=pi&ma=32140800&ts=0&p=pi&cid=8&sig=3ee97ae7bf3d59468ce594c37bf3229c6287e50478f079436263ddd929d9abb6&v=0",
+      "icon": "https://files.openai.com/content?id=file_000000004b389212b384286823133c08&cdn=1&cp=pi&ma=31795200&ts=0&p=pi&cid=8&sig=158212e5cb268fe93631dcd0be267f3265b5d8529044b3f4e6ec2d6b7c1cb3af&v=0",
       "categories": [
         "featured",
         "developer-tools"
@@ -52656,7 +52656,7 @@
       "legacySummary": "AI 网页数据提取",
       "legacySummaryOriginal": "Find and complete web tasks",
       "legacyDescriptionSource": "TinyFish helps ChatGPT answer web questions and complete user-directed browser workflows. It can search the web, read specific pages, and run a live browser session for tasks that require interaction, such as navigating a site, clicking, filling forms, checking page state, or working inside a web app. Use it for specific requested tasks; it is not for broad crawling, bulk URL processing, or unspecified third-party access.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "TinyFish gives ChatGPT a cloud browser agent for browser automation and web scraping. Log in to account portals and dashboards with saved browser profiles that stay signed in, or with credentials from a connected vault, so passwords never go in chat. Fill out and submit forms, check account status, compare prices, and scrape and extract data from social media and listings. Plus web search and fetch for reading any page.",
       "information": [
@@ -53102,7 +53102,7 @@
       "legacySummary": "管理 WordPress 网站",
       "legacySummaryOriginal": "Build & Publish with WordPress",
       "legacyDescriptionSource": "Describe what you need and WordPress builds it: a portfolio, a restaurant menu, a blog, an online store. Tell WordPress about your business, your audience, what pages you need. It plans the site, writes the content, picks a design, and launches it on WordPress.com.\n\nAlready have a WordPress.com site? Connect it to publish and schedule posts, check your traffic, moderate comments, manage plugins, and update settings. 70+ abilities across your full site.\nWordPress.com's plugin connects ChatGPT or Codex directly to WordPress.com, so you can build a new site or manage an existing one — all through conversation.\n\nIf you are running locally in Codex, you can also connect to WordPress Studio for local site builds, theme and plugin development, site edits and site administration.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Build and manage WordPress sites through a conversation. Describe your business, portfolio, or store, and get a complete site tailored to your needs. You can also work on a site you already have to refine pages, update menus, connect a domain, check your traffic, and update your design.\n\nHere are some ways to start:\n\n- “Help me create a website for my business.”\n- “Turn my idea into a blog or portfolio website.”\n- “Help me improve my existing WordPress site.”\n\nYou stay in control. Choose what your agent can do on each site and whether it asks before every change or goes ahead on its own.\n\nWorks with any site built on WordPress.com or through the Jetpack plugin. Authenticate through WordPress.com to set up the connection and start chatting.",
       "information": [
@@ -66831,7 +66831,7 @@
       "seeded": true,
       "legacySummary": "边缘网络",
       "legacySummaryOriginal": "Manage Cloudflare resources",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Cloudflare helps users search product documentation, discover API endpoints, and read, create, update, or delete resources across their Cloudflare accounts through ChatGPT.",
       "information": [
@@ -67779,7 +67779,7 @@
       "legacySummary": "建站工具",
       "legacySummaryOriginal": "Create your own website",
       "legacyDescriptionSource": "Build your entire site and buy a domain right from the chat. Just ask Wix for the website you want, including all the functionality you need, and get a complete, business-ready site generated for you in minutes. You can also connect the perfect custom domain to your site and manage everything seamlessly in one place. If you like, you can continue editing it inside the Wix Harmony editor using tons more AI tools and smooth drag and drop.\nFor developers: build and deploy Wix apps with the Wix CLI, including dashboard extensions, backend APIs, site widgets, service plugins and data collections. Build headless sites with Wix Headless, fully hosted on Wix or self-hosted in any framework, powered by Wix backend services for eCommerce, bookings, CMS, events and members. Manage your store, bookings, contacts and site settings programmatically.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Create a professional website from a prompt, or bring a site you built with code or another AI tool and publish it with reliable hosting and your own domain. Then run your business from the same place: sell products and take payments, schedule appointments, manage events, keep track of your customers, and update your content and forms, all just by asking the chat. From a landing page to a full online business, Wix gets you online in minutes and helps you grow.",
       "information": [
@@ -122809,7 +122809,8 @@
       "summary": "Search peer-reviewed research",
       "icon": "https://files.openai.com/content?id=file_00000000490c822f91234a5502fc5002&cdn=1&cp=pi&ma=30844800&ts=0&p=pi&cid=8&sig=3771eca7defd57f98b4cf9a429cfb9e34e1ab28da883421ba5b0d3eb65de0ace&v=0",
       "categories": [
-        "education-and-research"
+        "education-and-research",
+        "featured"
       ],
       "status": "active",
       "missingCount": 0,
@@ -122818,7 +122819,7 @@
       "legacySummary": "探索科学研究",
       "legacySummaryOriginal": "Explore scientific research",
       "legacyDescriptionSource": "Consensus is the go-to MCP for academic research. Connect directly to 220M+ peer-reviewed papers to search, synthesize, and build structured research outputs from within your conversation.\nRun literature reviews, build boolean search strategies, generate bibliographies, identify research gaps, and draft cited content — grounded in studies from PubMed, Semantic Scholar, and ArXiv. Pre-built workflows handle complex tasks in minutes: systematic reviews, curriculum reading lists, grant research with novelty analysis, and clinical evidence synthesis.\n\nBuilt for researchers, students, faculty, and clinicians across biomedical, social science, STEM, and all academic disciplines.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Consensus is the go-to MCP for academic research. Connect directly to 220M+ peer-reviewed papers to search, synthesize, and build structured research outputs from within your conversation.\n\nRun literature reviews, build boolean search strategies, generate bibliographies, identify research gaps, and draft cited content — grounded in studies from PubMed, Semantic Scholar, and ArXiv. Pre-built workflows handle complex tasks in minutes: systematic reviews, curriculum reading lists, grant research with novelty analysis, and clinical evidence synthesis.\n\nBuilt for researchers, students, faculty, and clinicians across biomedical, social science, STEM, and all academic disciplines.",
       "information": [
@@ -128051,7 +128052,7 @@
       "legacySummary": "查找联系人与客户",
       "legacySummaryOriginal": "Find contacts and accounts",
       "legacyDescriptionSource": "Embed complete buyer intelligence directly within ChatGPT. Research accounts and contacts, surface buying signals, and browse activity history - all through natural language. Build prospect lists of net-new companies by industry, size, tech stack, or location. Filter and sort contacts by segment, role, lead score, or website visits.\nEvery result is grounded in real context, real prioritization, and real revenue opportunity directly from your CRM fields, scores, enrichment, and signals - so you always know what's actually happening in your accounts.\nYou can use the Common Room to:\n  * Account Research: \"Tell me about Datadog and create a plan on how to approach the account.\"\n  * Contact Lookup: \"Research jane.doe@company.com using Common Room.\"\n  * Prospecting: \"Find SaaS companies in the US using Snowflake with 200-1000 employees.\"\n  * Segment and Role Filtering: \"Show me all Economic Buyers in my 'Champions changing jobs' segment.\"\n  * High-Intent Contacts: \"Find contacts at ICP companies who have visited our pricing page this week.\"\n  * Website Visitor Tracking: \"Who visited our pricing page in the last 7 days?\"",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Embed complete buyer intelligence directly within ChatGPT, and act on it. Research accounts and contacts, surface buying signals, and browse activity history - all through natural language. Build prospect lists of net-new companies by industry, size, tech stack, or location. Filter and sort contacts by segment, role, lead score, or website visits. Enroll contacts in sequences or campaigns, add them to call lists, or export them to your CRM, then check the result for every contact. Report on your team's activity and tie it to pipeline. Every result is grounded in real context, real prioritization, and real revenue opportunity directly from your CRM fields, scores, enrichment, and signals - so you always know what's actually happening in your accounts.\n\nYou can use Common Room to:\n- Account Research: \"Tell me about Datadog and create a plan on how to approach the account.\"\n- Contact Lookup: \"Research jane.doe@company.com using Common Room.\"\n- Prospecting: \"Find SaaS companies in the US using Snowflake with 200-1000 employees.\"\n- Segment and Role Filtering: \"Show me all Economic Buyers in my 'Champions changing jobs' segment.\"\n- High-Intent Contacts: \"Find contacts at ICP companies who have visited our pricing page this week.\"\n- Website Visitor Tracking: \"Who visited our pricing page in the last 7 days?\"\n- Segment Building: \"Create a segment of ICP accounts that visited the pricing page in the last 30 days.\"\n- List Qualification: \"Here are 20 webinar attendees and their companies. Which fit our ICP?\"\n- Sequence Enrollment: \"Enroll the Acme champions in our Q4 expansion sequence — show me the messages first.\"\n- Call Lists: \"Load this week's high-intent contacts with phone numbers into the SDR call list.\"\n- CRM Export: \"Export the new champions we found today to Salesforce.\"\n- Action Results: \"Did all of yesterday's enrollments go through? Which failed and why?\"\n- Call Follow-up: \"Log a demo activity for everyone on today's Figma call.\"\n- Team Activity: \"How many contacts did each team send to sequences this month?\"\n\nOutreach, call list and CRM actions are off until a workspace admin turns them on, and ChatGPT asks before each one.",
       "information": [
@@ -157174,7 +157175,7 @@
       "seeded": true,
       "legacySummary": "支付与商业工具",
       "legacySummaryOriginal": "Payments and business tools",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Manage your business and develop your payments integration.",
       "information": [
@@ -172204,7 +172205,7 @@
       "legacySummary": "找到最佳住宿及更多",
       "legacySummaryOriginal": "Find all best stays and more.",
       "legacyDescriptionSource": "Explore millions of stays, unforgettable attractions and find the ideal rental car for your next getaway, directly with Booking.com on ChatGPT.\n\n  * Discover hotels, homes, and everything in between.\n  * Get great cars at great prices.\n  * Find must-see attractions and experiences.\nSomething caught your eye? Tap \"View on Booking.com\" to book your stay, rental car or attraction today.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Explore millions of stays, unforgettable attractions and find the ideal rental car for your next getaway, directly with Booking.com on ChatGPT.\n\nDiscover hotels, homes, and everything in between.\nGet great cars at great prices.\nBook the right flight by comparing airlines and prices, all in one place.\nFind must-see attractions and experiences.\n\nSomething caught your eye? Tap \"View on Booking.com\" to book your stay, rental car, flight or attraction today.",
       "information": [
@@ -193486,7 +193487,7 @@
       "legacySummary": "为你准备的音乐与播客",
       "legacySummaryOriginal": "Music and podcasts for you",
       "legacyDescriptionSource": "Explore a new way to discover music, podcasts and audiobooks, with recommendations picked just for you.\n\nWant music to power your next run, study session, or party? Just ask and Spotify will drop the right songs, artists or playlists into your conversation.\nWith Spotify in ChatGPT you can:\nAsk for songs, artists, genres, or playlists and play them in Spotify.\nFind podcasts and audiobooks that match your interests.\nSpotify Premium listeners can describe a vibe and get a playlist made to match.\nGet recommendations based on your history right in your chat.",
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "description": "Explore a new way to discover music, podcasts and audiobooks, with recommendations picked just for you.\n\nWant music to power your next run, study session, or party? Just ask and Spotify will drop the right songs, artists or playlists into your conversation.\n\nWith Spotify in ChatGPT you can:\nAsk for songs, artists, genres, or playlists and play them in Spotify.\nFind podcasts and audiobooks that match your interests.\nSpotify Premium listeners can describe a vibe and get a playlist made to match.\nGet recommendations based on your history right in your chat.",
       "information": [
@@ -227991,7 +227992,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "detailDue": true,
       "description": "Connect supported medical records and Apple Health data to ground ChatGPT conversations in your health information, understand results in context, and follow changes in labs, sleep, and activity over time.",
@@ -229972,7 +229973,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-03T15:25:25.848Z",
       "detailDue": true,
       "description": "Securely connect your financial accounts to explore transactions, spending, recurring charges, investments, and liabilities in ChatGPT.",
@@ -269633,7 +269634,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-16T03:42:44.196Z",
       "detailDue": true,
       "description": "Read browser tabs in Chat mode or control your connected browser in Work mode.",
@@ -329303,7 +329304,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-27T04:14:00.356Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -329399,7 +329400,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-27T04:14:00.356Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -335598,7 +335599,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-10-28T04:42:53.794Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -376269,7 +376270,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-11-10T06:30:52.763Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -397182,7 +397183,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-11-25T07:37:34.917Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -397230,7 +397231,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-11-25T07:37:34.917Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -397278,7 +397279,7 @@
       ],
       "status": "active",
       "missingCount": 0,
-      "lastSeenAt": "2026-12-23T05:17:27.766Z",
+      "lastSeenAt": "2026-12-24T05:22:05.852Z",
       "firstSeenAt": "2026-11-25T07:37:34.917Z",
       "detailDue": false,
       "detailFailures": 0,
@@ -441152,14 +441153,6 @@
   },
   "scans": [
     {
-      "id": "40059674338",
-      "at": "2026-10-24T03:47:48.729Z",
-      "complete": false,
-      "seen": 0,
-      "previous": 5017,
-      "categories": []
-    },
-    {
       "id": "40159345873",
       "at": "2026-10-25T03:46:31.930Z",
       "complete": false,
@@ -446082,6 +446075,25 @@
         {
           "category": "other",
           "count": 652,
+          "status": "stable-observed"
+        }
+      ]
+    },
+    {
+      "id": "51516702431",
+      "at": "2026-12-24T05:22:05.852Z",
+      "complete": false,
+      "seen": 62,
+      "previous": 6459,
+      "categories": [
+        {
+          "category": "featured",
+          "count": 45,
+          "status": "stable-observed"
+        },
+        {
+          "category": "new-and-noteworthy",
+          "count": 23,
           "status": "stable-observed"
         }
       ]
@@ -573549,19 +573561,19 @@
     }
   },
   "lastRun": {
-    "runId": "51406894347",
+    "runId": "51516702431",
     "runAttempt": "1",
-    "startedAt": "2026-12-23T18:30:40.254Z",
-    "updatedAt": "2026-12-23T18:33:32.791Z",
-    "mode": "translate",
+    "startedAt": "2026-12-24T05:21:15.935Z",
+    "updatedAt": "2026-12-24T05:22:05.864Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
-    "blocked": false,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 1,
     "stats": {
       "total": 6459,
       "details": 6459,
