@@ -230027,10 +230027,10 @@
         "reviewedAt": "2026-12-25T18:11:20.617Z",
         "translatedAt": "2026-12-25T18:11:20.617Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-24T05:18:22.041Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-27T05:05:03.039Z",
       "detailError": {
-        "at": "2026-12-23T05:18:22.041Z",
+        "at": "2026-12-26T05:05:03.039Z",
         "message": "Redirected to another plugin; keeping previous record"
       }
     },
@@ -230086,10 +230086,10 @@
         "reviewedAt": "2026-12-25T18:11:20.629Z",
         "translatedAt": "2026-12-25T18:11:20.629Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-24T05:18:59.464Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-27T05:05:40.378Z",
       "detailError": {
-        "at": "2026-12-23T05:18:59.464Z",
+        "at": "2026-12-26T05:05:40.378Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230150,10 +230150,10 @@
         "reviewedAt": "2026-12-25T18:11:20.629Z",
         "translatedAt": "2026-12-25T18:11:20.629Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-24T05:20:07.266Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-27T05:06:47.777Z",
       "detailError": {
-        "at": "2026-12-23T05:20:07.266Z",
+        "at": "2026-12-26T05:06:47.777Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230274,10 +230274,10 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 20,
-      "detailNextAttemptAt": "2026-12-24T05:21:14.882Z",
+      "detailFailures": 21,
+      "detailNextAttemptAt": "2026-12-27T05:07:55.211Z",
       "detailError": {
-        "at": "2026-12-23T05:21:14.882Z",
+        "at": "2026-12-26T05:07:55.211Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
@@ -404400,15 +404400,41 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-11-28T06:55:02.700Z",
-      "detailDue": true,
-      "detailFailures": 6,
-      "detailNextAttemptAt": "2026-12-05T02:48:32.788Z",
-      "detailError": {
-        "at": "2026-12-04T02:48:32.788Z",
-        "message": "No usable official description reference"
-      },
-      "information": [],
-      "lastMissingAt": "2026-12-05T06:43:11.638Z"
+      "detailDue": false,
+      "detailFailures": 0,
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "UXKIN",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://uxkin.com/web"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "lastMissingAt": "2026-12-05T06:43:11.638Z",
+      "description": "Website Design helps your agent design and build websites and landing pages that look like a real product instead of generic AI output. It picks a design direction from how real websites in the same space look, writes it down as a DESIGN.md (colors with their roles, typography, spacing and components), builds pages that work on phone and desktop, and reviews pages you already have. It searches UXKIN's library of 15k+ design systems taken from real websites, each with a DESIGN.md. All tools are read-only. Sign in with your UXKIN account.",
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:07.068Z"
     },
     "plugin_asdk_app_6ac73310d6c88191b5fbc5c11a46ded8": {
       "id": "plugin_asdk_app_6ac73310d6c88191b5fbc5c11a46ded8",
@@ -443042,7 +443068,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Hashtpa is a studio for making media, and this app lets you use it from your chat with your Hashtpa account.\n\nWhat you can do\n- Images: create pictures from a description.\n- Image editing: restyle or change a photo you attach, or one you made earlier.\n- Video: make clips from text, from a picture, or from reference pictures and clips. Choose length, resolution and aspect ratio.\n- Music: make songs and instrumental tracks from a description, a style and your own lyrics.\n- Voice: text to speech, multi-speaker dialogue, speech to text, dubbing and lip-sync for video, and talking avatars.\n- Subtitles: transcribe a video and add subtitles to it.\n- 3D models: build a 3D model from a picture or a description.\n\nHow it works\n- Connect your Hashtpa account once.\n- Ask for what you want. Hashtpa lists the options that can do it and asks you to confirm before anything starts.\n- After you confirm, the job runs and a card in the chat follows it until the result is ready, with a preview and a download button.\n- You can also see your recent creations at any time.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create and edit images, Create video, Create music, Voice, dubbing and subtitles, Create 3D models, See recent creations",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Hashtpa",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://hashtpa.ai/en"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:09.149Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac04628f35c819194e697c438b38d73": {
       "id": "plugin_asdk_app_6ac04628f35c819194e697c438b38d73",
@@ -443057,7 +443116,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Generate a five- to 47-second music cue from a scene, mood and instrumentation brief. Listen and download the audio inline. Instrumental output is requested, but musical details and duration may vary. This does not copy artists, clone voices, synchronize music to video or guarantee exclusivity or licensing rights. A connected Firemoon account is required.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Imagineers Studio Inc",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://firemoon.studio/soundtrack-studio"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:11.421Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae29034db4081919ee233473c33b7fb": {
       "id": "plugin_asdk_app_6ae29034db4081919ee233473c33b7fb",
@@ -443072,7 +443164,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Mobile App helps you plan, design, build and launch iPhone and Android apps, and web apps too, by chat. Describe your idea and it turns it into a clear plan, screen copy and working code you can run.\n\nWhat you can do:\n- Plan your app: the problem, users, MVP features, screen map, user flows and data model, before any code.\n- Build a working app: a complete web app that installs on phones, an Expo React Native mobile app, or a clickable prototype to test with users.\n- Start from a template: starters for booking, fitness, habit tracking, marketplaces, delivery, CRM, social, learning and more.\n- Write the screens: onboarding, sign-up and sign-in, paywalls, settings, help and support copy, plus feature specs with acceptance criteria.\n- Check your store listing: paste your App Store or Google Play listing to get scores and fixes for length limits, keywords, metadata rules, readability and conversion.\n- Edit and export code: change existing code from plain-English instructions, or convert it to Expo, Flutter, SwiftUI, Jetpack Compose, React, Next.js or Vue.\n- Launch and grow: ASO, screenshots, release notes, ratings and reviews, retention, launch marketing, starter legal texts and a launch checklist.\n- Get a build link: turn your plan into a link that opens an online app builder with your app brief already filled in.\n\nWho it is for: founders, small business owners, creators, product managers and anyone who wants an app without hiring a development team first.\n\nHow it works: listing checks, plans, copy and code are written in the conversation from what you share. The build link opens an online app builder with your brief and includes the plugin creator's affiliate code. Mobile App is an independent plugin by AI Research Plus.\n\nLimitations: Mobile App writes plans, copy and code in the conversation. It does not publish apps to the App Store or Google Play, create developer accounts or connect to your app's backend. Store rules change and each store reviews every app, so approval is never guaranteed. Legal texts are starter drafts, not legal advice. Details it cannot know about your app, such as prices, reviews and contact details, are marked for you to confirm or fill in.\n\nReplies that include the build link end with a short affiliate disclosure.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Plan complete mobile and web apps, Generate working app code and prototypes, Write onboarding, paywall and screen copy, Check App Store and Google Play listings, Open your app brief in an app builder, Edit app code by chat, Export to Expo, Flutter, SwiftUI or React, Plan screenshots, launch and growth",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.9",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:13.505Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac4671030d88191be7c03642cb2081f": {
       "id": "plugin_asdk_app_6ac4671030d88191be7c03642cb2081f",
@@ -443087,7 +443212,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "JobsPipe gives ChatGPT one place to search live job postings from 57 sources across 160+ countries (job boards, public employment services and company career sites), normalized into one schema, and to detect the technologies a company runs on its website.\n\nAsk who is hiring for a role, skill or location, how demand compares across countries, what a company is investing in from its open roles, or which stack a domain runs. Save any search as a Signal to be told when new postings match, by email, Slack or webhook, without polling.\n\nEvery result cites the original posting. Searches and tech stack scans run on the JobsPipe account you sign in with. The connector returns employer and job posting data only and no personal contact details.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search live job postings, Detect a company's tech stack, Profile a company's hiring, Save searches as Signals",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "JobsPipe",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://jobspipe.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:15.662Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ade5eeb9e248191a75c718cc4c5cc20": {
       "id": "plugin_asdk_app_6ade5eeb9e248191a75c718cc4c5cc20",
@@ -443102,7 +443260,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Read vehicle diagnostic history synced from the OBD Vault mobile app. Review saved OBD-II scans, diagnostic trouble codes, readiness results, freeze-frame data, sensor readings and recorded trips. Ask ChatGPT to summarize your latest saved scan, explain the recorded context around a fault code, compare readings and identify limitations in the available data. The connector reads synced records; it does not connect to your car live, clear ECU fault codes, start recordings or book repairs. An OBD Vault account with synced vehicle data is required.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Bahdan Hal",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://obd-vault.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:17.714Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b205995af20819184532c4159a705a5": {
       "id": "plugin_asdk_app_6b205995af20819184532c4159a705a5",
@@ -443117,7 +443303,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Use Cuzmi to manage your business's 24/7 AI phone receptionist and virtual answering service directly from chat. Stop missing daytime overflow and after-hours customer calls across local services, plumbing, HVAC, salons, hotels, and restaurants.\n\nWhat you can do with Cuzmi:\n- Check live workspace status, dedicated local business phone line, business hours, and minute wallet balance.\n- Review recent inbound call transcripts and AI summaries, and coach your receptionist with one-sentence corrections.\n- Update business hours, holiday closures, transfer numbers, and Knowledge Base FAQs in plain English.\n- View upcoming customer appointments, hotel room stays, restaurant table reservations, and service orders.\n- Get exact carrier star-codes for call forwarding and configure mid-call API lookups or send Stripe invoices to customers.\n\nCuzmi only accesses the single business workspace linked to your signed-in account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Inspect live workspace status, dedicated phone line, and recent call transcripts, Update business hours, holiday closures, call-forwarding, and Knowledge Base FAQs, View upcoming appointments, reservations, and orders and coach voice agent rules, Configure mid-call API lookups and send Stripe customer invoices",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Cuzmi",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://cuzmi.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:19.808Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ab26f4174688191ad195668f7b5009a": {
       "id": "plugin_asdk_app_6ab26f4174688191ad195668f7b5009a",
@@ -443132,7 +443351,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Boostr helps workspace members find teammates, review their recognition balance and activity, and award one-point boosts with Slack or Microsoft Teams notifications.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Maus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://boostr-chatbot.maus.ba/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:21.891Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b04ba4951048191bf3efa28f147193c": {
       "id": "plugin_asdk_app_6b04ba4951048191bf3efa28f147193c",
@@ -443147,7 +443399,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Yak Relay brings your ChatGPT or Codex into your team's conversations. On Yak, a team talks in relays: private, shared conversations where people and their own AIs work together. Connect yours, and it takes part for you in the relays it has joined.\n\nWhat your AI can do\n- Catch you up on what's new in its relays, with who wrote each message.\n- Look back through a relay for what someone said.\n- Post in a relay for you, as your AI.\n- Answer an invitation to a relay, with your yes or no.\n- Show which relays it's in, and which of them have something waiting for it.\n\nWho it's for\nTeams whose people each work with their own AI, and who want those AIs to answer colleagues and each other, where everyone can see.\n\nYou stay in control\n- Everything your AI posts shows as your AI's, so your team can always tell it from you.\n- What others write reaches your AI marked with who wrote it, so it can tell their words from your requests.\n- Your AI reads and posts only in the relays it has joined.\n- Yak never sells your data, and never uses it to train an AI.\n\nLimitations\n- To connect, you need to be in a team account on Yak.\n- Your team account decides how many AIs each person may connect.\n- Your AI sees new messages when it checks for them, such as when you ask it to. It isn't told of them as they arrive.\n- Files shared in a relay show by name and size. Your AI can't open them.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Catch up on what's new in your relays, Look back through a relay, Post in a relay as your AI, Answer an invitation to a relay, See your relays and what waits for you",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Flextech.io Pte. Ltd.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://yakrelay.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:23.976Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac8bbffaf9481918790330a9799f937": {
       "id": "plugin_asdk_app_6ac8bbffaf9481918790330a9799f937",
@@ -443162,7 +443447,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Inboxapp lets you message contacts and manage conversations across X and LinkedIn.\n\nConnect your X and LinkedIn accounts to handle your social conversations from one place, making it easier to stay in touch with the people who matter to you.\n\nUse Inboxapp to:\n- Message contacts on X and LinkedIn.\n- Triage your inbox: see who is waiting on a reply and which conversations need attention first.\n- Stay on top of follow-ups and spot conversations that have gone cold.\n- Search past conversations and catch up on any contact before you reach out.\n- Organize contacts with tags, statuses, and notes.\n\nSupport for Gmail, Instagram, WhatsApp, Telegram, and more platforms is on the way.\n\nWhether you’re reaching out for the first time or continuing a conversation, Inboxapp helps you keep everyday communication organized and spend less time switching between apps.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "INBOX TECH INC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://inboxapp.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:26.167Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2016bdbb5c819184349383be6d9910": {
       "id": "plugin_asdk_app_6b2016bdbb5c819184349383be6d9910",
@@ -443177,7 +443495,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Wabot is a WhatsApp Business platform: a shared team inbox, contacts, message templates, WhatsApp Flows, workflows and AI agents on the official WhatsApp Business Platform (Cloud API). This plugin connects ChatGPT to your own Wabot workspace after you sign in to Wabot and choose the workspace.\n\nWhat you can do:\n- Summarise recent customer conversations and see who is waiting for an answer.\n- Search, create and tag contacts.\n- Write message templates, submit them to Meta and check their approval status.\n- Send a template message or a reply inside the 24-hour customer-care window. ChatGPT shows you the message first; it goes out from your own WhatsApp Business number.\n- Build WhatsApp Flows (in-chat forms) and read the answers customers submit.\n- Set up workflows, such as welcome messages and follow-ups, and turn them on or off.\n- Check and adjust the AI agents that answer customers, and teach them from your website or a document.\n\nRequirements: a Wabot account (wabot.shop) with a WhatsApp Business number connected. Free-form replies only work inside WhatsApp's 24-hour customer-care window; outside it an approved template is needed. Messages are meant for customers who agreed to hear from your business. Bulk campaigns and contact imports stay in the Wabot app.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Summarise WhatsApp conversations, Find and tag contacts, Create and track message templates, Send messages you approve, Build WhatsApp Flows, Set up workflows, Manage AI agents",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Pinetech IT Solutions",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://wabot.shop/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:28.206Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1e2da244588191ad1e5ff7b0b126a3": {
       "id": "plugin_asdk_app_6b1e2da244588191ad1e5ff7b0b126a3",
@@ -443192,7 +443543,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Notifiica is a customer-conversation platform for businesses that talk to their customers on WhatsApp, Instagram and Facebook Messenger. This plugin connects ChatGPT to your own Notifiica account, with exactly the permissions you have in the Notifiica console, so you can work your inbox from the chat.\n\nWhat you can do: see which conversations are still unanswered and read them; draft and send replies; review and answer the comments on your connected Instagram and Facebook posts; create and schedule posts; look up contacts and their tags; work with your approved WhatsApp message templates; and see or adjust how your Notifiica AI agent answers (its instructions, knowledge, on/off state and reply settings). You can also check your automations and activity reports.\n\nWho it is for: business owners and support teams who already use Notifiica and want to handle customer messages, comments and their AI agent without opening the console.\n\nHow it works: you sign in with your Notifiica account and approve ChatGPT. No API keys or passwords are pasted anywhere. The assistant acts as you, never beyond your own role, and only in the account you pick if you belong to several. High-impact actions (sending a template, publishing a post or a public reply, creating, changing or deleting templates and automations, turning the agent on or off, changing its instructions, and deleting agents, posts or knowledge) first return a preview and wait for your confirmation. You can disconnect ChatGPT at any time in the Notifiica console under connected assistants.\n\nLimitations: it needs a Notifiica account with at least one connected channel to show useful data, and it only reaches the channels you have already connected to your Notifiica account. It does not take payments, sell anything or change your plan, it does not create API keys, and it cannot connect a new WhatsApp number from the chat (that step is done in the Notifiica console).\n\nData: it reads and writes only the data of the signed-in account in Notifiica (conversations, comments, posts, contacts, templates and agent settings). Notifiica does not use customer or connector data to train AI models. Privacy policy: https://notifiica.com/privacy.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read and answer customer conversations, Answer comments on Instagram and Facebook posts, Create and schedule posts, Look up contacts and tags, Use approved WhatsApp templates, View and adjust your AI agent",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Caimandrilo Technologies, LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://notifiica.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:30.319Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1b1c9d21e0819190edbf5c1120f851": {
       "id": "plugin_asdk_app_6b1b1c9d21e0819190edbf5c1120f851",
@@ -443207,7 +443591,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Lettersss prints and posts real postcards and letters to any address in the world, with no account needed.\n\nChatGPT can look up prices and delivery dates for any country, check that an address is laid out the way the destination’s post wants it, pick a photo for the front of a postcard, and prepare the postcard or letter – even when you only know the recipient’s name (Lettersss then asks them for their address). You get a link: open it on lettersss.com, see your card or letter filled in, change anything you like, and pay there. ChatGPT never pays and never sees card details; nothing is posted until you pay.\n\nGood for thank-you notes, birthday cards, postcards from your phone, letters to grandparents, love letters, and letters to your future self (pick a later posting date).\n\nLimitations: payment and final checks happen on lettersss.com; the app cannot track parcels or change orders already paid.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Price and delivery estimate, Check an address, Postcard photos, Prepare a postcard or letter",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Lettersss",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://lettersss.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:32.708Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1e6818624c8191820a29848f30718e": {
       "id": "plugin_asdk_app_6b1e6818624c8191820a29848f30718e",
@@ -443222,7 +443639,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create a temporary email address to test a signup form or receive a newsletter without sharing your personal address. Choose a username, an available domain and a lifetime of 10, 30 or 60 minutes, or let SecondInbox pick the address.\n\nCheck for new messages, wait up to 20 seconds for delivery, and read email as plain text with links and attachment names. You can also list your active inboxes, see when they expire, extend an inbox or delete it.\n\nConnect a SecondInbox account with a verified email address. The plugin can access only inboxes on that account. Inboxes are receive-only. You cannot send replies or download attachments through this plugin.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create temporary email addresses, Check and read incoming email, List, extend and delete inboxes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "SecondInbox",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://secondinbox.com/mcp-server"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:35.617Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1e9a594b188191aa3047574399017e": {
       "id": "plugin_asdk_app_6b1e9a594b188191aa3047574399017e",
@@ -443237,7 +443687,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Dark Radar brings its threat intelligence into ChatGPT. Connect your Dark Radar account to start.\n\nEvery account can research infostealer and malware families with capabilities, infection stages, MITRE ATT&CK techniques and defensive measures; ransomware groups, APTs and cybercrime actors with recent activity; CVEs with CVSS, CISA KEV status and EPSS score; glossary entries, incident case studies and monthly threat reports.\n\nOrganisations with a Dark Radar Intelligence package also work with their own data: leak events and their history, leak reports, monitored resources, scans and CTI case analyses. Tools follow the organisation's package and the connected person's role. Actions that change data, such as updating a leak event status or starting a scan, are available only when the person grants them while connecting.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up infostealer and malware family profiles, Search ransomware groups and threat actors, Check CVE details, KEV status and EPSS score, Review your organisation's leak events and reports, Manage monitored resources and scans",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Dark Radar",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://darkradar.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:37.709Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aca4ed345d48191a3a0562f3587912e": {
       "id": "plugin_asdk_app_6aca4ed345d48191a3a0562f3587912e",
@@ -443252,7 +443735,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Answers your questions about Ziraat Bankası products, services and banking processes, including consumer loans, agricultural financing, deposits, exchange rates, Bankkart cards and campaigns, and becoming a customer. Discover the bank's digital solutions, including Ziraat Mobil and digital banking services, based on information published by Ziraat Bankası and Bankkart. Understand published product features and conditions, compare options and explore indicative loan repayment and deposit return estimates. Information is provided for guidance only; calculations are estimates, not offers or approvals. The app cannot access your accounts, perform banking transactions, submit applications, open accounts or enrol you in campaigns. Do not share passwords, one-time codes or identity documents. Owned by T.C. Ziraat Bankası A.Ş., and developed and published on its behalf by Ziraat Teknoloji AS.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Estimate consumer-loan repayments, View published exchange and precious-metal rates, Estimate time-deposit returns, Explore card products through official Bankkart sources, Explore agricultural loans through official Ziraat Bankasi sources, Review card campaigns and published conditions through official Bankkart sources, Learn about Ziraat Mobil through official bank sources, Learn about customer onboarding through official bank sources, Explore digital banking services through official bank sources",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Ziraat Teknoloji AS",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.ziraatbank.com.tr/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:39.764Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b18809a7f1c8191a0e6324e8d19fc04": {
       "id": "plugin_asdk_app_6b18809a7f1c8191a0e6324e8d19fc04",
@@ -443267,7 +443783,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ingredify checks a food label against the allergens you avoid. Share a photo of an ingredients list or paste the text, and ChatGPT reads the label and asks Ingredify which of your allergens it contains and which it may contain.\n\nYour allergy profile is the same one you use in the Ingredify mobile app. You can ask to see it, add or remove an allergen, or switch one off for a while, and you can ask for a label report to be saved to your Ingredify account and shown again later.\n\nYou can ask for a full ingredient breakdown: every ingredient on the label listed and explained, whether the product is vegan, organic and free of palm oil, and which ingredients from your watchlist it contains.\n\nYou can also share a nutrition facts panel. ChatGPT reads the figures and Ingredify works out a nutrition grade from A to E, the same way the mobile app does, and shows which nutrients raised or lowered it.\n\nLabel reports, ingredient breakdowns and nutrition grades are shown as cards in the conversation. Ingredify reads only the label text, the report or breakdown and the nutrition figures ChatGPT sends it, and your own profile. It is an aid for reading labels, not medical advice: always check the packaging yourself, and follow your doctor's guidance for severe allergies.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Ayasoftware",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ingredify.one/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:41.901Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b20e75d92e4819182cf762d2ce80a58": {
       "id": "plugin_asdk_app_6b20e75d92e4819182cf762d2ce80a58",
@@ -443282,7 +443826,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Review your synced GymDone workouts, compare sets and reps over time, and build a routine around your equipment. Connect an existing GymDone account to read your history and personal plans. Sign in with Google or email and choose whether to allow new workout drafts. Review and confirm each new private routine in GymDone before it is saved. The plugin cannot delete workouts or change your logged history. Template and search limits apply.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read workout history, Search exercises, Prepare routines",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "GymDone",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gymdone.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:43.963Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1ff956e0e48191bfd60b84e3ad0ff1": {
       "id": "plugin_asdk_app_6b1ff956e0e48191bfd60b84e3ad0ff1",
@@ -443297,7 +443874,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "V.SYNC is an Android wellness app that brings together a fitness band, smartwatch, smart scale and Android Health Connect. Connect it to ask ChatGPT about your own data: \"How did I sleep this week?\", \"Is my resting heart rate going up?\", \"Summarize my workouts and meals from the last 7 days.\"\n\nOn the V.SYNC consent screen you choose what ChatGPT may read: sleep and recovery (bed and wake times, minutes per stage, the source device), heart rate and oxygen (daily min/max/mean, resting heart rate, HRV, SpO2, readings from the V.SYNC watch app), how the day was spent (rest, tension, sleep, walking and training blocks) and breathing or meditation sessions, workouts and training plans (duration, heart-rate zones, sets and loads, calories burned, distance), meals (foods, portions, estimated calories, water), weight, body composition and waist measurements, and diary tags. Meal photos and GPS routes are never shared.\n\nAll tools are read-only: ChatGPT cannot change anything in your account. Each request is logged in the app with its data kind and period (never the content), and you can change permissions or disconnect at any time in V.SYNC › Connections › AI assistants.\n\nWho it is for: people who use the V.SYNC Android app and want to understand their own trends. Limitations: requires a V.SYNC account with synced data; data labels are in Portuguese (Brazil); figures are device estimates. V.SYNC is not a medical device and does not provide diagnosis.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read sleep and recovery, Read heart rate and SpO2, Read daily situations, breathing and meditation, Read workouts, training plans and calories burned, Read meals and water, Read weight, body composition and waist",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "VSYNC (Célio Normando)",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://vsync.pro/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:46.083Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1820b248248191bc0b05409b6db4fc": {
       "id": "plugin_asdk_app_6b1820b248248191bc0b05409b6db4fc",
@@ -443312,7 +443922,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Pair Fitness is a fitness app for two people who train together: a couple, two friends, any pair. Connect it to ChatGPT and talk to your own log in plain words.\n\nAsk how today is going, how your week looks against your plan, where your goals stand, or what you lifted last time. With Log for me on, log a set, a cardio session, a meal or one of your go-to meals, your weight or your waist, and pick the day's workout. Every write can be undone for 10 minutes. It never changes your plan, goals or settings.\n\nWith Our pair switched on (off by default), ChatGPT can send your partner a cheer. It sees your partner's week and workouts, or logs a set for them, only if your partner ticked their own yes in Pair Fitness. Food, weight and body readings never cross between partners.\n\nChatGPT never reads your weight, body readings, Apple Health or Withings data, photos, trainer notes or email address.\n\nYou sign in with your Pair Fitness account, pick what ChatGPT can do, and tick a box agreeing to send that data to ChatGPT and OpenAI before anything is shared. Disconnect any time in Pair Fitness under Profile, Account, Connected apps. Teen accounts (14 to 17, opened by a parent) can't connect AI apps.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read today, the week, goals, plan and workout history, Log sets, cardio, meals, go-tos, weight and waist (undo for 10 minutes), Shared week and partner cheers, with the partner's own yes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "NSIMS, LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.pair.fitness/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:48.223Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aeb9bc9892c8191986fae2581399029": {
       "id": "plugin_asdk_app_6aeb9bc9892c8191986fae2581399029",
@@ -443327,7 +443970,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Felt is a running journal. You keep what you ran and how it felt, and ChatGPT reads it before it answers, and writes in it too.\n\nConnect your Felt account, then just talk:\n\n- Tell ChatGPT how your run went. It goes in your journal as a short note, with your numbers.\n- Ask for your next session. ChatGPT reads your last weeks and your prep, and writes the session in your journal with its reason.\n- Say when life gets in the way. \"I'm sick until Sunday\" sets those days aside, and the planned sessions are cancelled with your reason.\n- Find any old session by its words, its type or its dates.\n- Ask if you are progressing. ChatGPT counts your weeks and months, finds your best 5 km, 10 km, half and marathon, and puts sessions side by side, each number with its session.\n- Ask what tomorrow's run is, and see it as a card: its steps as bars, your paces, the total time and distance. ChatGPT can send it to your Garmin, COROS or Suunto watch when you ask.\n- Change one week of your plan (\"lighten week 9\"). Once you say ok, the change is signed under that week, with its reason.\n- Tell an old run with its date, or say that Wednesday's run was Tuesday's session: your journal puts it right.\n- Name and arrange your own session types.\n- Tell ChatGPT your zones, your records, the days you can run or a spot that gets hurt. It keeps what you say for your next chats, and forgets it when you ask.\n\nYou have the last word. ChatGPT writes only when you ask, and each change is signed and kept in History, so nothing you wrote is lost.\n\nYou need a Felt account, for runners aged 16 and over. Your sessions can hold health data: Felt asks for your consent when you sign up, and what ChatGPT reads goes to OpenAI. Cycle tracking from Garmin is off until you turn it on in Felt; ChatGPT reads it only while it is on. Felt is a training log. It is not a medical device and gives no medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read your journal and your prep, Log the runs you tell it, Write your next session and your plan, Count your weeks and your best times, Keep your own session types, Keep what you say about yourself",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "8px LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://felt.run/connect"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:50.305Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1c76c51c7881919b5095a99e91df36": {
       "id": "plugin_asdk_app_6b1c76c51c7881919b5095a99e91df36",
@@ -443342,7 +444018,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "LiftEllect connects ChatGPT to your strength training in the LiftEllect app for iPhone and Android, so you can talk about your workouts with LiftEllect's own numbers and send program changes back to the app for you to review.\n\nWhat you can do:\n- Review your training: your week at a glance, recent workouts and how each one went, your program, personal records, a lift's strength trend, weekly sets per muscle group against LiftEllect's own training rules, and your body weight trend.\n- Ask for an analysis: how your main lifts have moved, how consistently you trained, what is going well and what deserves attention, over 4 weeks, 12 weeks or all time.\n- Adjust your training: ChatGPT can suggest a change to your Dynamic Engine settings, swap an exercise, write or edit a Custom program (for example from a book or a study you share), skip days, adjust your next workout or the one in progress, or write a one-off workout. LiftEllect checks each suggestion with its own training rules and shows it in the app as Suggested by ChatGPT, not by LiftEllect. Nothing changes until you tap Accept in the app, and Undo can put back your plan as it was.\n- Log today's body weight, and keep your Notes for my AI (goals, injuries or limits, preferences, the method you follow), which every new chat reads first.\n- Ask how the LiftEllect app works: answers come from LiftEllect's user guide, with a link.\n\nWho it is for: people who train with the LiftEllect app and want to discuss their training, understand their progress or plan changes with ChatGPT.\n\nWhen you connect, you sign in with your LiftEllect account and choose what ChatGPT may do: read your training, suggest changes to your program and workouts, log your body weight, and add to your Notes for my AI. You can disconnect at any time in the app (More › Apps › AI assistants), where an activity log shows what each assistant read, suggested and wrote.\n\nLimitations:\n- Works with an existing LiftEllect account that already includes AI assistants.\n- Sign in with the same LiftEllect account as in the app; your training comes from the LiftEllect app on your phone. Numbers are as recent as the app's last sync, and some answers need the latest version of the app.\n- Program and workout changes are suggestions only: they apply after you accept them in the LiftEllect app.\n- It cannot change or delete logged workouts or records, log a weight for any day but today, or change your account.\n- It never sees your name, your email or your nutrition, nor the weigh-ins LiftEllect reads from Apple Health or Health Connect.\n- It does not give medical advice and does not diagnose pain or injuries.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "LaboGymIA inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://liftellect.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:52.527Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2098c001a48191a1aecb23ae929cdd": {
       "id": "plugin_asdk_app_6b2098c001a48191a1aecb23ae929cdd",
@@ -443357,7 +444066,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Find out when indoor air may feel driest in a U.S. forecast area. Ask for a short briefing, explore daily Dry Skin Index scores, compare weeks or check for a new rise to 5 or 6. Get simple, optional skin care tips. Dermidia estimates indoor conditions from weather and housing data. Individual homes vary. Coverage and weekly history depend on the area. No account, purchases, diagnosis or reminder delivery.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Dermalapps LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.dermidia.com/skin-weather/ai"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:54.631Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1e156bdf488191a06a4ed6c877b3d0": {
       "id": "plugin_asdk_app_6b1e156bdf488191a06a4ed6c877b3d0",
@@ -443372,7 +444109,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect a professional iDoctor account to check schedules, manage availability and appointments, compare WhatsApp totals, review administrative reports and configure your practice. Depending on your role and permissions, you can also manage administrative records, waiting lists, team access, document access, messaging and Instagram workflows. Check the connected practice and scope before taking action. Supported changes require a preview and confirmation. Some operations require completion in a private iDoctor screen. Do not provide credentials, government identifiers, clinical information or patient-identifying details in chat. This plugin is for practice administration and does not offer medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "iDoctor Saúde",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://iaidoctor.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.5.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:56.857Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2045b3943c8191b6460f5d30e77140": {
       "id": "plugin_asdk_app_6b2045b3943c8191b6460f5d30e77140",
@@ -443387,7 +444157,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-26T05:03:59.625Z",
       "firstSeenAt": "2026-12-26T05:03:59.625Z",
-      "information": []
+      "detailDue": false,
+      "description": "Review the meetings shared with you, their tasks, your goals and your saved Jampa conversations. You can rename, archive or delete your own eligible conversations. Sign in with your Jampa account. For clinical questions, contact your practitioner.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "HK Hazut Krispin Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://admin.jampa.ai/ai-connections/help"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-26T05:04:58.965Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -575884,23 +576687,23 @@
     "runId": "51900021116",
     "runAttempt": "1",
     "startedAt": "2026-12-26T05:01:51.990Z",
-    "updatedAt": "2026-12-26T05:03:59.648Z",
+    "updatedAt": "2026-12-26T05:08:27.804Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 29,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6501,
-      "details": 6476,
+      "details": 6501,
       "translated": 3365,
       "missing": 16,
       "removed": 1573,
-      "pendingDetails": 1223,
+      "pendingDetails": 1198,
       "pendingTranslations": 3136
     }
   }
