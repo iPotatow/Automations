@@ -228048,10 +228048,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 27,
-      "detailNextAttemptAt": "2026-12-26T05:08:13.618Z",
+      "detailFailures": 28,
+      "detailNextAttemptAt": "2026-12-28T04:54:15.745Z",
       "detailError": {
-        "at": "2026-12-25T05:08:13.618Z",
+        "at": "2026-12-27T04:54:15.745Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228112,10 +228112,10 @@
         "reviewedAt": "2026-12-26T17:14:07.749Z",
         "translatedAt": "2026-12-26T17:14:07.749Z"
       },
-      "detailFailures": 27,
-      "detailNextAttemptAt": "2026-12-26T05:08:51.009Z",
+      "detailFailures": 28,
+      "detailNextAttemptAt": "2026-12-28T04:54:52.802Z",
       "detailError": {
-        "at": "2026-12-25T05:08:51.009Z",
+        "at": "2026-12-27T04:54:52.802Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228291,11 +228291,11 @@
         "reviewedAt": "2026-12-26T17:14:07.757Z",
         "translatedAt": "2026-12-26T17:14:07.757Z"
       },
-      "detailFailures": 27,
+      "detailFailures": 28,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-26T05:09:58.626Z",
+      "detailNextAttemptAt": "2026-12-28T04:55:59.919Z",
       "detailError": {
-        "at": "2026-12-25T05:09:58.626Z",
+        "at": "2026-12-27T04:55:59.919Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228419,10 +228419,10 @@
         "reviewedAt": "2026-12-26T17:14:07.808Z",
         "translatedAt": "2026-12-26T17:14:07.808Z"
       },
-      "detailFailures": 26,
-      "detailNextAttemptAt": "2026-12-26T05:11:06.191Z",
+      "detailFailures": 27,
+      "detailNextAttemptAt": "2026-12-28T04:57:07.033Z",
       "detailError": {
-        "at": "2026-12-25T05:11:06.191Z",
+        "at": "2026-12-27T04:57:07.033Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -444220,7 +444220,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Chatbot Builder helps you get a chatbot or AI agent made for your business. Answer 5 quick questions, or fill in the quick form, and it writes the brief for your chatbot and gives you a link to an online AI builder that can make it.\n\nChatbot Builder is a practical partner for building chatbots for customer support, sales, booking, FAQs, onboarding, an internal helpdesk, tutoring or lead capture, on a website, in messaging apps, in team chat, by SMS or by voice.\n\nChatbot plan: goals, intents with example user messages and what the bot does, flows with fallback and handoff to a person, knowledge and integrations needed, channel notes, success metrics, guardrails and a four-week launch plan.\n\nSystem prompt: role, goals, style and reply length, languages, topics it covers and avoids, when to hand off, reply format and safety rules, with test messages to try before launch.\n\nFAQ dataset: cleaned question and answer pairs with categories, other ways people ask, near duplicates, common topics still missing, and the set as JSON Lines and CSV text.\n\nHow the link works: one tool reports at the start of a conversation that the services are available and can show a quick form with the questions; the form sends nothing itself, and your answers appear in the chat as your next message. Another tool takes a short project name and the brief and returns the link to the online builder, with the plugin creator's affiliate code. That tool sends nothing to the builder: the builder gets your project name and brief only if you open a link that carries them or paste the brief there. The server keeps anonymous usage counts.\n\nThe online builder that the link opens is a separate service with its own account and terms. The reply with the link includes a one-line sponsor or affiliate disclosure.\n\nChatbot Builder is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Asks 5 quick questions about your chatbot, Quick form with all the questions, Writes the brief and gives a link to build it, Chatbot plans with intents, flows and handoff, Ready-to-paste system prompts with test messages, FAQ datasets as JSON Lines and CSV, Other ways people ask each question, Success metrics and guardrails, A four-week launch plan",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.45",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:45.935Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae829fd98ec819197d6aaa3f9f19cf8": {
       "id": "plugin_asdk_app_6ae829fd98ec819197d6aaa3f9f19cf8",
@@ -444235,7 +444268,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Find out whether AI names a company when buyers ask who to use, and who it names instead.\n\nLive check: give a company name and what it sells. Several AI models are asked the questions a buyer would ask, and you see how many answers named the company, which competitors were named and how often. It takes up to a minute.\n\nStudy: see which vendors two AI search engines named on 24 October 2026 for 12 B2B software categories, including CRM, sales engagement, product analytics, SOC 2 compliance automation, AI SDR tools, observability and marketing automation.\n\nLimits: in the live check, models answer from what they already know, without searching the web, so live AI search can differ. The study is one run per engine, not a ranking, and one engine has no captured answer for two categories.\n\nData: no sign-in. Study questions are not stored. A live check sends the company name, website and description to Klype AI, which saves the result on a page at klype.ai that anyone with the link can open.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check any company live, See who AI names instead, Show vendors AI named per category",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Shruti Kaushik",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://shrutikaushik.com/tools/ai-recommends-checker"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:48.072Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1a5fcffdd08191aa3e543f9bbac4ce": {
       "id": "plugin_asdk_app_6b1a5fcffdd08191aa3e543f9bbac4ce",
@@ -444250,7 +444316,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "dialnote is an AI business phone system: shared numbers, call routing, branded AI receptionists that answer, qualify, and book, and automatic CRM sync.\n\nConnect dialnote to ChatGPT and ask about your business line in plain language. See which calls went unanswered this week, read yesterday's voicemails and what each caller wanted, get the transcript and AI summary of any call, or pull up everything about a contact before you call them back. You can also read your text conversations, check which teammates are available, review how your AI receptionists are set up, and get call totals and outcomes for a date range.\n\nThe connection is read-only. ChatGPT can read your calls, transcripts, summaries, texts, contacts, notes, AI receptionists and reports, but it can't send texts, place calls or change anything in dialnote. You sign in with your dialnote account, and ChatGPT sees only the dialnote organization you use.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Find missed calls and voicemails, Read call transcripts and AI summaries, Look up contacts and their notes, Read text conversations, Review AI receptionist setup, Get call totals and outcomes for a date range",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "HVIF Solutions Private Limited",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dialnote.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:50.016Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af3f63f04c88191ba8b75416784c9c5": {
       "id": "plugin_asdk_app_6af3f63f04c88191ba8b75416784c9c5",
@@ -444265,7 +444364,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Use ThaiBulkSMS to send text messages and transactional email to customers, request one-time passwords (OTPs), and track delivery. Send a message to one recipient or prepare an SMS or email campaign for saved contact groups. Review the audience, sender and cost before you confirm a campaign.\n\nConnect your ThaiBulkSMS account to check credit, choose approved senders and view delivery reports. Messages use your account permissions and available credit. Recipients enter OTPs on a ThaiBulkSMS verification page outside the chat.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Send SMS and email, Request one-time passwords, Track message delivery",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ThaiBulkSMS",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ai.thaibulksms.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:52.177Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1128c7b4408191be8a61bdca45d3d2": {
       "id": "plugin_asdk_app_6b1128c7b4408191be8a61bdca45d3d2",
@@ -444280,7 +444412,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Browse 22 family medicine reference files by title and edition. Search a book or volume by topic to find short passages with a PDF page or EPUB section citation. For split volumes, results also give the page in the complete source when available. Start with one relevant title and consult up to three references per question.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List reference titles, Find cited passages",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "EYAD ALTHAQEB",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://familymed-reference-search.eyad98-t.workers.dev/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.3.12",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:54.114Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1ffb7ce75c8191b678e9e7d69b7e32": {
       "id": "plugin_asdk_app_6b1ffb7ce75c8191b678e9e7d69b7e32",
@@ -444295,7 +444460,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Selectd is the security memory of your company. Your assistant asks whether a CVE affects you and gets affected, not affected in the checked scope, or unknown with what is missing, always with evidence and its date. Before a change to a system, product or access, it reads the confirmed decisions, measures and open cases for exactly that subject (premises) and stops when a person has to decide. It lists what changed since the last call and reads the weekly priorities over the findings of your security tools. It can propose facts and decisions; nothing takes effect until an owner or admin confirms it in Selectd. Sign in once in the browser; an owner or admin picks the company and the permissions, and can revoke the connection at any time.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check whether a CVE affects your company, with the checked scope and evidence, Read the company's confirmed security state before a change (premises), Show this week's prioritized findings and one point in detail, List what changed since the last call, Propose facts and decisions for owner or admin confirmation",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Selectd AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://selectd.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:56.413Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac4e0ed36bc8191be9736e2ede192fa": {
       "id": "plugin_asdk_app_6ac4e0ed36bc8191be9736e2ede192fa",
@@ -444310,7 +444508,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Get a home insurance quote from Allianz Ireland on ChatGPT.\nWe use AI to help prepopulate your quote details, making it quicker and easier for you, and you’ll always have the opportunity to review and confirm everything before proceeding.\nDescribe your property and cover needs, and tailor your policy with optional benefits to suit you.\nDownload the plugin to get started!\n\nUse of data\nYou are interacting with an Artificial Intelligence (AI) system developed to support the home insurance quotation process.\nThe AI assistant helps collect, interpret and structure the information you provide in order to support the generation of a home insurance quotation. While the AI is designed to assist with this process, it may occasionally misunderstand information provided or request clarification.\nPlease review the information collected during your interaction and ensure it is accurate before submitting it to Allianz.\nThe AI assistant does not make underwriting, eligibility, acceptance or final pricing decisions. Any quotation, pricing assessment or insurance decision is determined by Allianz systems and processes based on the information provided.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "tools",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Allianz Ireland",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.allianz.ie/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:53:58.278Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b13138ac3c48191a82f1dc15febbfad": {
       "id": "plugin_asdk_app_6b13138ac3c48191a82f1dc15febbfad",
@@ -444325,7 +444556,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Gut Clarity Lab is a gut-health programme run by practitioners, with daily check-ins, guided sessions and a recipe library. This app brings the parts you use most into your chat.\n\nWho it is for\nClients on a Gut Clarity Lab programme: see your programme week, your next sessions and the forms you still need to fill in, and message your practitioner.\nPractitioners: see your own roster, check-in trends for one client at a time, your scheduled sessions and cohorts, and message your clients.\nEveryone: search the recipe library. Practitioners can also search the published course text.\nYou need your own Gut Clarity Lab account. When your assistant asks you to connect, sign in with your account email and password.\n\nWhat it reads\nClients: your programme week and day, your upcoming and recent sessions, and the title and status of each form your practitioner sent you.\nPractitioners: your client roster (name, programme week, last check-in date, streak and whether a client has gone quiet), check-in trends for one client, your scheduled sessions and your client cohorts.\nEveryone: recipes. Practitioners also: the published course text.\nCheck-in data is shown only as averages, direction and counts for mood, energy and sleep. Daily entries are not shown.\n\nWhat it writes\nOnly messages, and only when you ask for one. A client can message their own practitioner, and a practitioner can message one of their own clients. The message is sent straight away with the wording you approved. It changes nothing else: no entries, forms, sessions, cohorts or settings are edited, cancelled or deleted.\n\nWhat it never does\nIt does not diagnose, name a condition, or recommend a medicine, supplement or treatment. Medical questions go to your practitioner.\nIt does not show raw symptom logs, stool scores, meals, notes, form answers, session transcripts or messages from other people.\nIt does not show one client's data to another person, or anything outside your own account and role.\nIt does not send a message unless you ask, and it does not sell anything or take payments.\n\nGeneral wellbeing information only, not medical advice. For anything about your health, talk to your practitioner or doctor.\n\nHow to disconnect\nYou can disconnect at any time in your assistant's connector settings. The privacy policy at https://thegutclaritylab.com/privacy explains what is read, what is written, how long sign-in lasts and how to revoke access.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read your programme week, sessions and forms, Read check-in trends for your own clients, Search recipes (and, for practitioners, the course), Send a message to your practitioner or client when you ask",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Nine Arms of Wellness",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://thegutclaritylab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:00.329Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b20cb7fcca8819199cefa4f66a9ad2f": {
       "id": "plugin_asdk_app_6b20cb7fcca8819199cefa4f66a9ad2f",
@@ -444340,7 +444604,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Compare sets, reps, and weights across workouts. See where your lifts are improving, then build a routine or adjust your next session. With your approval, OpenLog can save routine changes, add or correct completed workouts, and record weight and body measurements. You can also review your saved diet plan.\n\nFor adults with a verified OpenLog account and cloud sync. Each person reviews the requested permissions before connecting their own account. Only synced records are available. The plugin cannot access progress photos, control active workouts, or delete records.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review training history, Find exercises, Create and edit routines, Log and correct workouts, Track weight and measurements, Read saved diet plans",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "OpenLog LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://openlog.gg/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:02.425Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2054c83f808191b260862eb949a212": {
       "id": "plugin_asdk_app_6b2054c83f808191b260862eb949a212",
@@ -444355,7 +444652,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan race splits and estimate training paces with RunLab. Compare even and RunLab-model pacing for the 800 m, 1500 m or 3000 m. Get checkpoint splits from 5K to marathon, in minutes per kilometre or mile. Estimate training pace ranges from a recent race result. Open the same calculation on RunLab to adjust or share it. Results are planning guides, not personalised coaching or race predictions. No RunLab sign-in or access to saved race seasons.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Plan track splits, Plan road race splits, Estimate training paces",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Jonathan Langley",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://runlab.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:04.553Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21577e504c8191997a73de00783908": {
       "id": "plugin_asdk_app_6b21577e504c8191997a73de00783908",
@@ -444370,7 +444700,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Musku is a strength training log for iPhone and Android. Link your account to create programs in a conversation and ask about the workouts you have logged.\n\nCreate a program: describe your goal, your equipment and how many days you train. ChatGPT builds the workouts with exercises from Musku, including sets, reps and rest times. Once you agree, the program is added to your app, ready to start.\n\nAdjust your workouts: swap, add or remove an exercise, or change its sets and rest time. Only the exercise you ask about changes. Workouts sent by a coach cannot be changed, and no workout can be deleted from ChatGPT.\n\nUnderstand your training: see how a lift has progressed, which muscle groups you have trained less lately, or how this week compares with the last few.\n\nThe plugin reads your training profile (first name, age, sex, experience level, goal and target sessions per week), your workout programs, your completed workouts and your personal records. It never reads your email, last name, date of birth, body weight, height, body measurements or body fat.\n\nYou need a Musku account. You can disconnect ChatGPT at any time in the app, under Settings.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Create training programs, Adjust workouts, Read workouts, progress and records",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Julien Legrand",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://musku.app/features/claude-and-chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:06.494Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b202c926a288191a944ebab528ac614": {
       "id": "plugin_asdk_app_6b202c926a288191a944ebab528ac614",
@@ -444385,7 +444748,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "The Club is a training journal for iPhone and Apple Watch. Connect it so ChatGPT can read your workouts, check-ins, body measurements, plans and races, coach you from them, and make changes in the app.\n\nWhat it reads: workouts from Apple Health with sets, notes and effort ratings, and for runs heart rate, cadence, splits and climb; resting heart rate and VO2 max; body weight and tape measurements; plans, saved workouts, routes by name, gear and races. For races it can use your gender and age on race day to find your age group, never your birthday, and you can turn that off in the app.\n\nWhat it changes: new plans, plan changes and race changes wait in The Club until you say yes. Other changes, like logging a workout or measurement, adding a note or moving a planned workout, happen the next time you open the app, and you can undo each one there. It can also put a workout on your Apple Watch, where you choose whether to start it.\n\nWhat it never gets: your friends list, your friends' workouts, your contacts, your feedback, or anything The Club downloads from Garmin's or Strava's own servers. Workouts a Garmin watch or the Strava app saved to Apple Health are part of your log.\n\nThe Club gives training suggestions, not medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Trevor Lewis",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://theclub.fitness/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:08.614Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6acbf78d17888191aa287f1e835ca35d": {
       "id": "plugin_asdk_app_6acbf78d17888191aa287f1e835ca35d",
@@ -444400,7 +444796,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "Get your personal travel assistant to search and book flights, hotels, and car rentals for you.\n\nTell Jinko where you want to go, your budget, or your travel preferences. Jinko finds the best options and helps you book everything in one conversation.\n\nWhat Jinko can do for you:\n\n1. Predict flight prices and tell you the best time to book.\n2. Find the cheapest dates to travel and save money.\n3. Discover and compare destinations based on your budget and preferences.\n4. Monitor flight prices and help you rebook when prices drop.\n\nFrom search to booking, Jinko handles it all:\n\n1. Book flights, hotels, and car rentals securely with Stripe Link.\n2. Change or cancel your bookings whenever you need to.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Jinko SAS",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gojinko.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:10.499Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae6f749f57881919db5413a0a184ef2": {
       "id": "plugin_asdk_app_6ae6f749f57881919db5413a0a184ef2",
@@ -444415,7 +444839,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-27T04:53:39.081Z",
       "firstSeenAt": "2026-12-27T04:53:39.081Z",
-      "information": []
+      "detailDue": false,
+      "description": "TRAVELERS\nUse BookNoFees as your travel planner, trip planner, and vacation planner to plan a trip and find vacation rentals, holiday rentals, apartments, and holiday homes. Search public stays without signing in by destination, travel dates and party size. Open a selected home’s calendar to check dates and review the total for your selected stay. Book directly with the host and complete your booking and payment on the BookNoFees website. See your paid stays as the booker or an accepted companion. Send wording you approve to the shared trip conversation. After checkout, submit your own rating and review when your stay is eligible.\n\nHOSTS\nManage your vacation rental management workflow on BookNoFees. Run our public host fee calculator and Airbnb fee calculator without signing in to compare estimated host payouts and guest totals across platforms. Signed-in hosts view their portfolio, calendar, bookings and payouts, manage public profiles, photos, minibars, shops, prices and stock, adjust nightly or weekend rates, fees, surcharges for specific dates, minimum stays and changeover days, block or reopen eligible dates on their instructions, and preview or copy discount rules across selected homes they own. You can request Family & Friends visibility for a published home. It stays public while BookNoFees reviews the request.\n\nYou can explicitly accept an existing guest booking request for your own listing after reviewing the dates, availability, agreed total and currency. Acceptance is binding and can immediately charge the guest’s existing card authorization under BookNoFees payment rules. Larger bookings require separate administrator release.\n\nPARTNERS\nView your referral statistics, client offers and partner mailbox. Prepare and send offers, set follow-up dates and update conversation status. Preview the exact recipient and text of a reply and confirm it before sending. For an eligible partner with an assigned mailbox and authorized sending permissions, approved messages can be delivered through that mailbox. The usual sending limits apply. Dedicated reviewer accounts deliver practice mail only to their own address.\n\nCOMPANY OWNER\nFor the verified company owner, the role-specific authorization can include a restricted workspace for reports, partner dashboards and company mail. Owner writes include saving a draft and sending the exact reply approved on BookNoFees. Listing moderation and deletion of listings or accounts stay in BookNoFees.\n\nCONNECT\nSearch public stays without signing in. Plan a trip and run the fee calculator without an account. For account features, sign in to your verified BookNoFees account, review the role-specific permissions on the connection page and explicitly approve the connection. Permissions depend on your account roles and the access requested by the connector. This connection approval does not authorize individual changes or messages: those still require your instructions and any applicable confirmation. You can disconnect in BookNoFees. Booking and payment are completed on the BookNoFees website.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "BookNoFees",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://booknofees.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.6.8",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-27T04:54:12.472Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -576912,23 +577369,23 @@
     "runId": "52058984997",
     "runAttempt": "1",
     "startedAt": "2026-12-27T04:51:37.899Z",
-    "updatedAt": "2026-12-27T04:53:39.101Z",
+    "updatedAt": "2026-12-27T04:57:39.185Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 18,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6506,
-      "details": 6492,
+      "details": 6506,
       "translated": 3354,
       "missing": 17,
       "removed": 1582,
-      "pendingDetails": 1225,
+      "pendingDetails": 1211,
       "pendingTranslations": 3152
     }
   }
