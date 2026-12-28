@@ -228053,10 +228053,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 28,
-      "detailNextAttemptAt": "2026-12-28T04:54:15.745Z",
+      "detailFailures": 29,
+      "detailNextAttemptAt": "2026-12-29T05:20:34.924Z",
       "detailError": {
-        "at": "2026-12-27T04:54:15.745Z",
+        "at": "2026-12-28T05:20:34.924Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228117,10 +228117,10 @@
         "reviewedAt": "2026-12-27T17:42:09.224Z",
         "translatedAt": "2026-12-27T17:42:09.224Z"
       },
-      "detailFailures": 28,
-      "detailNextAttemptAt": "2026-12-28T04:54:52.802Z",
+      "detailFailures": 29,
+      "detailNextAttemptAt": "2026-12-29T05:21:12.129Z",
       "detailError": {
-        "at": "2026-12-27T04:54:52.802Z",
+        "at": "2026-12-28T05:21:12.129Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228296,11 +228296,11 @@
         "reviewedAt": "2026-12-27T17:42:09.232Z",
         "translatedAt": "2026-12-27T17:42:09.232Z"
       },
-      "detailFailures": 28,
+      "detailFailures": 29,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-28T04:55:59.919Z",
+      "detailNextAttemptAt": "2026-12-29T05:22:19.379Z",
       "detailError": {
-        "at": "2026-12-27T04:55:59.919Z",
+        "at": "2026-12-28T05:22:19.379Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228424,10 +228424,10 @@
         "reviewedAt": "2026-12-27T17:42:09.285Z",
         "translatedAt": "2026-12-27T17:42:09.285Z"
       },
-      "detailFailures": 27,
-      "detailNextAttemptAt": "2026-12-28T04:57:07.033Z",
+      "detailFailures": 28,
+      "detailNextAttemptAt": "2026-12-29T05:23:26.625Z",
       "detailError": {
-        "at": "2026-12-27T04:57:07.033Z",
+        "at": "2026-12-28T05:23:26.625Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -274679,7 +274679,7 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-10-16T03:42:44.196Z",
-      "detailDue": true,
+      "detailDue": false,
       "description": "Connect your Cadence account and ask about your own money in plain language: how your budgets are tracking this month, what you can still spend this week, which bills are due soon, how your spending compares to last month, how your goals are progressing, and how your net worth has changed over time.\n\nAnswers come from your live Cadence data each time you ask. The connection is read-only: ChatGPT can read your budgets, transactions, accounts, bills, income, goals and investments, but it cannot move money, edit anything, or connect new accounts. You can disconnect at any time from ChatGPT or from Settings in Cadence.",
       "information": [
         {
@@ -274711,8 +274711,8 @@
         }
       ],
       "extractionMethod": "rendered-description-metadata-match",
-      "detailCheckedAt": "2026-10-16T03:45:05.939Z",
-      "detailFailures": 24,
+      "detailCheckedAt": "2026-12-28T05:20:31.596Z",
+      "detailFailures": 0,
       "translationAttemptRun": "38846672078:1",
       "translation": {
         "summary": "预算、净资产与目标",
@@ -274728,12 +274728,7 @@
           "total_tokens": 1598
         }
       },
-      "lastMissingAt": "2026-12-07T06:59:00.631Z",
-      "detailNextAttemptAt": "2026-12-05T03:05:58.640Z",
-      "detailError": {
-        "at": "2026-12-04T03:05:58.640Z",
-        "message": "No usable official description reference"
-      }
+      "lastMissingAt": "2026-12-07T06:59:00.631Z"
     },
     "plugin_asdk_app_6abe51449b2481918411801b24643677": {
       "id": "plugin_asdk_app_6abe51449b2481918411801b24643677",
@@ -444902,7 +444897,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Viggle turns a character into a moving video. Give it a photo, illustration or avatar and a motion, either a short video of someone moving or one of Viggle's official motion templates, and it produces a Mix: your character performing that motion.\n\nWhat you can do:\n- Browse and search the official Viggle motion library by tag.\n- Animate a character with an official motion or with your own motion video.\n- Keep the original background or swap in a green or white one.\n- Follow a Mix while it renders and pick it up again later.\n- Check your credits and list your recent Mixes.\n\nSign in with your Viggle account; no API key is needed. It does not make text-only videos, edit existing videos, buy credits or delete content.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Character animation, Motion template library, Image and video upload, Green or white background",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Viggle AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://viggle.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:10.287Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b12bde392588191a18aceb5b6202923": {
       "id": "plugin_asdk_app_6b12bde392588191a18aceb5b6202923",
@@ -444917,7 +444945,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Make a Game: AI Game Creator is Deep Tech Engine's game-making helper. Tell it what you'd like to play and answer up to three quick questions, and it gets your game ready to build.\n\nMake your game: a link to a partner's online AI builder with your answers filled in. You sign up there, and it builds the game as a playable version that you can change by chatting.\n\nPlan it: the core loop, design pillars, scope for your team and time, team roles, phases from concept to launch and the main risks.\n\nBudget it: the team, software, bought assets, marketing and a contingency, with the total and the cost per month.\n\nWrite it down: an outline of the game design document, with what to write in each section.\n\nLimitations: plans and budgets are estimates and a starting point to review, and the partner's builder has its own terms and plans.\n\nMake a Game: AI Game Creator is an independent plugin by Deep Tech Engine.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "A short game brief from up to three quick questions, A link to build your game with a partner AI builder, Game development plans, Core loop and design pillars, Scope, team roles and phases from concept to launch, Main risks and how to reduce them, Game budgets, Game design document outlines",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.18",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:12.912Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af42cb82db48191880491bbe636ca25": {
       "id": "plugin_asdk_app_6af42cb82db48191880491bbe636ca25",
@@ -444932,7 +444993,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Bright Data brings live public web data into ChatGPT and Codex.\n\nSearch the web: get live search results for one query or a batch of queries.\n\nRead pages: open public pages live, at the moment you ask, so answers use the page as it is right now. Get them as clean markdown, one page or several at a time.\n\nSign in with your Bright Data account to start. Requests run on your account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Web search, Page reading",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Bright Data",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://brightdata.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:15.041Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aec057c36b08191a1a91f069be2c05f": {
       "id": "plugin_asdk_app_6aec057c36b08191a1a91f069be2c05f",
@@ -444947,7 +445041,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Manage Wati customer operations from ChatGPT. Search contacts and conversations, review templates, campaigns, channels, segments, and messaging activity; manage automations, chatbots, teams, webhooks, and WhatsApp customer interactions, along with Instagram, Messenger and web chat. The connected Astra tools also support managing AI agents, their knowledge bases and FAQs, testing agent replies, and reviewing conversation and lead analytics. Actions that change account configuration or contact data, publish agents, or communicate with customers require explicit, complete user direction.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Wati",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.wati.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:17.044Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b118d2bcc588191b9b4c3550b598ff7": {
       "id": "plugin_asdk_app_6b118d2bcc588191b9b4c3550b598ff7",
@@ -444962,7 +445084,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Buy, sell, rent, lease, hire and find help nearby, from your chat. Say what you have or what you need, and where. Dunoya connects both sides in real time: real people and shops near you can answer live.\n\nWhen you need something\nA house, a shop or land to rent, lease or buy. A used car, a repair, a tutor, something from a shop, or a job. Say what, where and when. You see who offers it, and you choose whom to ask. They get an alert and reply, and their replies appear in the chat. You can add a photo of what you're looking for.\n\nWhen you offer something\nSell an old phone, a car, a bike, furniture or land. Rent or lease out a room, a house or a shop. Or list your work, your business, your products, food or a job. You check the words and the places before anything is saved, and you can add photos. When someone asks for it and chooses you, you get the request and answer in the chat.\n\nWho it's for\nHouse owners and tenants, buyers and sellers, shops and other local businesses, workers and employers.\n\nExamples\n- Sell my study table, 2 years old, in Velachery\n- My small shop in Adyar is for rent, 200 sq ft\n- Find an electrician who can come to Adyar today\n- Look for a used scooter anywhere in Chennai\n- Find a room for one person near Guindy\n- I need a cook for my small hotel in Tambaram\n- I run a bakery in Kolathur. Send me requests for birthday cakes\n\nGood to know\n- Replies depend on who near you has joined. In some places nobody may offer it yet, and then you are told so.\n- Search a whole city, or up to four areas in it.\n- Messages can be shown in English, Tamil, Hindi, Telugu and Malayalam.\n- Dunoya doesn't pass on your phone number, and messages can't carry phone numbers, email addresses or home addresses.\n- Dunoya doesn't check people's skills, goods or papers. For land, a house or a vehicle, check the papers and the ownership yourself. You deal with the person directly, and you pay that person directly.\n- For people aged 18 and over. It isn't a dating service.\n- Sign in with a mobile number in India, or with Google in other countries. For alerts, use the Dunoya Live app on Android, or add dunoya.in/app to the Home Screen on iPhone.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Dunoya Native Technologies LLP",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dunoya.in/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:19.029Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b19af5b7038819197c718a46cbd8de3": {
       "id": "plugin_asdk_app_6b19af5b7038819197c718a46cbd8de3",
@@ -444977,7 +445127,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Picchat is a WhatsApp Business platform for teams, built on the WhatsApp Cloud API: shared inbox, campaigns, automations, sales pipelines and AI assistants.\n\nThis plugin connects ChatGPT to your Picchat account. You sign in to Picchat and approve the connection; ChatGPT then works with the same data and permissions your user has in the Picchat dashboard, limited by your permission group and by the channels you are assigned to.\n\nWhat you can ask:\n- Review open conversations: which have been waiting longest, which channel or agent is overloaded, what customers are asking about.\n- Read a conversation or a contact's history and get a summary.\n- Look up and segment contacts by properties, tags, lists and conversation history.\n- Check how campaigns and broadcasts performed (sent, delivered, read, replies, clicks) and compare them.\n- See service reports: response times, satisfaction scores and conversations past their deadline.\n- Review the account setup: WhatsApp channels, approved message templates, users, AI assistants and knowledge bases.\n\nIf your user has permission in Picchat, you can also act: reply to a conversation, transfer or close it, create and update contacts and lists, prepare a broadcast, manage pipeline cards, and edit and test AI assistants. Actions that reach your customers or delete data show what will happen and ask for your confirmation first.\n\nYou need an existing Picchat account. Access can be revoked at any time in Picchat under My account. Picchat does not store your ChatGPT conversations; the plugin only calls Picchat's own API with the signed-in user's permissions.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read WhatsApp conversations, Search and segment contacts, Review campaign results, Service and sales reports, Reply to and manage conversations, Manage contacts and lists, Prepare broadcasts, Configure and test AI assistants",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Picchat",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://picchat.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:21.094Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2288cfd2dc8191bd8c25c931fb4325": {
       "id": "plugin_asdk_app_6b2288cfd2dc8191bd8c25c931fb4325",
@@ -444992,7 +445175,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Shop Slate Mobile wireless plans in ChatGPT. Compare the Light, Solid and Unlimited plans for one or more lines, check network coverage for a US ZIP code, check whether your current phone works on Slate Mobile with its IMEI, and see how much you could save compared with your current bill. When you are ready, enter your details and US billing address, review an order summary with taxes, and finish payment on a secure Slate Mobile payment page. Plans use eSIM; devices that need a physical SIM are directed to the Slate Mobile website. Slate Mobile does not sell phones or device protection in ChatGPT. Existing Slate Mobile customers are asked to log in on the Slate Mobile website.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Browse and compare mobile plans, Check network coverage by ZIP code, Check device compatibility by IMEI, Compare savings with your current bill, Check out with eSIM",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Slate Mobile",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://slate-mobile.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:23.052Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad81d1f36a08191bd59566d2b35ea34": {
       "id": "plugin_asdk_app_6ad81d1f36a08191bd59566d2b35ea34",
@@ -445007,7 +445223,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Scento Perfume API is a perfume adviser drawn from the Scento Compendium, written in Paris by Scento. Ask for the portrait of a perfume and you get its top, heart and base notes, its family in Scento's own system and a page on scento.com to read further. Contrast two or three scents before you choose, find perfumes that share a favourite's structure, learn how vetiver or ambroxan reads on skin and where it takes the lead, meet a house, or have a small wardrobe and an occasion edit composed for you. It covers 700+ designer and niche perfumes and 400+ raw materials, in ten languages. Read-only.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Perfume portraits, Side-by-side perfume contrasts, Scent neighbours, Raw material portraits, Perfumes by note or material, Perfume house portraits, Fragrance family map, Occasion edits, Fragrance wardrobe composer, Perfumery lexicon, Journal search",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Scento International LTD",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.scento.com/developers"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:25.062Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac79af874b0819180ae6062fa590048": {
       "id": "plugin_asdk_app_6ac79af874b0819180ae6062fa590048",
@@ -445022,7 +445271,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "For DB Investing clients with linked MT5 accounts. Connect with OAuth to list accounts, read equity and margin, fetch live quotes, and review open positions. You can prepare market orders in an inline confirmation card. An order reaches MT5 only after you explicitly confirm it in chat. Close and modify workflows use the same confirmation process. Desk snapshot cards are read-only. Not personalized investment advice. Trading involves substantial risk of loss.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List MT5 accounts, Account snapshot and risk, Live quotes and symbols, Open positions, Draft and confirm trades, Close and modify positions, Revoke OAuth connection",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "DB Investing",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dbinvesting.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:27.470Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c": {
       "id": "plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c",
@@ -445037,7 +445319,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-28T05:20:02.586Z",
       "firstSeenAt": "2026-12-28T05:20:02.586Z",
-      "information": []
+      "detailDue": false,
+      "description": "Don't book before checking here: cheaper hotel prices, airlines worldwide, the full cost with bags and transfers. Then we book it for you.\n\nThe cheapest ticket is not always the cheapest trip, and the same hotel room is not the same price everywhere. LetsFG checks before you pay, then books your flight or your hotel for you.\n\nHotels: live rates shown with taxes and fees included. Photos, reviews, breakfast, cancellation terms and the total for your stay.\n\nFlights: ask ChatGPT in plain words. LetsFG then:\n1. Searches airlines worldwide, low-cost carriers included, plus the major booking sites and travel agencies.\n2. Opens the map: every airport in both cities, and split tickets when two one-ways beat a return.\n3. Prices the whole trip: bags, airport transfers and Uber into the city.\n4. Checks the flight's on-time record and how often it is cancelled.\n5. Hands you three picks instead of three hundred: best overall, most convenient, cheapest.\n\nPaste a link to an offer you found elsewhere and LetsFG looks for the same trip. Not ready? LetsFG can watch the price, with a daily scheduled task in ChatGPT that checks it. Planning with friends? Share the trip; they can open it in their own ChatGPT.\n\nBooking: you check the trip in LetsFG's booking card right in the chat, then approve and pay on letsfg.co, and a LetsFG booking agent buys the ticket or room in your name and sends the confirmation. Flights and hotels are separate bookings, not a package: after you book one, the other can be booked 24 hours later. After you book, LetsFG e-mails you if your flight is delayed or cancelled.\n\nYour money:\n- Prices are shown as the total, taxes included.\n- Nothing is booked until you approve the price on letsfg.co.\n- Your card is charged only once the booking is confirmed. If a price changes, LetsFG asks first.\n- Payment runs on letsfg.co, outside the chat. Neither ChatGPT nor LetsFG sees your full card number.\n\nYour details: to book, the airline or hotel needs each traveller's name, date of birth and contact details. You enter them once in LetsFG's own booking card in ChatGPT, not typed into the conversation. If an airline also needs a passport, LetsFG asks for it later on a secure letsfg.co page, never in the chat. They are saved to your LetsFG account and shared only with the airline, hotel or booking site that issues your booking. You can change or delete them there at any time.\n\nCheap flights, plane tickets, airfare, hotel deals, price alerts, flight deals, flexible dates, day trips, group trips, refundable fares, last-minute trips, city breaks.\n\nWorks in 15 languages: tanie loty, vuelos baratos, günstige Flüge, vols pas chers.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "LetsFG",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://letsfg.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-28T05:20:29.518Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -577534,23 +577844,23 @@
     "runId": "52230299020",
     "runAttempt": "1",
     "startedAt": "2026-12-28T05:18:03.895Z",
-    "updatedAt": "2026-12-28T05:20:02.607Z",
+    "updatedAt": "2026-12-28T05:23:58.926Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 15,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6503,
-      "details": 6493,
+      "details": 6503,
       "translated": 3343,
       "missing": 13,
       "removed": 1595,
-      "pendingDetails": 1232,
+      "pendingDetails": 1221,
       "pendingTranslations": 3160
     }
   }
