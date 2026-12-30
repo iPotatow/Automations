@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-29T19:33:21.118Z",
-  "total": 6523,
-  "details": 6523,
-  "translated": 3331,
-  "missing": 11,
-  "removed": 1603,
-  "pendingDetails": 1233,
-  "pendingTranslations": 3192,
+  "generatedAt": "2026-12-30T05:32:40.854Z",
+  "total": 6556,
+  "details": 6518,
+  "translated": 3321,
+  "missing": 23,
+  "removed": 1608,
+  "pendingDetails": 1289,
+  "pendingTranslations": 3235,
   "lastRun": {
-    "runId": "52596427851",
+    "runId": "52687001387",
     "runAttempt": "1",
-    "startedAt": "2026-12-29T19:30:22.706Z",
-    "updatedAt": "2026-12-29T19:33:15.683Z",
-    "mode": "translate",
+    "startedAt": "2026-12-30T05:30:31.416Z",
+    "updatedAt": "2026-12-30T05:32:40.190Z",
+    "mode": "incremental",
     "detailRequests": 0,
-    "translationRequests": 150,
-    "translationAttempts": 50,
-    "translationLimit": 50,
-    "aiConfigured": true,
+    "translationRequests": 0,
+    "translationAttempts": 0,
+    "translationLimit": 250,
+    "aiConfigured": false,
     "blocked": false,
     "aiBlocked": false,
-    "errors": 50,
+    "errors": 0,
     "stats": {
-      "total": 6523,
-      "details": 6523,
-      "translated": 3331,
-      "missing": 11,
-      "removed": 1603,
-      "pendingDetails": 1233,
-      "pendingTranslations": 3192
+      "total": 6556,
+      "details": 6518,
+      "translated": 3321,
+      "missing": 23,
+      "removed": 1608,
+      "pendingDetails": 1289,
+      "pendingTranslations": 3235
     }
   },
   "lastScan": {
-    "id": "52463731358",
-    "at": "2026-12-29T06:25:56.999Z",
+    "id": "52687001387",
+    "at": "2026-12-30T05:32:40.167Z",
     "complete": true,
-    "seen": 6512,
-    "previous": 6503,
+    "seen": 6533,
+    "previous": 6523,
     "categories": [
       {
         "category": "featured",
@@ -55,37 +55,37 @@
       },
       {
         "category": "productivity",
-        "count": 567,
+        "count": 566,
         "status": "stable-observed"
       },
       {
         "category": "creativity",
-        "count": 577,
+        "count": 578,
         "status": "stable-observed"
       },
       {
         "category": "developer-tools",
-        "count": 452,
+        "count": 454,
         "status": "stable-observed"
       },
       {
         "category": "business-and-operations",
-        "count": 650,
+        "count": 649,
         "status": "stable-observed"
       },
       {
         "category": "data-and-analytics",
-        "count": 657,
+        "count": 658,
         "status": "stable-observed"
       },
       {
         "category": "communication",
-        "count": 432,
+        "count": 437,
         "status": "stable-observed"
       },
       {
         "category": "education-and-research",
-        "count": 526,
+        "count": 528,
         "status": "stable-observed"
       },
       {
@@ -95,7 +95,7 @@
       },
       {
         "category": "security",
-        "count": 211,
+        "count": 214,
         "status": "stable-observed"
       },
       {
@@ -105,7 +105,7 @@
       },
       {
         "category": "healthcare",
-        "count": 475,
+        "count": 484,
         "status": "stable-observed"
       },
       {
