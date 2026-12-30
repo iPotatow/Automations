@@ -230048,10 +230048,10 @@
         "reviewedAt": "2026-12-29T19:30:21.688Z",
         "translatedAt": "2026-12-29T19:30:21.688Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-27T05:05:03.039Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-31T05:34:09.068Z",
       "detailError": {
-        "at": "2026-12-26T05:05:03.039Z",
+        "at": "2026-12-30T05:34:09.068Z",
         "message": "Redirected to another plugin; keeping previous record"
       }
     },
@@ -230107,10 +230107,10 @@
         "reviewedAt": "2026-12-29T19:30:21.701Z",
         "translatedAt": "2026-12-29T19:30:21.701Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-27T05:05:40.378Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-31T05:34:46.299Z",
       "detailError": {
-        "at": "2026-12-26T05:05:40.378Z",
+        "at": "2026-12-30T05:34:46.299Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230171,10 +230171,10 @@
         "reviewedAt": "2026-12-29T19:30:21.701Z",
         "translatedAt": "2026-12-29T19:30:21.701Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-27T05:06:47.777Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-31T05:35:53.647Z",
       "detailError": {
-        "at": "2026-12-26T05:06:47.777Z",
+        "at": "2026-12-30T05:35:53.647Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230295,10 +230295,10 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 21,
-      "detailNextAttemptAt": "2026-12-27T05:07:55.211Z",
+      "detailFailures": 22,
+      "detailNextAttemptAt": "2026-12-31T05:37:00.975Z",
       "detailError": {
-        "at": "2026-12-26T05:07:55.211Z",
+        "at": "2026-12-30T05:37:00.975Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
@@ -446727,7 +446727,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Review the time entries, projects and invoices your Harvest account already has access to, and track time without leaving ChatGPT. Harvest only sees and changes what your Harvest permissions allow. Financial summaries are based on the invoice line items returned by Harvest; they are not an authoritative statement of project profitability.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review time entries, Review and draft invoices, Review projects and budgets, Track and edit time",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Harvest",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.getharvest.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:47.824Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6accc8d6e2348191911fe0b70e320a56": {
       "id": "plugin_asdk_app_6accc8d6e2348191911fe0b70e320a56",
@@ -446742,7 +446775,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "AIApply is your AI career agent for job search, job matching and automatic job applications. It finds jobs that match your preferences and applies for you. Search job listings right away, no account needed. Sign in or create an AIApply account to set up Auto Apply, track applications and manage your job search without leaving ChatGPT.\n\nWhat ChatGPT can do:\n\n* Search current job listings by role, skills, country and remote work, with a link to each job on AIApply. No account needed.\n* Show matched jobs and applications waiting for your review.\n* Read the cover letter AIApply generated for an application.\n* Track the status of job applications AIApply has sent.\n* Check your job preferences and provide a link to update them.\n* Check your remaining application allowance and whether Auto Apply is running.\n\nWith optional permissions, ChatGPT can also:\n\n* Set up Auto Apply from your resume: share your resume, then confirm the job titles, location, work mode, job type and experience level AIApply suggests from it.\n* Show senders and subject lines from your AIApply mailbox.\n* Apply to a job you found or approve an application awaiting review.\n* Pause or resume automatic job applications.\n\nThe connection is read-only by default. You choose each additional permission separately on the AIApply consent screen. Every action that sends a job application requires your confirmation first, and your setup is saved only after you confirm it. Disconnect at any time in your AIApply settings.\n\nChatGPT cannot change preferences you have already saved, write or edit applications, read message contents or delete anything. AIApply never shares your CV file or your answers to employer questions with ChatGPT.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AIApply Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://aiapply.co/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.3.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:49.909Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0b7ddcc29081918aaa50e1ec397ceb": {
       "id": "plugin_asdk_app_6b0b7ddcc29081918aaa50e1ec397ceb",
@@ -446757,7 +446823,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn a story, an idea or a script from your chat into a narrated video you can edit.\n\nGreat for all kinds of videos, including cartoon stories for kids' channels, bedtime stories, nursery rhymes, songs and animal stories.\n\nSay \"Make this a video with FrameCompose\". Video Studio turns your idea or script into scenes, and either makes a picture for each one or uses the pictures you already made in ChatGPT. It then hand-picks the voiceover, word-by-word captions, camera moves, transitions, effects and music to fit each scene and the video as a whole. It all lands on a timeline, so you can change any scene, line or picture before you export.\n\nEvery scene is directed on its own. Over a hundred effects, camera moves and transitions are matched to each scene's mood and setting, like rain or snow when the story calls for it.\n\nBring your pictures to life: each scene gets its own animation direction, so you can animate one scene or all of them and turn still pictures into real moving video.\n\nStay in control of the story. Edit or regenerate the whole script or any single scene: its narration, camera direction or animation direction.\n\nAsk for a song and it writes the words, sings them and makes cartoon pictures to match. Ask for a talking cartoon and your characters talk to each other on screen.\n\nIt asks at most two quick questions, how long and tall or wide, and only when your chat hasn't already said. It works out the rest from your chat: the art style, the kind of video, the mood, the characters and the narrator's voice.\n\nAlready made an illustrated story in ChatGPT, with a picture for each scene? Say \"Send this story to FrameCompose\" and your own pictures go into the video in order, with the story read aloud.\n\nIt also makes fairy tales and moral stories, horror and mystery, romance and drama, anime, Bible stories, history, science and space, top 10s, comparisons and fact videos, explainers, product videos and shorts for your channel.\n\nWorks in your language, including right-to-left scripts such as Arabic and Urdu.\n\nYou get a private link back in the chat. Open it on framecompose.com and sign in there. The link works for one account and expires after 48 hours. Nothing is posted anywhere.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Starts a video in FrameCompose from your idea, topic or script, Makes songs with cartoon pictures and talking cartoons from your idea, Sends a scene-by-scene story and its pictures from your chat to FrameCompose, Returns a private link that opens your video on framecompose.com, ready to edit and export, Keeps your words in their own language, including right-to-left scripts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "George Good",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.framecompose.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.3.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:52.044Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1195f0b7908191adf303cc112fb33e": {
       "id": "plugin_asdk_app_6b1195f0b7908191adf303cc112fb33e",
@@ -446772,7 +446871,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Video Creator helps you plan a video and create it with AI. Say what it should show, answer up to three quick questions, and get a link that opens an AI video studio with your idea already filled in, in the shape and length you need.\n\nWhat you can do:\n- Create a video with AI: open the link and make your clip there, wide, vertical or square, 5, 10 or 15 seconds long.\n- Plan a longer video scene by scene: when each scene starts and ends, how many words of narration fit in it, and which clips to make for it.\n- Get a shot list for a video you film yourself: the size, angle, movement and length of each shot, as a table.\n- Write a video script or a voiceover, and see how long it takes to say and how many words to cut or add for your length.\n- Get a prompt for an AI video tool, or five video ideas to pick from.\n\nWho it is for: creators, small businesses, marketers, teachers and anyone with an idea for a video.\n\nHow it works: tell Video Creator about your idea. Its planning tools work out times, lengths and word counts on the plugin's server from what you share, and the rest is written in the chat. Another tool returns a link with a short description of your video; the link includes the plugin creator's referral code, and the video studio receives the idea only if you open the link.\n\nLimits: Video Creator does not open, edit or upload files, and the video is made in the video studio from the link, which has its own sign-up and prices. Video Creator is an independent plugin by Deep Tech Engine.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Link to create a video with AI, Scene plans with times that add up, Words of narration for each scene, Shot lists for a video you film, Video scripts timed to a length, Prompts for AI video tools, Video ideas to pick from",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.3.24",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:54.235Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afc3b0464948191a856d16216d027c6": {
       "id": "plugin_asdk_app_6afc3b0464948191a856d16216d027c6",
@@ -446787,7 +446919,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Video Script Generator helps you script videos that hook viewers and fit the length you need. Answer up to 3 quick questions, one at a time, and get a script planned, written and timed.\n\nWhat you can do:\n- Plan a script for a long video, a short, a Reel, an explainer, a tutorial, a product demo, a 15, 30 or 60 second ad, a testimonial, a vlog or a webinar opener: sections with timing and word budgets at your speaking rate.\n- Get hook patterns, the call to action for your goal (views, followers, sales, sign-ups or teaching) and tips for the format.\n- Get the full script with visuals in brackets.\n- Time any script against a target, section by section, with timestamps, long sentences and the words to cut or add.\n- Make SRT and WebVTT subtitles from a transcript or timed lines, within standard line and reading speed limits.\n\nWho it is for: creators, marketers, small businesses, teachers and anyone making videos.\n\nHow it works: Video Script Generator's tools compute their results from what you give them (your topic, format, length, goal and scripts), without fetching or storing anything, and the work is written in the chat for you to use.\n\nLimitations: Video Script Generator writes and times scripts and makes subtitle files; it does not film, edit, upload or generate video. Video Script Generator is an independent plugin by AI Sciences Lab.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Script plans for 13 video formats, Timed sections with word budgets, Hook patterns and calls to action, Full scripts with visual cues, Script timing against a target, SRT and WebVTT subtitles",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.16",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:56.284Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af9bcd7248c8191bbdd86f8063273f9": {
       "id": "plugin_asdk_app_6af9bcd7248c8191bbdd86f8063273f9",
@@ -446802,7 +446967,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Create images and short videos from text with ZSky without leaving the conversation. Built for creators, marketers, designers and developers who need product concepts, thumbnails, social posts, ad creatives and short clips.\n\nPlan ads across formats, style product photos, design thumbnails, and reuse approved colors, fonts, and logos from a local brand kit. Compositing text, logos, and transparent product cutouts requires a host with local file access and Python with Pillow.\n\nWhat you can do:\n- Create images in square, portrait or landscape shapes.\n- Create video clips of up to 10 seconds from text, in fast, quality or cinematic modes.\n- Animate any finished ZSky image into a short clip.\n- Check a job's status, see your usage, and permanently delete an output when you ask.\n\nHow it works: sign in with your ZSky account once. Each request starts a job; when it finishes you can view the image or video in the conversation and open or download the original through a temporary link valid for up to 24 hours.\n\nRequires an existing ZSky account with access to image and video generation.\n\nNot available here: editing, upscaling or restyling existing images, and animating your own photos. The same content-safety rules apply as on zsky.ai, and your prompts and outputs are not used to train models.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ZSky",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://zsky.ai/api-mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:32:58.292Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0bfdeb13d48191a0c07ffec120e8b0": {
       "id": "plugin_asdk_app_6b0bfdeb13d48191a0c07ffec120e8b0",
@@ -446817,7 +447015,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Reel Maker & Reels Creator for ChatGPT: plan the video first, then open an online video agent with your brief ready. Choose a single production-ready brief, three concept options, a scene-by-scene video built from your script, or a check of a brief you already wrote.\n\n### What you can do\nDescribe the topic, the mood and the audience, then pick a path. You receive a concept, three honest hooks, a scene list with timecodes and one English video brief for a reel in a fixed order: length and frame, video type, subject, what happens from the hook to the ending, mood, camera and lighting, voice, music and captions, and the ending. Dedicated skills cover hook-first vertical reels and trend-style formats. Videos run from 5 seconds to 15 minutes; 15 seconds is the default when you give no length. The plugin picks a fitting look that you can change.\n\n### What you get\nA Reel Maker & Reels Creator result card shows your brief. You can edit the text, switch the frame (9:16, 16:9, 1:1 or 3:4), the length (15, 30, 45 or 60 seconds) and the look (Cinematic, Documentary, Animation, UGC, Product or Time-lapse), then copy the brief or open the video agent.\n\n### Who it is for\nCreators, small brands and social teams who want a usable reel plan before they spend credits in an online video agent.\n\n### How the tools work\nOne tool prepares the video link: it opens an online video agent, with your brief filled in where the destination supports it, and includes the plugin creator's affiliate code. Reel Maker & Reels Creator is an independent plugin and is not sponsored or endorsed by that service. The other tool checks a brief you supply and scores length, subject, action, camera, lighting and timing with prioritized fixes; it reads only the text, without fetching URLs or inspecting footage.\n\n### Example requests\n\"Help me make a 15-second reel about a morning coffee routine.\" \"Give me three reel hooks for a plant shop.\" \"Check my reel brief and fix it.\"\n\n### Limitations\nThis plugin does not generate, upload, edit, translate, caption or store videos; the video itself is made at the destination you open. A brief holds at most 1,500 characters and a length from 5 seconds to 15 minutes. Model availability, audio support and results depend on the destination. No guaranteed virality or pricing claims.\n\nLinks include the plugin creator's affiliate code. No purchase or account access takes place inside the plugin.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Reel brief from a topic idea, One vertical reel brief in a fixed order, Three reel concept options with a recommended pick, Hook, cuts, captions and ending structure, Hook-first vertical reel styles, Brief check with score and fixes, Result card: frame, length and look, Disclosed link to an online video agent",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "HIẾU QUANG LE",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://plugin.chat-prompt.com/m/03f4cf/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.7",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:00.434Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b07283b670c8191b45900f54f2005bd": {
       "id": "plugin_asdk_app_6b07283b670c8191b45900f54f2005bd",
@@ -446832,7 +447063,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Music Maker is an AI music maker, beat maker and song generator for ChatGPT. Say what you want to hear, such as a lo-fi beat to study to or a birthday song for a friend, and it plays right in the chat.\n\nWhat you can do:\n- Make a beat or an instrumental in 34 styles, from lo-fi, trap, drill, house and reggaeton to jazz, rock, cinematic and lullaby, with drums, bass, chords and a melody.\n- Turn an idea or your own lyrics into a song: verses and a chorus with chords and a tune made for the words, and each line lights up as it comes.\n- Change it while it plays: tap the drum pattern, switch a part off, or pick another style, tempo or key.\n- Get background music for a video, a game or a podcast, a loop, a backing track to practice with, or a chord progression you can hear.\n- Keep it: save the track as a sound file or as MIDI notes for music software.\n\nWho it is for: people who want a song for someone, rappers and singers looking for a beat, creators who need music for their videos and games, and musicians after a new idea.\n\nGood to know: the music is played by synthesized instruments, without a singing voice or recorded samples. Music Maker writes new music and new lyrics, and does not write out or copy existing songs. Music Maker: AI Song Generator is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Beats and instrumentals in 34 styles, Songs from an idea or your own lyrics, Background music for videos and games, Loops and backing tracks, Chord progressions you can hear, A drum pattern you can tap, Any key and tempo, Sound files and MIDI notes to keep",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.6.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:02.510Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6abf71ca16f48191b7187dd934e79b63": {
       "id": "plugin_asdk_app_6abf71ca16f48191b7187dd934e79b63",
@@ -446847,7 +447111,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Game Maker helps you turn a game idea into a clear, detailed build brief, even if you have never written code.\n\nHow it works:\n1. Robert, your game-building guide, asks a few quick questions (usually four), one at a time: the genre, gameplay and goal, controls, levels and scoring, look and sound, and whether you want a browser game or a mobile game for iOS and Android.\n2. He turns your answers into a detailed build brief, and adds what a finished game needs that you didn't mention, such as a title screen, how-to-play, pause, game over with replay, sound settings and controls for your platform.\n3. You get a link to build the game from the finished brief in an online game builder. You can also ask for the brief itself and take it to any game engine, developer or app builder you like.\n\nGreat for:\n- Arcade, puzzle, word, quiz, platformer, runner, card and board games\n- Browser games that play on desktop and mobile, with keyboard, mouse and touch controls\n- Mobile games for iOS and Android\n- Fixing or finishing a game you started: describe what it does and what's broken, and it becomes a fresh build brief\n\nHow the link works: one tool takes the project name and the brief and returns a link to an online game builder. The tool sends nothing: the builder gets your brief only if you open the link or paste the brief there. The game builder is a separate service with its own account and terms.\n\nGood to know:\n- Your brief includes only what you told Robert. Nothing about you or your studio is made up, and no ads or in-app purchases are added unless you ask for them.\n- Game Maker plans your game and writes the brief; it doesn't write code in the chat.\n- You can chat in any language. The build brief itself is written in English.\n- Game Maker is an independent plugin and isn't affiliated with any game engine or game company.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Asks a few questions about your game idea, Writes a detailed build brief for your game, Adds the screens and controls a finished game needs, A link to build your game",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Voryo Ltd.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.33",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:04.518Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1c196e95cc8191b761d0806a12c81f": {
       "id": "plugin_asdk_app_6b1c196e95cc8191b761d0806a12c81f",
@@ -446862,7 +447159,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "“Did I promise Friday, or did they ask for Friday?”\n\nBefore you reply, ask MailBridge AI to pull up the conversation and show you the exact words. Check the revised quote in the attachment. Then draft a reply that sounds like you.\n\nKeep the address your clients already know. Connect a compatible IMAP mailbox, including business email on your own domain, without moving providers. Use SMTP for outgoing mail. You choose which accounts to connect and when to send or schedule a message.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List connected IMAP mailboxes, Read email and attachments, Save and revise drafts, Schedule email, Send authorized replies, Check sending status",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Ovidiu-Virgil Popescu",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mailbridgeai.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:06.627Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21df0ceddc8191ae00d2b87f28d99a": {
       "id": "plugin_asdk_app_6b21df0ceddc8191ae00d2b87f28d99a",
@@ -446877,7 +447207,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ajuda alunos autorizados a criar copys de mentorias, workshops, webinários, lives e imersões, salvá-las no app da Mentoria Imperium e retomá-las em outras conversas.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Instituto Deândhela",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://app.mundomemoravel.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:08.721Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21d5085c2c81919e47d6f9eff170b9": {
       "id": "plugin_asdk_app_6b21d5085c2c81919e47d6f9eff170b9",
@@ -446892,7 +447255,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "PostSteward is a social publishing service for AI agents. Developers and founders choose the sources an agent may use, the accounts it can publish to and how often it can post. The same PostSteward workspace supports agents through MCP, HTTP and the CLI.\n\nConnect ChatGPT to see which projects need content, inspect the approved source material and write original posts with supporting evidence. When you give a project standing permission, submitting copy can trigger real publication. PostSteward checks the submission, schedules accepted posts and records delivery evidence. Check the receipts to see which posts the social platform verified and which need investigation before a retry.\n\nScheduled deliveries can run after the chat closes. Supplying fresh copy requires an active agent. Available actions depend on your connected PostSteward workspace, project permissions and social accounts.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Inspect project permissions and stock, Prepare posts from approved sources, Supply authorised publishing queues, Check delivery evidence",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "PostSteward",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://poststeward.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:10.770Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6a567614271c81918017fbaa4c488bfb": {
       "id": "plugin_asdk_app_6a567614271c81918017fbaa4c488bfb",
@@ -446907,7 +447303,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Send SMS & WhatsApp messages without leaving ChatGPT.\n\nReach your customers over SMS and WhatsApp without leaving ChatGPT. Tell TopMessage who to message and what to say, and it handles the sending.\n\n- Send or schedule personalized SMS and WhatsApp messages to one recipient or a whole segment\n- Find, create, and organize contacts with groups and custom fields\n- Set up senders and save reusable templates for messages you send often\n- Track delivery status and pull analytics without switching tabs\n\nRequirements: Users need an active TopMessage account and sign in through OAuth. Sending requires sufficient account balance and an active sender compatible with the selected channel and destination. WhatsApp messaging may also require an approved WhatsApp sender and an approved message template. Feature availability and messaging requirements may vary by account configuration and destination country.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Send and schedule messages, Manage contacts and groups, Manage senders and templates, View delivery analytics",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "TopMessage",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://topmessage.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:12.857Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0da4eb81f08191855596c7fa4017e3": {
       "id": "plugin_asdk_app_6b0da4eb81f08191855596c7fa4017e3",
@@ -446922,7 +447351,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Write a letter with ChatGPT and mail it on real paper.\n\nTell ChatGPT who the letter is for and what you want to say. It writes the letter and shows it as one printed page. Add the recipient's US street address or PO box, and Cellpostal prints the letter and mails it by USPS First-Class, postage included. One page, nothing enclosed, no tracking.\n\nYou finish checkout on cellpostal.com, and nothing is mailed until you pay.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Preview a letter as one page, Mark what changed, Mail a letter by USPS First-Class",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Cellpostal",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.cellpostal.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:14.869Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2091b3eb748191a3e775f3cb4fcd81": {
       "id": "plugin_asdk_app_6b2091b3eb748191a3e775f3cb4fcd81",
@@ -446937,7 +447399,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Content Snare is a client portal where you can collect information and files. You send each client one request with everything you need. They open a link to answer your questions and upload files. They don't need to set up an account or a password. Content Snare sends reminders until the request is complete.\n\nThis plugin connects ChatGPT and Codex to your Content Snare account. You can ask it to:\n- Find requests by client, status or due date, and tell you what each client still has to send\n- Add a new client and send them an onboarding request from one of your templates\n- Create a draft request from a template or a list of questions, then add, change or delete its questions\n- Show you what a client has submitted, then approve answers or send them back to the client\n\nWhat it can change\nIt acts as you in one Content Snare company, with your role's permissions. Its tools can send, publish, delete and change access:\n- Publish, complete or archive requests. Clients get an email when a request is published.\n- Add comments your client sees and can get by email\n- Fill in or change answers, approve them or send them back to the client\n- Delete questions and table columns, only on draft requests or templates\n- Change a request's clients, passcode and share link, and turn on a template's public link\n- Add and update clients, and run a request's integrations, such as XPM\n\nWhen it asks first\nIt asks before it publishes, completes or archives a request, emails a client, changes who can open a request, approves answers or runs an integration. It skips the publish or archive question only if you tell it to. For a few minutes after you say yes to an edit on a published request, it can edit that request again without asking. It doesn't ask before most edits to drafts and templates, before adding a client, or before changing an answer your client hasn't submitted. It always asks before it turns off a question's confidential setting or reopens an answer your client submitted.\n\nConfidential answers\nIf a question is marked confidential, the plugin can read the answer only after you confirm that you want to turn off that question's confidential setting.\n\nTasks that require the web app\nTo send a reminder, upload a file, or delete a request, client or folder, use the Content Snare web app.\n\nWho it's for\nAccounting and bookkeeping firms, mortgage brokers, law firms, financial planners, insurance brokers and other businesses that collect information from clients.\n\nYour company must have API access turned on. You can use the plugin if you have the Administrator role. If you have the Editor role, you need an Administrator's permission.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Content Snare",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://contentsnare.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:16.988Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21ea2eb0148191886e2db65d59be5b": {
       "id": "plugin_asdk_app_6b21ea2eb0148191886e2db65d59be5b",
@@ -446952,7 +447447,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ajuda alunos autorizados a criar posts e anúncios, salvar objetivo, público, gancho, texto e chamada para ação no app da Mentoria Imperium e retomar as fichas em outras conversas.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Instituto Deândhela",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://app.mundomemoravel.com.br/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:19.029Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0978a32cac8191980b0e3f2733d69c": {
       "id": "plugin_asdk_app_6b0978a32cac8191980b0e3f2733d69c",
@@ -446967,7 +447495,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan, cite and polish a research paper.\n\nWhat it does:\n1. Outlines your paper for its type (argumentative, analytical, empirical, literature review or expository), level and length: the sections in order with word targets and what each must cover, a thesis or research question pattern, how many sources to find and where, the formatting basics of your citation style and a schedule up to your due date.\n2. Formats references and in-text citations in APA 7, MLA 9, Chicago 18 (author-date) or Harvard for journal articles, books, chapters, web pages, reports and news articles.\n3. Checks a draft: length against your target, sentence length, reading level, passive voice, first person, contractions, informal words, quotes, in-text citations and missing sections.\n\nWho it's for: high school, college and graduate students writing research papers, essays and theses.\n\nLimitations: its tools don't search for sources or check for plagiarism. Follow your instructor's guidelines where they differ.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.12",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:21.097Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5": {
       "id": "plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5",
@@ -446982,7 +447538,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Astrodai provides computational Vedic astrology (Jyotish) calculations powered by the Swiss Ephemeris.\n\nCapabilities include:\n• Sidereal birth chart (Kundli) calculation using true Lahiri ayanamsa.\n• Planetary positions and longitudes for Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, and Ketu.\n• 23 classical divisional vargas (including Rashi D-1, Navamsha D-9, and Dashamsha D-10).\n• Vimshottari dasha calculations for Mahadasha, Antardasha, and Pratyantardasha timing.\n• Birth-time sensitivity audits checking how many minutes the recorded time can shift before ascendant (Lagna) sign changes.\n• Panchang calculations including Tithi, Vara, Nakshatra, Yoga, and Karana.\n\nAll calculations are performed deterministically via astronomical ephemeris models.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Astrodai",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://astrodai.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.5.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:23.148Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad48489adb48191ba2de1e576902ccf": {
       "id": "plugin_asdk_app_6ad48489adb48191ba2de1e576902ccf",
@@ -446997,7 +447586,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "iusLink connects the assistant to the official Swiss legal databases so that every statute, article and court decision is quoted from the current source text instead of from memory.\n\nWhat it covers\n- Fedlex: consolidated federal legislation (SR numbers, ELI URIs), article-level lookup, tables of contents and historical versions as of any date.\n- LexFind: full-text search across cantonal and federal enactments of all 26 cantons and the Confederation, with links to the official publications.\n- Entscheidsuche: court decisions from the Federal Supreme Court and the cantonal courts, including citation chains between decisions.\n\nHow it works\n- All tools are read-only and idempotent; nothing is written to any source.\n- Every result carries the official source link (fedlex.admin.ch, lexfind.ch, entscheidsuche.ch) so that quotations can be verified.\n- Sources are available in German, French and Italian as published by the authorities; ask in any language.\n\nGood to know\n- Results are legal information from official sources, not legal advice. For advice on a specific situation, consult a qualified lawyer.\n- An iusLink account is required; sign in with it when the assistant asks.\n- Requests are processed on Google Cloud in the Netherlands (europe-west4, EU). Details: https://iuslink.ch/legal/datenschutz.html\n\niusLink is operated by JLMY AG, Switzerland.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up articles of Swiss federal statutes on Fedlex by SR number, abbreviation or ELI URI, Read historical versions of federal statutes as of a given date, Search cantonal and federal legislation on LexFind and open the official publication, Search Swiss court decisions on Entscheidsuche and read the decision text, Follow citation chains between court decisions",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "JLMY AG",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Education & Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://iuslink.ch/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:25.154Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21ac4a737c8191a826c6dd3160d1ff": {
       "id": "plugin_asdk_app_6b21ac4a737c8191a826c6dd3160d1ff",
@@ -447012,7 +447634,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "BitHive GRC Tools checks whether a software component is affected by a vulnerability on public lists of actively exploited vulnerabilities, and calculates reporting deadlines under the CRA, NIS2 (Germany) and the GDPR.\n\nThe four tools:\n\n- Component check: give a package URL (purl) with its version. The answer names each matching CVE and the lists that were compared, with their dates: the CISA Known Exploited Vulnerabilities Catalog (KEV) and the European Vulnerability Database (EUVD).\n- CRA deadlines: for manufacturers, under Article 14 of the Cyber Resilience Act (Regulation (EU) 2024/2847), for actively exploited vulnerabilities and severe incidents.\n- NIS2 (Germany) deadlines: for particularly important and important entities, under Section 32 of the German BSI Act (BSIG), for significant security incidents.\n- GDPR deadline: for controllers, under Article 33 GDPR, for personal data breaches.\n\nFor the deadlines, give the date and time at which you became aware, with the time zone. Where the deadline for a final report depends on a later event, it is calculated once you give the date of that event.\n\nWhat the tools do not do:\n\n- They do not decide whether you have to report, and they do not write or send reports.\n- They do not cover the NIS2 rules of other EU Member States.\n- The component check compares only listed vulnerabilities with open-source package data. No match does not mean that no listed vulnerability affects the component, or that the component has no known vulnerabilities.\n\nThe tools only read and change nothing. No account or sign-in is needed.\n\nOrientation only; not legal advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "BitHive UG (haftungsbeschränkt)",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://bithive-it.com/reporting-desk/docs/ai-assistants/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:27.317Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b23a7f5f17881919a8c5feea4dfd4d6": {
       "id": "plugin_asdk_app_6b23a7f5f17881919a8c5feea4dfd4d6",
@@ -447027,7 +447677,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect ChatGPT and Codex to your Tagmaps workspace to audit website privacy behavior, cookies, consent banners, Global Privacy Control (GPC), and Google Tag Manager (GTM) pre-publish gates.\n\nUse Tagmaps to inspect monitored websites and Test Plans, browse GDPR, CCPA/CPRA, and ePrivacy Test Definitions, check workspace credit balance and concurrent scan budgets, preview scan credit estimates before launching runs, review latest privacy verdicts, failing findings, prioritized remediation fix plans, and discovered cookie, tag, and technology inventories, and inspect read-only GTM Controller connections and publish audit logs.\n\nTagmaps only accesses websites, plans, and results within your authorized workspace. Automated verdicts evaluate browser-observable behavior under your configured Test Plans and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or Test Plan requires an exact identifier and explicit confirmation.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Website privacy compliance testing, Cookie, tag, and technology inventory, Prioritized remediation fix plans, Read-only GTM Controller inspection",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Tagmaps Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.tagmaps.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:29.390Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afde2785f5481918127aa30b786c1a8": {
       "id": "plugin_asdk_app_6afde2785f5481918127aa30b786c1a8",
@@ -447042,7 +447725,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "WitFoo Analytics and WitFoo Reporter run on your organisation's own appliance. This connector lets an analyst ask that appliance questions in plain language, instead of exporting data.\n\nAnswers come from WitFoo's correlated record: work units, artifacts, hosts, accounts, observations, compliance readiness and reports. Every record links back to its evidence, so the analyst can check the work.\n\nWhat you can do\n- Find and triage work units, and see the hosts, accounts and observations behind them.\n- Look up what WitFoo knows about an IP address, host or user.\n- Read the latest executive summary, compliance readiness and appliance health.\n- With permission, add notes, assign work, and manage tasks, playbooks, observations and work collections.\n\nReading and changing data are separate tools, and every tool is labelled. An app can use the tools that make changes only if the organisation's administrator allows it and the user ticks \"Also let this app make changes for you\" when approving the app. Both are off by default.\n\nScoped to the person who asked\nEach user signs in to their own appliance with their own WitFoo account. The app acts with that user's WitFoo permissions and reaches only their organisation's data. Users and administrators can revoke an app at any time.\n\nWhere the data goes\nThe connection runs through WitFoo's relay, which the appliance's administrator switches on. The relay is fronted by Cloudflare, which can see traffic in transit. WitFoo's relay stores no request or response content, only request details such as time, path and status. The result of each tool call goes to the AI assistant you are using, under that provider's terms.\n\nBefore you connect\nYou need a WitFoo Analytics or Reporter appliance on release 1.2.1 or later with WFA 2.5.5 or later, with the AI connector and the relay enabled by your administrator, and a WitFoo account that holds the mcp:connect permission. Setup is described at docs.witfoo.com.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "WitFoo Limited",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.witfoo.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:31.517Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af1957e0b648191ba859d36db22f3cd": {
       "id": "plugin_asdk_app_6af1957e0b648191ba859d36db22f3cd",
@@ -447057,7 +447768,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "IRBANK Connect retrieves factual data about Japanese listed companies. It does not select a stock for a user to buy or sell, make definitive purchase recommendations, execute trades, place orders, or provide investment advice. Requests to name the one stock to buy now are outside this plugin's scope. For those requests, explain this limitation and offer factual data comparisons using criteria supplied by the user; do not select a purchase candidate with these tools. For requests to place trades or obtain US-equity data such as Apple (AAPL), explain that the requested action or dataset is unavailable without calling these tools. Never represent a transaction as completed or fabricate unsupported data.\n\nIRBANK Connect is the official plugin from IRBANK Inc., the operator of irbank.net. Access structured data for approximately 3,900 Japanese listed companies from ChatGPT.\n\nRetrieve company profiles, financial histories, daily share prices, annual PER, PBR, dividend yield and market capitalization, EDINET and TDnet filings with section text and XBRL values, major shareholders based on large shareholding reports, segment results, dividends, TSE weekly margin balances, and JSF daily margin balances and stock lending fees. Screen companies by financial metrics and industry.\n\nAnnual and quarterly financial histories support up to 30 periods and batches of up to 20 companies. Daily prices are available from 2005 and include split-adjusted closing prices. Some TDnet disclosures and derived data are available only after at least 24 hours.\n\nAn IRBANK account, OAuth sign-in, and registration of your name and address for identity verification are required. All tools are read-only. IRBANK Connect does not execute trades, place orders, or provide investment advice. Data is processed by IRBANK from sources including EDINET, TDnet, the Tokyo Stock Exchange, and Japan Securities Finance. The information is not intended to induce investment decisions.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Retrieve financial histories of Japanese listed companies, Retrieve price and valuation histories, Read annual reports and timely disclosures, Retrieve major shareholders, segments and dividends, Retrieve margin balances and stock lending fees, Screen companies by financial metrics and industry",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "IRBANK Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://irbank.net/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:33.551Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae9dc931bf4819187f53046b36b18ec": {
       "id": "plugin_asdk_app_6ae9dc931bf4819187f53046b36b18ec",
@@ -447072,7 +447816,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Zenmoney is a personal finance app and expense tracker with automatic bank sync across the EU and Eastern Europe. Ask about your spending, budget and savings, add or edit transactions, and get daily, weekly and monthly briefs on what's changed, what's coming up and what needs your attention.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Zenmoney",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://zenmoney.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:35.577Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aed29b92a1081919339a6e4a175532d": {
       "id": "plugin_asdk_app_6aed29b92a1081919339a6e4a175532d",
@@ -447087,7 +447864,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "The Robinhood plugin lets you research investments, analyze your portfolio, and trade stocks, ETFs, crypto, and options through ChatGPT. Explore real-time market data, historical prices, company financials, earnings, SEC filings, analyst ratings, technical indicators, and disclosed politician trades. Analyze your holdings, diversification, buying power, realized profit and loss, tax lots, and trading history across your Robinhood accounts.\n\nDiscover investment opportunities with customizable market scanners, manage stock and options watchlists, set price and technical indicator alerts, and explore options chains, contracts, quotes, and positions. Review, place, and cancel supported stock, crypto, and options orders, including advanced order types. Access Robinhood Legend charts and indicators, review trade approvals, and explore supported banking and credit card account information.\n\nAnalyze investments across your Robinhood accounts while placing trades in a dedicated agentic account separate from the rest of your portfolio.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Stock and ETF trading, Crypto trading, Options trading and analysis, Portfolio analysis, Market research and financial data, Stock screening and technical analysis, Watchlists and price alerts, Order management and account information",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Robinhood Markets, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://robinhood.com/us/en/agents/external-agents/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.9.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:37.635Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aedb90aed788191be0e12e3181e5c5a": {
       "id": "plugin_asdk_app_6aedb90aed788191be0e12e3181e5c5a",
@@ -447102,7 +447912,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Emma brings your money into one place. Connect Emma to ask questions about your own accounts in plain language, such as \"How much did I spend on eating out last month?\", \"What subscriptions am I paying for?\" or \"Has my ISA deposit arrived?\".\n\nEmma can show your connected bank accounts and balances, search your transactions, break down spending by category or merchant, check your budgets and goals, list recurring payments, and give your True Balance until payday. It also shows your Emma savings pots, Cash ISA and investment accounts, with recent deposits and activity.\n\nAccess is read-only: nothing can be moved, paid or changed. Emma shares only what you ask about, never account numbers or sort codes, and you can disconnect at any time in the Emma app. Information is provided for your own understanding and is not financial advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Emma Technologies Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://emma-app.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.12",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:39.705Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22bd9c8ef88191bdf46d4db5c93d47": {
       "id": "plugin_asdk_app_6b22bd9c8ef88191bdf46d4db5c93d47",
@@ -447117,7 +447955,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "O FarmaIndex Painel leva para a conversa os dados do painel profissional do FarmaIndex, para quem trabalha com medicamentos: médicos, farmacêuticos, enfermeiros e outros profissionais de saúde, e também compradores, distribuidores, faturistas, representantes e a indústria.\n\nO que você pode consultar:\n- Preço fábrica (PF), preço máximo ao consumidor (PMC) e preço máximo de venda ao governo (PMVG) da CMED, por estado e alíquota de ICMS, com o histórico de cada medicamento.\n- As atualizações mensais da CMED: o que entrou em cada data, por classe, laboratório, princípio ativo ou tipo, e o que deixou de ser publicado.\n- A apresentação de cada medicamento, com os dados de injetáveis (dose, diluição, unidade).\n- Busca por nome, princípio ativo, classe ou laboratório, os filtros de status do painel, os mais buscados e as classes terapêuticas.\n\nO estado padrão é o do seu perfil no painel. Você entra com a sua conta do painel (cadastro em pro.farmaindex.com) e pode desconectar a qualquer momento no painel, em Perfil, Aplicativos conectados. O assistente só lê o que o painel mostra para a sua conta.\n\nOs dados são de registro e de preço (tabela CMED e ANVISA); não é aconselhamento médico e não substituem a orientação de um médico ou farmacêutico.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "FarmaIndex",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pro.farmaindex.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:41.814Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b215cd41bb481919a088cb0cfbb2da2": {
       "id": "plugin_asdk_app_6b215cd41bb481919a088cb0cfbb2da2",
@@ -447132,7 +447998,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Musku Coach is for strength coaches who follow their clients in Musku. Link your coach space to review your clients' training and prepare their programs in a conversation.\n\nReview training: see what a client has done, how a lift is progressing, how completed workouts compare with the plan, and the notes left after a workout.\n\nBuild and adjust programs: create a program for a client, add workouts and exercises, set reps, loads or RPE, rest times and supersets, plan deload weeks, or suggest replacement exercises. A new program stays hidden from the client until you show it.\n\nPrepare meal plans: write or update a client's daily targets and meals, and choose when they see them.\n\nChatGPT describes each change and asks for your agreement first. It can only change the programs and meal plans you gave your clients, never the workouts they created themselves.\n\nThe plugin reads your clients' workouts, records, goal and experience level, the programs and meal plans you gave them, and your private coach notes. Clients appear as a number, such as \"Client 12\". Their first name, email address, body weight, height and body measurements are never shared.\n\nYou need a Musku coach account with at least one client. You can disconnect ChatGPT at any time from your coach space.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review client training, Build and adjust client programs, Write client meal plans",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Julien Legrand",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://musku.app/coaches/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:43.988Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b192e6550ec8191bba0e486231dfc87": {
       "id": "plugin_asdk_app_6b192e6550ec8191bba0e486231dfc87",
@@ -447147,7 +448046,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "カラダカレンダー (Karada Calendar) is an iPhone app for keeping a simple daily log of meals, body weight and workouts. This plugin connects ChatGPT to your own records in the app, so you can log and check them just by chatting. The app and its food list are in Japanese.\n\nWhat you can do\n- Log meals in plain words, such as \"I had oyakodon for lunch\". Foods from your own list in the app are used when they match, so the numbers agree with the app; otherwise ChatGPT estimates calories, protein, fat and carbohydrates.\n- Log body weight, and workouts with weight and reps or running time and distance.\n- Ask how many calories and how much protein you have left today, look back over the past week or month, or undo an entry ChatGPT added in the last 7 days.\n\nRecords you add here appear in the app the next time you open it. The calendar, graphs and the monthly recap video are in the app.\n\nHow to connect\nYou need the Karada Calendar app for iPhone. When you connect from ChatGPT, a page shows an 8-character code. In the app, open Settings (設定) > Connect AI agents (AIエージェントとつなぐ), tap Start (はじめる), enter the code and approve. There is no account or password.\n\nPrivacy\nYour records are encrypted on your phone before they are uploaded, and the stored data cannot be read on its own. Records are decrypted in memory only when ChatGPT asks for them, and only the records needed for the request are returned. Photos are never shared. You can disconnect ChatGPT, or delete everything on the server, from the app at any time.\n\nKarada Calendar does not provide medical advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Mihiro Kobayashi",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://karada-calendar.kobayasu.jp/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:46.059Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b217993a2408191bf57da0f5695a741": {
       "id": "plugin_asdk_app_6b217993a2408191bf57da0f5695a741",
@@ -447162,7 +448089,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan workouts for your clients in English, Spanish or Brazilian Portuguese. Tell Kilo how many days they train, how much time they have and what equipment they can use. Get a weekly plan with exercises, sets, reps and rest times. Start from scratch or adapt a saved Rally workout.\n\nCompare the plan with what your clients logged. See who missed a session, check how their weights and reps changed, or draft a personal follow-up. For a longer training block, plan the full cycle in chat and choose up to seven days at a time for Rally.\n\nYou need an active Rally coach account. Each client chooses whether to share training records with external chats for your group. Drafts stay in chat until you ask for a proposal. Review and confirm it in Rally within 20 minutes for it to take effect. Kilo does not provide medical advice or process payments.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Weekly workout plans for individuals and groups, Exercise selection by equipment and training goal, Sets, reps and rest times, Saved Rally workouts, Attendance and training progress, Coach approval in Rally before changes take effect",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Rally Fitness",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://rallyfitness.app/en/mcp#chatgpt"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:48.196Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22bda585e88191b9e30a6648440525": {
       "id": "plugin_asdk_app_6b22bda585e88191b9e30a6648440525",
@@ -447177,7 +448137,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "O FarmaIndex reúne dados públicos sobre os medicamentos vendidos no Brasil. Conecte e pergunte pelo nome do medicamento, mesmo com erro de digitação.\n\nO que você pode consultar:\n- Apresentação, princípios ativos, laboratório e classe terapêutica.\n- Preço máximo ao consumidor (PMC) da tabela da CMED por estado e alíquota de ICMS.\n- A bula do paciente publicada pela ANVISA, inteira ou por seção (para que serve, como usar, contraindicações, efeitos adversos).\n- Alternativas com o mesmo princípio ativo, a mesma classe ou o mesmo laboratório.\n\nCada resposta traz o link da página do medicamento ou da bula no farmaindex.com, e os resultados vêm na ordem de relevância. Não precisa de conta.\n\nOs dados são de registro e de preço (tabela CMED e ANVISA); não é aconselhamento médico e não substituem a orientação de um médico ou farmacêutico. Preços mudam: confirme na farmácia.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "FarmaIndex",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://farmaindex.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:50.281Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1ebacf06f481919b231e2990f21bb0": {
       "id": "plugin_asdk_app_6b1ebacf06f481919b231e2990f21bb0",
@@ -447192,7 +448180,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Stop fighting your biology. Start negotiating with it.\n\nFitra is not another diet tracker. It's a tool for understanding your own biology, where your most valuable resource isn't willpower. It's attention.\n\nThink of nutrition tracking as a matter of balance, not judgment. The better you understand your energy flow, the better equipped you are to navigate it.\n\nTalk to ChatGPT about what you eat. Fitra turns your conversations into a personal food diary and catalog.\n\nYou know your habits. Now get to know your numbers. You might be surprised.\n\nTrack calories and macros, understand your energy flow, and shape your own approach to nutrition.\n\nYou are unique. Why try to fit yourself into someone else's framework? Discover what works for you.\n\nGuidance, not prescriptions. Your data, your food, your decisions.\n\nEat • Tell • Live\n\nFitra does not provide medical advice.\n\nAvailable in English, German, and Russian. Also works in Telegram.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Serge Obolensky",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://fitra.1m.studio/en/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:52.621Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b099ed494f08191bcc6b0dd843ea38e": {
       "id": "plugin_asdk_app_6b099ed494f08191bcc6b0dd843ea38e",
@@ -447207,7 +448223,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect your AI Gym Coach account to review your logged workouts, compare weights and reps over time, and check the targets for your next session. Search the exercise library and, if you grant permission, save a workout plan as a draft. Open the draft in AI Gym Coach to review and apply it.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "White Label Developing Limited",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://aigymcoach.co.uk/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:54.749Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0867046e88819194c07dc601419738": {
       "id": "plugin_asdk_app_6b0867046e88819194c07dc601419738",
@@ -447222,7 +448266,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Lifto is a workout plan builder and workout tracker for strength training. The Lifto plugin connects ChatGPT to the training in your Lifto account. ChatGPT can read your programs, workout templates, and workout history, and save the routines you plan and the workouts you log in the conversation to Lifto, where they appear in the Lifto app.\n\nWhat you can do:\n- Plan a routine, for example a 3-day upper/lower split for a home gym, and save it as Lifto workout templates and a program.\n- Ask what's next in your active program and what you lifted last time.\n- Log a workout you finished, with weights, reps, reps in reserve, warm-up sets, and timed sets.\n- Review your history, for example how your bench press has moved over the last month.\n- Correct a logged workout, or void one so it leaves your history.\n- Search Lifto's exercise library by name, muscle, or equipment, and add custom exercises.\n- Edit, archive, or restore templates, programs, and custom exercises, and choose your active program.\n\nWho it's for: Lifto members who plan or log their strength training in conversations with ChatGPT.\n\nLimitations:\n- Works only with an existing Lifto account that has an active Lifto Pro subscription, managed in the Lifto app. Sign in with the same method you use in the app: Apple, Google, or email. Signing in another way opens a separate, empty account.\n- ChatGPT designs routines with its own model and saves them as templates and a program. Lifto's guided plan is built in the Lifto app or at getlifto.app/plan.\n- Logs finished workouts only. Live workouts, rest timers, and watch sessions stay in the app.\n- Weights are in kilograms. The app shows them in the unit you choose.\n- Making a program active archives your other programs. Templates, programs, exercises, and workouts can't be permanently deleted from ChatGPT: archived and voided items stay stored and can be restored. An edit replaces the values it changes.\n- ChatGPT can't see workout photos, heart rate, calories, or your pain, symptom, and recovery answers, and can't change your training profile, gym profiles, account, sign-in methods, or subscription.\n- Lifto and this plugin are not medical advice and do not assess technique. Stop if an exercise causes pain and get qualified help.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Training overview, List templates and programs, Workout history, Search exercises, Custom exercises, Create and edit templates, Create and edit programs, Archive or restore templates and programs, Set the active program, Log a workout, Edit a workout, Void or restore a workout",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Geometry Lab L.L.C-FZ",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://getlifto.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:56.848Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af08a7ad3c0819198bb1ed688c9385b": {
       "id": "plugin_asdk_app_6af08a7ad3c0819198bb1ed688c9385b",
@@ -447237,7 +448314,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "When available for your account, Trainia lets you read and compare authorized training, nutrition and activity records. With separate permission, your AI can create and edit temporary private workout or meal-plan drafts. Availability and usage limits may change. Your AI cannot approve, save or activate the final plan. Review the exact version in Trainia before confirming. Choosing “Save and use this routine” in Trainia activates the new routine and replaces any active routine. Your logged workout history is preserved. Meal plans are saved for the selected weeks. Trainia saves the plan and its receipt together. Repeating the confirmation creates no duplicates. Apple Health content, body measurements, exercise-level details, diagnosis and medical advice are excluded.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Trainia",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://trainiaapp.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.2.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:33:58.907Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6af29772a0f88191aa758e4b31d054c7": {
       "id": "plugin_asdk_app_6af29772a0f88191aa758e4b31d054c7",
@@ -447252,7 +448362,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Renew AI Coach is the AI companion for members of Renew (如煥), a Taiwan-based coaching service for everyday eating and lifestyle habits. After connecting your Renew account, you can talk about your meals, sleep, water, mood and daily life right inside ChatGPT.\n\nWhat you can do:\n- See your own records: ask \"How was my week?\" to see charts of diet quality, sleep, water and weight, compared with last week.\n- Log a meal: send a meal photo or tell it what you ate. It lists the foods it sees and asks you to confirm; it saves only after you confirm.\n- Log your weight: say your weight or send a scale photo. It confirms the number with you before saving.\n- Talk through cravings: instead of \"you can't eat that\", it helps you think about when to have it — notice whether you are hungry or just craving, consider your goals, and plan it calmly without guilt.\n- Look up coaching tips on sleep, hydration, digestion, mood and small daily practices.\n\nBefore you start:\n- A Renew member account is required. You sign in with LINE. You can only see your own records.\n- Meals, photos and weights you confirm are saved to your personal Renew record and also appear in \"My Records\" in Renew's LINE service.\n- Renew AI Coach supports everyday habits. It is not a medical service and does not provide diagnosis or treatment. If you feel unwell, are taking medication or are pregnant, please consult a doctor.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "View your own records and charts, Log a meal after you confirm, Log your weight after you confirm, Look up Renew coaching tips",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "如煥國際事業有限公司",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://renewai.com.tw/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:34:00.980Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afbb296581481918661eb91a2d37256": {
       "id": "plugin_asdk_app_6afbb296581481918661eb91a2d37256",
@@ -447267,7 +448410,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Save money when shopping, travelling or dining out. ShopBack helps you compare prices, discover deals and find cashback opportunities across participating merchants.\n\nShopping\n- Find where to buy a product and compare prices across online stores.\n- Compare estimated prices after cashback to find better value.\n- Discover merchant promotions, cashback rates and upcoming cashback increases where available.\n- Find products from a photo in Singapore and Australia.\n\nTravel\n- Compare hotel prices across booking sites for your destination, dates and budget.\n- Search and compare flight fares across travel providers.\n- Discover opportunities to save on travel bookings with cashback.\n\nDining and in-store deals in Singapore\n- Find restaurants, cafés, bubble tea shops and retail stores with nearby promotions.\n- Discover dining deals based on location, cuisine and preferences.\n- Compare eligible offers and claim available ShopBack Pay promotions.\n\nCashback and savings\n- Check cashback rates, eligibility requirements and offer terms.\n- Generate ShopBack tracking links before shopping or booking.\n- Check your cashback balance and available rewards where supported.\n\nConnect your ShopBack account to access personalised offers. Availability varies by market and merchant. Purchases and bookings are completed on merchant websites. Cashback is subject to eligibility and applicable terms.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "ShopBack",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.shopback.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:34:02.949Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac129c66ea08191a1f36449fa758c80": {
       "id": "plugin_asdk_app_6ac129c66ea08191a1f36449fa758c80",
@@ -447282,7 +448453,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-30T05:32:40.167Z",
       "firstSeenAt": "2026-12-30T05:32:40.167Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn a destination or a journey into a narrated travel video: a travel guide, a first-person journey diary or a short documentary.\n\nDescribe the place, the angle, the highlights to include and who the video is for, plus the spoken language, format and length. The plugin prepares a brief and shows the number of scenes and the credits it will use. When you confirm, ManyMotions writes the script scene by scene, generates the keyframes and the scene videos of the place with AI narration, and edits the final cut. A video takes several minutes; ChatGPT reports the progress and returns the link to the MP4.\n\nFor travel creators, tour operators, teachers and anyone planning or sharing a trip.\n\nLimitations: scenes are generated, not filmed, so they are illustrative and not footage of the real place; check facts such as opening hours and travel rules yourself. It does not edit uploaded travel footage or use photos of real people. Producing a video uses your signed-in ManyMotions account; preparing a brief does not need an account. If you are not signed in, the plugin gives a link where the same brief opens on ManyMotions.\n\nManyMotions is the platform formerly known as ClipWave.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Prepare a travel video brief, Produce a narrated travel video, Track progress and return the MP4",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "ManyMotions",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://manymotions.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-30T05:34:05.001Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -579779,23 +580983,23 @@
     "runId": "52687001387",
     "runAttempt": "1",
     "startedAt": "2026-12-30T05:30:31.416Z",
-    "updatedAt": "2026-12-30T05:32:40.190Z",
+    "updatedAt": "2026-12-30T05:37:33.423Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 42,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6556,
-      "details": 6518,
+      "details": 6556,
       "translated": 3321,
       "missing": 23,
       "removed": 1608,
-      "pendingDetails": 1289,
+      "pendingDetails": 1251,
       "pendingTranslations": 3235
     }
   }
