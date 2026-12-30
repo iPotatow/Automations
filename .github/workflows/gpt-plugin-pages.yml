@@ -1,0 +1,53 @@
+name: GPT Plugin Pages
+on:
+  push:
+    branches: [main]
+    paths: ['gpt-plugin/**', '.github/workflows/gpt-plugin-pages.yml', 'data/manifest.json']
+  workflow_run:
+    workflows: ['Plugin Catalog Full and Incremental Sync']
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gpt-plugin-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: '24'
+      - uses: actions/cache@v4
+        with:
+          path: gpt-plugin/.icons
+          key: gpt-icons-v1-${{ hashFiles('data/manifest.json') }}-${{ github.run_id }}
+          restore-keys: gpt-icons-v1-
+      - working-directory: gpt-plugin
+        run: |
+          npm ci
+          SOURCE_COMMIT=$(git rev-parse HEAD) FETCH_ICONS=1 npm run build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: gpt-plugin/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
