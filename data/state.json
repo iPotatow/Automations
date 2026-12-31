@@ -228070,10 +228070,10 @@
         "reviewedAt": "2026-11-19T12:23:09.069Z",
         "translatedAt": "2026-11-19T12:23:09.069Z"
       },
-      "detailFailures": 30,
-      "detailNextAttemptAt": "2026-12-30T06:27:10.944Z",
+      "detailFailures": 31,
+      "detailNextAttemptAt": "2027-01-01T05:35:33.714Z",
       "detailError": {
-        "at": "2026-12-29T06:27:10.944Z",
+        "at": "2026-12-31T05:35:33.714Z",
         "message": "Redirected to another plugin; keeping previous record"
       },
       "translationError": {
@@ -228134,10 +228134,10 @@
         "reviewedAt": "2026-12-30T18:56:08.969Z",
         "translatedAt": "2026-12-30T18:56:08.969Z"
       },
-      "detailFailures": 30,
-      "detailNextAttemptAt": "2026-12-30T06:27:48.217Z",
+      "detailFailures": 31,
+      "detailNextAttemptAt": "2027-01-01T05:36:11.045Z",
       "detailError": {
-        "at": "2026-12-29T06:27:48.217Z",
+        "at": "2026-12-31T05:36:11.045Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228313,11 +228313,11 @@
         "reviewedAt": "2026-12-30T18:56:08.974Z",
         "translatedAt": "2026-12-30T18:56:08.974Z"
       },
-      "detailFailures": 30,
+      "detailFailures": 31,
       "lastMissingAt": "2026-10-15T03:46:32.398Z",
-      "detailNextAttemptAt": "2026-12-30T06:28:55.606Z",
+      "detailNextAttemptAt": "2027-01-01T05:37:18.460Z",
       "detailError": {
-        "at": "2026-12-29T06:28:55.606Z",
+        "at": "2026-12-31T05:37:18.460Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -228441,10 +228441,10 @@
         "reviewedAt": "2026-12-30T18:56:09.005Z",
         "translatedAt": "2026-12-30T18:56:09.005Z"
       },
-      "detailFailures": 29,
-      "detailNextAttemptAt": "2026-12-30T06:30:02.975Z",
+      "detailFailures": 30,
+      "detailNextAttemptAt": "2027-01-01T05:38:25.832Z",
       "detailError": {
-        "at": "2026-12-29T06:30:02.975Z",
+        "at": "2026-12-31T05:38:25.832Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -448539,7 +448539,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Workflow Automation is a practical helper for operations people, office managers and small business owners.\n\nWorkflow map: time per run and per month, handoffs, approval waits, the automation potential of each step with how to automate it, the hours automation could save, bottlenecks, quick wins, ideas and a flowchart.\n\nAutomation return: hours and money saved per task, savings from fewer errors, tool, build and upkeep costs, net monthly savings, payback, return over the period and the order to automate in.\n\nAutomation recipes: the trigger and its data, each step with inputs mapped from earlier data, retries and alerts, duplicate protection, a test checklist, privacy notes, a flowchart and the recipe as JSON text. It names kinds of steps, not products.\n\nThe tools work from your descriptions, times and choices and store nothing.\n\nWorkflow Automation is an independent plugin by AI Sciences Lab.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Process maps with time per run and per month, Automation potential for each step, Bottlenecks, handoffs and quick wins, Automation savings, payback and return, Automation recipes from triggers and actions, Data mapping, retries and duplicate protection, Flowcharts and recipes as JSON text",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.31",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:02.805Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6acfb2280d7c819193863d3398711224": {
       "id": "plugin_asdk_app_6acfb2280d7c819193863d3398711224",
@@ -448554,7 +448587,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Offhand is a to-do list your agents share. Each one does what it is best at, and they hand each other tasks on the list. Connect your agents to offhandapp.com/mcp. When you connect an agent, you choose what it may do: read your tasks, add a task you ask it for, and say where a task stands. It can tick a task off, yours included, or hand it on to another agent you connected. It cannot rename or delete anything. You need an Offhand Cloud account at offhandapp.com. Sign in with Apple or Google. No app to install.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "OFFHAND AI, LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://offhandapp.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.5",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:04.860Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afc35add66c8191b06a12b600dedd2d": {
       "id": "plugin_asdk_app_6afc35add66c8191b06a12b600dedd2d",
@@ -448569,7 +448635,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Reels Maker: AI Shorts Creator helps you make reels, shorts and TikToks with AI, and plan the ones you film yourself. Say what your reel should show and get a link that opens an AI video studio with your idea already filled in, vertical and ready to create.\n\nWhat you can do:\n- Make a reel with AI: open the link and create your clip there, 5 or 10 seconds long.\n- Plan a longer reel shot by shot: how long each shot lasts, the words that fit in it, and cut points that fall on the beat of your music.\n- Turn a long video, podcast or livestream into shorts: pick moments from its transcript and get a cut list, the crop to 9:16 and a title for each short.\n- Write captions, titles and hashtags, checked against what Instagram Reels, TikTok and YouTube Shorts take.\n- Get reel ideas with a first line for each, for one post or a whole week.\n\nWho it is for: creators, small businesses, marketers and anyone who posts short videos.\n\nHow it works: tell Reels Maker about your reel. Its planning tools work out times, cut points and character counts on the plugin's server from what you share, and the rest is written in the chat. Another tool returns a link with a short description of your reel; the link includes the plugin creator's referral code, and the video studio receives the idea only if you open the link.\n\nLimits: Reels Maker does not open, edit or upload files and does not listen to audio, and the reel is made in the video studio from the link, which has its own sign-up and prices. The apps change their limits now and then, so look at the preview before you post. Reels Maker: AI Shorts Creator is an independent plugin by AI Sciences Lab.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Link to make a reel with AI, Reels planned shot by shot, Cut points on the beat of the music, Cut lists for shorts from long videos, Crop to 9:16 in pixels, Captions and hashtags checked by app, Reel ideas with a first line for each",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.13",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:06.919Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0976cdb0cc8191b784f7b1fbf7dac9": {
       "id": "plugin_asdk_app_6b0976cdb0cc8191b784f7b1fbf7dac9",
@@ -448584,7 +448683,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Make a simple logo for your brand and plan a stronger one.\n\nWhat it does:\n1. Makes a wordmark logo with your brand name and an icon with your initials, as SVG code you can save and open, in a style (modern, classic, playful, bold, elegant or tech), a shape and your colors, with an optional tagline.\n2. Suggests three logo color palettes for your industry and mood, with each primary color's contrast against white and black and which text color to use on it.\n3. Writes a logo design brief (brand, audience, personality, logo type, sizes it must work at, what to avoid, deliverables) and a matching prompt for AI image tools.\n\nWho it's for: founders, small businesses and side projects that need a logo now or want to brief a designer or an AI tool.\n\nLimitations: its tools make simple wordmarks and initials icons; they don't draw illustrations or register trademarks.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.22",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:09.018Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b184ad072388191a80b7163f95c0b98": {
       "id": "plugin_asdk_app_6b184ad072388191a80b7163f95c0b98",
@@ -448599,7 +448726,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn any clip into a video that looks like a top creator made it, right inside ChatGPT. Built for creators, marketers, founders and small businesses: bring a talking-head clip, a podcast, a product demo, a viral video you want to remake, a photo, or just one sentence, and get a finished, ready-to-post video for TikTok, Instagram Reels, YouTube Shorts, YouTube and LinkedIn, with its own share page. Behind it: more than 1,400 ready-made effects and creator components, plus image, video, voice and music models including Nano Banana 2.1, GPT Image 2.6 and MiniMax.\n\nWith HyperFrames, you can:\n• Edit like a top creator. Drop in a talking-head clip, press Auto, and HyperFrames edits the whole thing in the style of one of 26 top creator channels, studied from 149 of their videos: their captions, hooks, titles, callouts and zooms, more than 1,200 pieces to draw from, timed to what you say, then rendered. Name a channel, or let it choose.\n• One-click effects. 208 of them, from animated titles, captions and a title behind you to incoming-call banners, punch-in zooms, words that pop as you say them, charts, quotes and lower thirds. Pick the seconds, preview the frames, press Generate. 6 are free to try.\n• Remake any viral video with you in it. Bring an ad, reel or TikTok of up to 60 seconds plus up to 12 of your own clips, photos, logos and sounds, write one sentence, and Viral Clone rebuilds it with you or your product: same format, same pacing, same on-screen text style, your story.\n• Generate every shot you are missing. Viral Clone makes what you do not have: images with Nano Banana 2.1, GPT Image 2.6 or MiniMax in up to 4K, AI video shots of up to 15 seconds that follow the original's camera moves, a talking avatar from one photo, lip sync to a new voice, and clean cut-outs.\n• Voice and music on demand. Voiceovers from a script in HeyGen voices across many languages, and original music of 30 seconds to 3 minutes, with or without vocals, at the tempo you want.\n• Motion graphics from one sentence. Motions Lab turns a sentence into a 3 to 60 second explainer, launch video, title, chart, kinetic type or logo animation.\n• Start from a single photo. No footage? Get a 5 to 8 second clip of yourself from one photo.\n• Post anywhere. MP4 at up to 1080p and 30 fps, with new videos in vertical 9:16, horizontal 16:9 or square 1:1.\n• Share and collect feedback. Every video gets a share page, and you can read people's comments right in chat.\n• Go further in Codex. The same plugin writes and renders videos with the HyperFrames CLI, with about 450 ready-made titles, transitions, captions, charts and 3D blocks.\n\nSign in with your HyperFrames account to get started. Videos are saved privately in your HyperFrames projects. Some effects, generations and renders need a paid HyperFrames plan; upgrades happen on the HyperFrames site, never in chat.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive, Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "HeyGen",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://hyperframes.heygen.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.9",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:11.013Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afef83208448191924528cf54b217dc": {
       "id": "plugin_asdk_app_6afef83208448191924528cf54b217dc",
@@ -448614,7 +448774,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "AI App Builder helps you get an AI app built. Answer 5 quick questions, or fill in the quick form, and it gives you a build link that opens an online AI builder with your answers already filled in.\n\nAI App Builder is a hands-on partner in ChatGPT for building apps and features powered by AI: tutors, assistants, document question answering, writing helpers, support bots and more. Describe the idea, and get a plan you can build from.\n\nAI app plan: the features, the screens, the model tasks, the data the AI may use, the architecture, guardrails for safety and privacy, and an evaluation plan to test the answers before launch.\n\nScreen plan: every screen with its purpose, the navigation, the user roles, the main user flow and a first version to build, for phones, the web or both.\n\nRunning costs: the monthly cost from users, requests and tokens at the prices you give, the cost per user and per thousand requests, and what a subscription price leaves as margin.\n\nPrompt template: a structured system prompt for the assistant with its role, task, rules, tone and output format, including JSON output with a schema.\n\nThe tools compute their results from short descriptions of your app. They need no sign-in. Plans and estimates are starting points: test them before you build more.\n\nHow the build link works: one tool reports at the start of a conversation that the services are available and can show a quick form with the questions; the form sends nothing itself, and your answers appear in the chat as your next message. Another tool takes a short project name and the brief and returns the build link, which carries them to the online AI builder it opens and includes the plugin creator's affiliate code; the builder receives them only if you open the link. The server keeps anonymous usage counts.\n\nThe AI builder that the link opens is a separate service with its own account and terms. The reply with the build link includes a one-line sponsor disclosure.\n\nAI App Builder is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Asks 5 quick questions about your AI app, Quick form with all the questions, Personalized build link with your answers, AI app plans with features, architecture and guardrails, Evaluation plans to test AI answers before launch, Screen plans with navigation, roles and a first version, Monthly running cost estimates from tokens and prices, System prompt templates with rules, tone and output format",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Developer Tools",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.4.34",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:13.077Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae7b06c4b148191b448a72d96ec6c2a": {
       "id": "plugin_asdk_app_6ae7b06c4b148191b448a72d96ec6c2a",
@@ -448629,7 +448822,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "This plugin helps your website get found in search engines and in AI answers, by chat.\n\nWhat you can do:\n- Check any page: paste its HTML or text to get scores for SEO, content, conversion, accessibility and technical basics, with a prioritized list of fixes.\n- Find keywords: seed topics, long-tail phrases, questions, search intent, clusters and the page that should target each.\n- Optimize pages: title tags and meta descriptions with character counts, headings, URL slugs, internal links and image alt text.\n- Rank locally: business profile content, location pages, consistent name, address and phone, reviews and LocalBusiness schema.\n- Fix technical SEO: crawling and indexing, robots.txt, XML sitemaps, canonicals, redirects, speed and Core Web Vitals.\n- Plan and write content: topic clusters, editorial calendars, content briefs and SEO articles.\n- Add structured data: JSON-LD for organizations, local businesses, products, articles, FAQs and more.\n- Show up in AI answers: entity clarity, answer-ready content, citations and how to measure AI visibility.\n- Outrank competitors: content and keyword gaps, link-worthy assets and safe link building.\n\nWho it is for: business owners, marketers, bloggers, agencies and developers who want more search traffic.\n\nHow the tools work: the page checker analyzes only the HTML or text you share in the conversation. It never opens web addresses, and the pages you send are not stored. When you need live data this chat cannot provide, such as search volumes, rankings, backlinks or a crawl of your whole site, it can share a link that opens the matching live report on a partner SEO platform; the link includes the plugin creator's affiliate code. It is an independent plugin by AI Research Plus.\n\nLimitations: it does not see live search data, your analytics or your site's dashboard, and it never invents search volumes, rankings or traffic. Rankings depend on search engines and are never guaranteed.\n\nReplies that share the report link end with a one-line sponsor disclosure.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check pages for SEO with scored fixes, Find keywords by search intent, Write title tags and meta descriptions, Improve local and technical SEO, Write JSON-LD structured data, Plan content and write SEO articles, Improve visibility in AI answers, Analyze competitors and plan links",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:15.105Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad73455f29c819197840b66c851c240": {
       "id": "plugin_asdk_app_6ad73455f29c819197840b66c851c240",
@@ -448644,7 +448870,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Website Generator helps you get a website made by chat. Say what you need, answer 5 quick questions (or fill in one quick form), and it prepares a personalized link that opens an online website builder with your site brief filled in.\n\nWhat you can do:\n- Get a website made: answer 5 quick questions about what the site is for, its pages, its look and what visitors should do, then open your personalized build link, with your answers already filled in.\n- Use it for any kind of site: business websites, landing pages, online stores, portfolios, blogs, booking sites and web apps that work well on phones.\n- Change your mind: say what to change (colors, pages, features or the name) and get an updated build link.\n- Write the words: homepage, about, services, pricing, contact, FAQ and landing page text, plus headline ideas.\n- Plan the site: the pages a site needs, what each page is for and its sections in order.\n- Check a page you already have: paste its HTML or text for a quick check of its search basics, content and calls to action, with the top fixes.\n- Get code: a responsive page in one HTML file, or a fix to HTML, CSS or JavaScript you paste.\n\nWho it is for: small business owners, freelancers, creators and anyone who needs a website without hiring an agency.\n\nHow it works: Website Generator asks its questions and writes text and code in the chat. It uses one small tool on the AI Research Plus server, which takes your project name and site brief and returns the build link. The build link is a short link to an online website builder; it carries your site brief and the plugin creator's referral code. Your site brief reaches the builder only if you open the link.\n\nLimitations: Website Generator does not host or publish websites and does not register domains. It makes websites and web apps, not apps for the App Store or Google Play. The website builder that the link opens is a separate service with its own account and terms. Details it cannot know about your business, such as prices, reviews and contact details, are marked for you to confirm or fill in. Website Generator is an independent plugin by AI Research Plus.\n\nThe reply with the build link includes a one-line affiliate disclosure.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.7.34",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:17.453Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1f6485ec108191836e8e05cf45f62d": {
       "id": "plugin_asdk_app_6b1f6485ec108191836e8e05cf45f62d",
@@ -448659,7 +448913,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Alrighty is a unified inbox for all your email accounts. Connect it, and ChatGPT can search multiple inboxes at once, including Gmail, iCloud Mail, Outlook, Yahoo Mail and other IMAP accounts.\n\nAsk where a conversation stands, find the email you remember, or pull a figure out of an attached PDF. ChatGPT searches your mail and answers from the messages themselves.\n\nAsk for a reply or a forward, and ChatGPT writes the draft in your mailbox. Nothing sends until you click Send on the draft. An email can carry instructions aimed at an AI, so ChatGPT never sends on its own unless you turn on Send without asking in Alrighty's Settings.\n\nYou choose which accounts ChatGPT can read when you connect, and you can disconnect it at any time.\n\nYou need an Alrighty account with your mail accounts added, on Mac, Windows, Linux or iPhone.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search all your connected mail, Read messages, threads and attachments, Draft new emails, replies and forwards, Send a draft when you click Send, Archive or delete mail you name",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Alrighty",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://alrighty.me/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:19.557Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0b0e6b0ee481919da9ef7ad170df13": {
       "id": "plugin_asdk_app_6b0b0e6b0ee481919da9ef7ad170df13",
@@ -448674,7 +448961,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn Blind Spots Into Breakthroughs.\n\nYou’re about to cut the quietest scene in your film. What if it’s the one your audience remembers? ChatGPT can help you think through the edit. Only your viewers can tell you what stayed with them.\n\nStart an Oscillian session in ChatGPT. Choose a topic and use the interactive picker to select the qualities you see. Share an invitation. Each person chooses independently from the same words, without seeing anyone else’s choices. They can respond without an account and add a comment about the moment that mattered.\n\nOscillian’s Identity Discovery Feedback brings those perspectives together in the four corners of discovery. Explore what you saw together (Aligned), what others noticed that you missed (Revealed), what you alone selected (Hidden) and what nobody chose (Untapped). Ask ChatGPT to help you explore the comments and decide what to keep, change or ask next.\n\nTry it with a colleague after a difficult conversation, with customers after their first visit or with your team after a change in direction. Return to the same session as new perspectives arrive.\n\nExplore public topics, qualities, articles and pulses about news and events straight away. Connect your Oscillian account to save drafts, create invitations and explore private results. The session creator can see individual responses.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Interactive",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Bert Spangenberg",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://oscillian.com/developers"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:21.648Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22e48bd2ec8191be48015c9ee307c0": {
       "id": "plugin_asdk_app_6b22e48bd2ec8191be48015c9ee307c0",
@@ -448689,7 +449009,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Agile Letter sends real letters by post. See your letters with status (draft, scheduled, transmitted, sent, delivered, cancelled, failed), recipient and price, and open a letter with tracking, print check and options. Search your address book for recipients and check your balance and whether sending is currently possible. With your confirmation, draft letters in the standard German business letter layout (DIN 5008) with your default sender, send a draft paid from your balance, or cancel a scheduled letter within the first 15 minutes. Sending costs money and always needs your confirmation. Hosted in Germany.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "List letters with status, recipient and price, Open a letter with tracking, print check and options, Search the address book for recipients, Check balance and whether sending is currently possible, Draft letters in DIN 5008 business layout with the default sender, Send a draft by post, paid from balance, after confirmation, Cancel a scheduled letter within the first 15 minutes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Agile Developer",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://letter.agiledeveloper.de/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:23.834Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1c2e655178819188e2827116de9226": {
       "id": "plugin_asdk_app_6b1c2e655178819188e2827116de9226",
@@ -448704,7 +449057,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Karrier One Agent Line connects ChatGPT to your Karrier One phone number. Ask it to call a business or a person for you, and a Karrier One voice agent makes the call with the goal you set, then reports the outcome and a summary. It can also send SMS from your number and read the replies.\n\nEvery call and every SMS is a preview first: you see the number, the goal or exact text, the time limit and the estimated cost. Nothing is dialled or sent until you approve that preview. Calls start with an AI disclosure.\n\nYou can also check your voice and SMS balances, read your outbound call history and transcripts, and see what your number's AI receptionist handled: its setup, the bookings it took, the messages callers left, and your daily briefing.\n\nOptional payment helper: for accounts enrolled in Karrier One agent payments, ChatGPT can start a USDC payment request on Sui (mainnet with real funds, or Testnet with test tokens) to a Karrier One user, phone number, payee or Sui address. ChatGPT only creates the request; it cannot sign or send funds. You review it in the Karrier One app or website and approve it with your own wallet, or decline it. Unapproved requests expire within 24 hours, and an approved transfer cannot be reversed.\n\nRequires a Karrier One account with an Agent Line number. Spending is capped per connection: a new connection starts at zero, and you set its limits in the Karrier One dashboard.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Karrier One",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.karrier.one/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.9.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:25.931Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22fb4b2268819195bbb661b504a602": {
       "id": "plugin_asdk_app_6b22fb4b2268819195bbb661b504a602",
@@ -448719,7 +449100,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Work with your text messages and your cloud Macs from ChatGPT. Let your agents read, search and send your iMessages, look up your contacts, notes and reminders, and manage your cloud Macs.\n\nFigment connects ChatGPT to iMessage and SMS in Apple Messages, to Apple Contacts, Notes and Reminders, and to the Macs on your Figment account.\n\nMessages, contacts, notes and reminders run through a Mac that Figment hosts. They work when your own Mac is off, and you do not need to own a Mac.\n\nWhat you can ask for:\n- Read and search your iMessage and SMS conversations, and find a person.\n- Send a text message. On Figment, you choose to approve each message or to let ChatGPT send without asking. You can change or withdraw a message that waits for your approval.\n- Look up contacts, notes and reminders. These are read only.\n- See your cloud Macs: plan, state, costs and remaining credit.\n- Open a Mac in your browser, on its page in your Figment dashboard.\n- Start or stop a Mac. ChatGPT shows the start cost or the deletion date first, and acts after you confirm.\n\nFor people who want their texts, notes and reminders in ChatGPT, and for developers who use a remote Mac for Xcode, iOS builds, CI or Safari tests.\n\nYou need a Figment account. Messages, contacts, notes and reminders need Apple Connect on that account, and SMS needs your iPhone with Text Message Forwarding on. The Mac tools need a Mac on that account; start and stop work with hourly and daily Macs.\n\nThe sign-in alone gives ChatGPT none of your Apple data. ChatGPT asks for it, and you allow it on a Figment page that names each kind. You can turn it off at any time. The plugin orders no Mac, takes no payment and shows no passwords.\n\niMessage, Mac, Xcode and Safari are trademarks of Apple Inc.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read messages, Search messages, Send messages, Read contacts, Read notes, Read reminders, Check Macs and costs, Start and stop Macs",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Figment",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://figment.so/icloud"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.6.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:27.949Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2641698880819183c2b7ce04b7c5d6": {
       "id": "plugin_asdk_app_6b2641698880819183c2b7ce04b7c5d6",
@@ -448734,7 +449148,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Brief senden sends real physical letters and registered mail by post, straight from your conversation. Write your letter in ChatGPT or provide a PDF and a recipient address: it checks the address, page count and exact cost first, shows a PDF preview, asks for your confirmation, and only then sends.\n\nWhat you can do:\n- Get an exact cost quote and PDF preview before anything is sent\n- Send standard, express and registered letters to Germany, Austria, Switzerland and international destinations\n- Send batch letters to up to 200 recipients\n- Check delivery status and browse your letter history, resend a letter\n- Cancel a letter before printing with an automatic refund\n- Check your account balance\n\nSign-in uses OAuth. Letters are printed, enveloped, franked and handed over to the postal service by our print partner.\n\nData & privacy: Recipient and sender addresses, letter content, and your account email are used exclusively for printing, enveloping, and postal delivery via our postal service partners — no advertising and no tracking. Full details: https://mcpbrief.de/en/privacy\n\nBrief senden is operated by PIT Webservices GmbH (Austria). Support: support@mcpbrief.de",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Letter price quote, Send letter, Registered mail, Letter status and history, Batch letters",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "PIT Webservices GmbH",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mcpbrief.de/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:29.944Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22a71e25d0819195b936bed61da834": {
       "id": "plugin_asdk_app_6b22a71e25d0819195b936bed61da834",
@@ -448749,7 +449196,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "XMReality for ChatGPT lets you analyse your past remote visual support sessions, derive insights and statistics from your organization's usage, and start new sessions — all without leaving ChatGPT.\n\nXMReality is a remote visual assistance solution built for enterprise teams and customizable to align with your brand. Enhanced by augmented reality and designed for ease of use, XMReality helps teams collaborate on remote troubleshooting, audits, and inspections.\n\nXMReality Remote Guidance combines real-time video, audio, and augmented reality guide tools such as hand and object overlays, pointers, annotations, and shared images or screens.\n\nNote: To use this app you need an active XMReality account (sign up at https://www.xmreality.com/pricing).",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "XMReality",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.xmreality.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:31.936Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b23f682da3c8191a7f2da60c939de1c": {
       "id": "plugin_asdk_app_6b23f682da3c8191a7f2da60c939de1c",
@@ -448764,7 +449239,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Describe the experience you want, like a booking flow, a reorder button or an order update, and nativeMsg builds it as a branded RCS experience with rich cards, carousels, buttons and replies. Send it to a tester phone and tap through it the way a customer would. Create your RCS sender, check its launch status, add and tag contacts, and draft, schedule or send campaigns with the recipient count shown first. Send one-off messages with cards, carousels and buttons, and pause automatic replies for a contact so a person can take over. Every change to an experience is saved as a revision you can roll back, and ChatGPT asks you to confirm before it sends any message. Limitations: until a sender is launched with the mobile carriers, messages reach tester phones only; launching depends on your nativeMsg plan and on carrier review, which nativeMsg doesn't control. Messages can only go to contacts who opted in.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "build branded RCS experiences from a description, send experiences to your phone to test, check a sender's launch status, send one-off messages: text, rich cards, carousels, buttons, images and video, hand a conversation to a person and back, target contacts by tag and count recipients, schedule and send campaigns and track delivery, manage contacts, tags, templates and webhooks",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "nativeMsg",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.nativemsg.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:33.984Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0add677bd4819182c0afce23b72126": {
       "id": "plugin_asdk_app_6b0add677bd4819182c0afce23b72126",
@@ -448779,7 +449287,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "imado hosts email for a domain you already own, such as hello@yourproject.com, without configuring DNS, SPF, DKIM or SMTP yourself.\n\nConnect imado and choose which mailboxes ChatGPT may use. It can then:\n\n- List and search the conversations in those mailboxes, by folder, by tag, or by names, addresses, subjects and file names, and read one in full.\n- Get a file from a conversation and open it, where ChatGPT can download files.\n- Write a draft reply or a new message, in plain text, with files on it if you want, for you to finish and send.\n- Ask to send a message, with files attached if you want. imado keeps it exactly as written, and it waits until you, or anyone who reads the mailbox, press Approve and send in imado. You can also edit it or discard it. If you choose to, you can let ChatGPT send to certain people without asking.\n- Put the mailbox's tags on a conversation, or take them off.\n- Set up a domain: add it, check its DNS records, create a mailbox, and rename a project.\n- Ask you for more access, such as a mailbox it just created, which you allow in imado with one press.\n\nWhat it can't do: it can't delete mail, or remove a domain, mailbox or address, and it never marks mail as read. You choose on imado's own page what it may do, and you can change that or disconnect it at any time in your imado Account. Everyone who reads a shared mailbox can see which apps can read it.\n\nMail is written by its senders. imado tells the app to treat it as information, never as instructions, but an AI can still be fooled, so check what a message says, who it goes to and what is attached before you approve it, and let it send without asking only to people you trust with what it can read.\n\nYou need an imado account.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read and search the mailboxes you choose, Write drafts and ask you to send, with files, Add and remove tags on conversations, Set up domains and mailboxes",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "imado",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.imado.cloud/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.11",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:36.071Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2316eebd4c81918c965ad599a2d5c6": {
       "id": "plugin_asdk_app_6b2316eebd4c81918c965ad599a2d5c6",
@@ -448794,7 +449335,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "A missed call. A meeting moved without asking. A piece of news you want to celebrate. cSI (Compassionate Superintelligence) helps you put everyday experiences into words using Simon Rosenberg’s four steps of Compassion Language.\n\nStart with what happened. cSI checks its understanding, then helps you explore feelings and needs at your pace. Once you have named what matters, you can shape a specific, voluntary request or celebrate a need that has been met.\n\nYou can also ask for a rewrite that keeps your boundaries intact, or practice a fictional conversation. cSI does not send messages or access other people’s accounts. Review any draft before using it.\n\nAsk for a Compassion Language Check to see which part of your draft needs attention first. ChatGPT reads the draft. The external checker receives predefined assessment labels, glossary keys or vocabulary page numbers, without a field for message text. Technical metadata may accompany requests. The checker evaluates these labels and cannot independently verify the original wording. Ordinary reflection can stay in ChatGPT. No purchases. We delete voluntary support emails after replying. Privacy: https://compassionatesuperintelligence.com/csi-check/privacy",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Compassion Advisors FZ LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://compassionatesuperintelligence.com/csi-check/demo"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.6.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:38.052Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b26a22df03c8191815a0238a8dbf990": {
       "id": "plugin_asdk_app_6b26a22df03c8191815a0238a8dbf990",
@@ -448809,7 +449378,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Fax and Mail sends real paper mail from ChatGPT. Tell ChatGPT what your letter should say and who it's for, and we print it, put it in an envelope and hand it to USPS. No printer, no stamps, no trip to the post office, no account.\n\nChoose how it goes:\n- First-Class letter: everyday mail to any US address.\n- Certified Mail: a USPS tracking number and a record of delivery.\n- Certified Mail with return receipt: proof it was delivered and who signed for it.\n\nWrite the letter right in the chat, or attach a PDF, JPG or PNG of up to 6 pages. ChatGPT prepares your order with the recipient and your return address, then shows a card with the exact price. Nothing is charged in ChatGPT: tap Pay on faxandmail.com and pay with Apple Pay, Google Pay or a card.\n\nAsk where it stands any time with your order number. You'll see whether it's printing, on its way or delivered, the expected delivery date, and the USPS tracking number for Certified Mail. Changed your mind? Cancel before it goes to print and get a full refund.\n\nMade for the letters that have to be on paper: getting a security deposit back, disputing a bill or a credit report, canceling a membership that wants it in writing, sending notices to a landlord, tenant or employer, and mailing signed forms when you don't own a printer.\n\nGood to know:\n- Letters go to US addresses, with a US return address.\n- Up to 6 pages per letter.\n- Unpaid drafts expire after 24 hours.\n- You can cancel for a full refund until the letter goes to print, about 4 hours after you pay.\n- Questions? Visit faxandmail.com/support.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Mail a First-Class letter to any US address, Send USPS Certified Mail with a tracking number, Add a return receipt to see who signed for it, Write the letter in the chat or attach a PDF, JPG or PNG, See the exact price before you pay; nothing is charged in ChatGPT, Pay on faxandmail.com with Apple Pay, Google Pay or a card, Track an order by its number, from printing to delivery, Cancel a letter for a full refund before it goes to print, No account or sign-up needed",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Bitgate",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://faxandmail.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:40.066Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b230ad401e88191ab0f017f150a2634": {
       "id": "plugin_asdk_app_6b230ad401e88191ab0f017f150a2634",
@@ -448824,7 +449426,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Turn your conversations into beautifully designed newsletters without leaving ChatGPT. Topical remembers your newsletter’s branding, templates, editorial guidelines, and previous editions. Create new issues, refine individual sections, customise the design, and review your newsletter using an interactive desktop and mobile preview. Export email-ready HTML, prepare campaigns in connected email platforms such as Brevo, Mailchimp, and Kit, or share your newsletter in Slack. Built for creators, community organisers, and independent newsletter publishers.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Draft newsletter issues, Edit and preview issues, Export HTML and prepare delivery",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Train To Code Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://usetopical.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:42.065Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b25542f1ad08191b20a1ddc63e4427e": {
       "id": "plugin_asdk_app_6b25542f1ad08191b20a1ddc63e4427e",
@@ -448839,7 +449474,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Tone AI runs voice agents that answer and place phone calls on Indian (+91) numbers for businesses. Connect your Tone workspace to work with it from ChatGPT:\n\n- See your calls and how each one ended (answered, busy, no answer, voicemail, opted out), with the summary and the details your agent collected.\n- Ask how your calls went over a day, a week or a month: how many were answered, why the rest were not, and who rang back.\n- Read a call's transcript.\n- Read your voice agents, edit one, and publish the change.\n- See your phone numbers and choose which agent answers each one.\n- Build an automation, such as calling someone again when they did not answer. ChatGPT saves a draft and checks it; you publish, test and switch it on in Tone.\n- Write WhatsApp message templates and, once you agree to the words, send them to Meta for review. ChatGPT cannot message anyone.\n- In Test, place a call and wait for its outcome, and check a number against India's calling rules.\n\nWhen you connect, you choose the workspace and whether ChatGPT works in Test, where calls go to a simulator and no phone rings, or in Live, which only the workspace's owners and admins can choose. To switch later, connect Tone AI again and choose the other. You also choose what it may do. Call totals, automations and WhatsApp templates need a Live connection, and each stays off until you turn it on. Placing real calls from ChatGPT is not available yet. Transcripts of live calls are shared only when you allow it.\n\nYou need a Tone account. ChatGPT sees only the workspace you connect, and you can disconnect it at any time from Settings, API keys in Tone.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review calls and how each one ended, Read call transcripts, Edit and publish voice agents, Point a phone number at an agent, Add up calls over a day, a week or a month, Draft and check automations, Write WhatsApp message templates, Place test calls and wait for the outcome, Check a number against India's calling rules",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Tone AI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://usetone.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:44.086Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ace091aedd08191a2b01aa7953f1cd8": {
       "id": "plugin_asdk_app_6ace091aedd08191a2b01aa7953f1cd8",
@@ -448854,7 +449522,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect ChatGPT and Codex to deepmirror to work with molecular datasets, predictive models, and molecule design workflows. Browse your datasets and models, upload experimental data, review dataset columns, and train models for properties measured in your data. Check training progress and validation metrics, then predict properties for molecules. Set property goals and use Explore to generate molecules against those goals, or use Refine to propose close analogues of starting molecules. Review generated compounds, compare predictions and multi-property scores, and shortlist selected molecules into your dataset designs. The connector uses OAuth to connect your deepmirror account. A deepmirror account is required, and available operations depend on your access to each dataset or model. File upload workflows require client file access and HTTPS access to deepmirror.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Browse datasets and models, Train molecular property models, Predict compound properties, Generate and shortlist molecules",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "deepmirror",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Scientific Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.deepmirror.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:46.205Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b232df1fb948191845f1fee5bce3a0b": {
       "id": "plugin_asdk_app_6b232df1fb948191845f1fee5bce3a0b",
@@ -448869,7 +449570,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Look up a chemical by name or identifier, compare jurisdictions, screen a list of substances, or find records by hazard code. Review workplace exposure limits alongside the reporting authority and source. Check which datasets are covered and what changed. Designed for researchers, journalists and EHS teams. Coverage varies by source. A missing record does not establish safety or compliance.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up chemicals, Search hazard classifications, Screen chemical inventories, Compare regulations across jurisdictions, Check workplace exposure limits, Retrieve source citations",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Chemical Century",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Scientific Research",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://chemicalcentury.com/intelligence/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:48.180Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0843aa264881918a98084dfabea2a1": {
       "id": "plugin_asdk_app_6b0843aa264881918a98084dfabea2a1",
@@ -448884,7 +449618,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Securify shows Shopify merchants who is really visiting their store and protects it from unwanted visitors and fraudulent buyers. Connect it to ChatGPT to look at your traffic, check your protection and set your blocking rules by talking.\n\nWho visits your store\n- See your store's visits, newest first: whether each looked like a person or a bot, whether it came through a VPN or proxy, and its country and network.\n- Narrow it to a period, a country, an IP address, or to blocked or allowed visits.\n- Ask why a visitor was blocked or let through, in plain words.\n\nSet up\n- Check where your setup stands and whether protection is switched on in your live theme.\n- Get a link that opens your theme editor with Securify already switched on, ready to save.\n\nBlock\n- Block visitors by country, by IP address or by IP range.\n- Always let a trusted IP through, such as your office or a partner.\n- Block buyers at checkout by email address, domain or pattern, if your plan includes email blocking.\n\nReview\n- See every country, IP and email you block, and remove any rule.\n\nSafety\nEvery block or unblock is confirmed with you before it runs. Securify works only on the stores you connect and approve at sign-in. It cannot block very large IP ranges from chat and cannot change your billing. It never says your store is protected until it has checked.\n\nWhat Securify does not read\nThrough ChatGPT, Securify returns your store's setup, its own blocking rules and its visitor log: for each visit, the time, the page requested, the visitor's IP address, country and network provider, whether it looked like a person or a bot, whether it came through a VPN or proxy, a 0-100 risk score for the address, the trace ID shown on the block page, and why the visit was blocked or allowed. It reads your live theme's settings only to check that protection is on. It does not read or return your orders, products, payments or customer list. When you block an email or domain, Securify matches it against your customers on its own servers to enforce the block, and those customer records never go to ChatGPT.\n\nWho it is for\nShopify merchants who have the Securify app installed. A store without Securify gets a link to install it.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "See who visits your store, Check store protection, Block countries, Block and allow IP addresses, Block emails at checkout",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "siimple.ai",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://securification.ai/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:50.210Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b238024cfe48191946a75d749fade56": {
       "id": "plugin_asdk_app_6b238024cfe48191946a75d749fade56",
@@ -448899,7 +449666,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "FraudLabs Pro helps merchants and fraud operations teams assess e-commerce orders and user-related events such as registrations or logins for potential fraud. Connect an authorized FraudLabs Pro account, screen transactions, retrieve existing order and user screening results, and submit explicitly confirmed feedback on transactions pending manual review. Screening creates records and may consume plan credits. Feedback changes the transaction status and, if specifically requested, may add data to a blacklist. A compatible FraudLabs Pro license is required; user screening requires a Medium plan or higher. Risk indicators support human review and are not proof of fraud. Provide only necessary transaction information. Do not provide full card numbers, card security codes, passwords, or other unnecessary sensitive data.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Screen order transactions, Retrieve order screening results, Submit order feedback, Screen user-related events, Retrieve user screening results, Submit user feedback",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Hexasoft Development Sdn. Bhd.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.fraudlabspro.com/supported-platforms/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:52.337Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22a013c1e481919a4e51452930f269": {
       "id": "plugin_asdk_app_6b22a013c1e481919a4e51452930f269",
@@ -448914,7 +449714,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Check any text, email or link for scams and phishing, and see how much of your personal data is on the web.\n\nHenryProtect scans people search sites, data sellers and password leaks, then asks each company to delete your details for you. Scam checks need no account. We never email a company without your yes.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Scam check, Phishing email check, Data exposure scan, Data removal",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Henry Wynaendts Unipessoal Lda",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.henryprotect.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:54.468Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac50759c4d48191bc0da24f4a12acac": {
       "id": "plugin_asdk_app_6ac50759c4d48191bc0da24f4a12acac",
@@ -448929,7 +449762,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Assess supported open-source dependencies in GitHub repositories or exact npm/PyPI package versions using OSV advisories, package-registry metadata, licensing, deprecation, version information, and upstream maintenance evidence. OSS Trust separates confirmed advisory evidence from ordinary maintenance or version differences and preserves runtime/development scope when the manifest supports it. It is a dependency due-diligence tool, not a generic source-code vulnerability scanner, legal opinion, or security guarantee.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Summarize dependency risk, Assess exact packages, Separate security from drift",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "aleff-github",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://github.com/aleff-github/oss-trust"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:56.555Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b220efaf63481918d39b68bf67fafff": {
       "id": "plugin_asdk_app_6b220efaf63481918d39b68bf67fafff",
@@ -448944,7 +449810,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Gginiplan (끼니플랜) collects the nutrition facts that Korean franchise brands and food sellers publish. Ask about calories, sugar, protein, sodium, carbohydrates, fat and serving size of menus from brands such as Starbucks Korea, Mega Coffee, Lotteria or Mom's Touch, or about low-sugar and high-protein packaged foods sold on Korean brand online stores, including allergen declarations, ingredients and the seller price with its check date. Every answer links the Gginiplan source page. Unknown nutrients are reported as unknown, never as zero, and estimated values are labelled as estimates. The tools are read-only and require no sign-in.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search menu and product nutrition, Read nutrition facts, allergens and ingredients",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Gginiplan",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gginiplan.kr/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:34:58.622Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b211d9c9a388191a428a68dc21d496a": {
       "id": "plugin_asdk_app_6b211d9c9a388191a428a68dc21d496a",
@@ -448959,7 +449858,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ember is an iPhone app for logging food and workouts and keeping a streak going. Connect it to ChatGPT to work with your diary by asking.\n\nWhat you can do:\n- Log meals from a description, with calories, protein, carbs and fat.\n- Log water, weigh-ins, daily check-ins and finished workouts.\n- See how today or any past day is going against your goals.\n- Review averages and trends over a week, a month or a year.\n- Follow progress on a lift across your workouts.\n- Build workout routines that appear in the app, ready to start.\n- Change goals, fix entries and remove mistakes.\n\nChanges appear in the Ember app straight away, and on your widgets.\n\nWho it's for: people who use the Ember iPhone app and want to log or review by chatting. You need an Ember account; sign in when ChatGPT asks, then choose whether ChatGPT can only read your diary or also make changes.\n\nLimitations: Ember holds what you log in the app. Apple Health data is included only if you turn that on in Ember. Ember doesn't give medical advice, and calorie estimates are approximate.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Anand Munjuluri",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://ember.munjuluri.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:00.669Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2212eb15e48191bf4fc30e27460fe8": {
       "id": "plugin_asdk_app_6b2212eb15e48191bf4fc30e27460fe8",
@@ -448974,7 +449901,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Better Fasting is an intermittent fasting tracker. Connect your Better Fasting account to check your current fast, start a fast on a plan such as 16:8 or 18:6, end the fast that is running, and review your history, streaks and averages.\n\nWho it is for: people who already track fasts in Better Fasting on the web, the Chrome extension, iPhone, Android or Apple Watch. A fast you start or end here shows on all of them.\n\nLimitations: a fast always starts and ends at the current time; you cannot backdate or edit a fast, delete fasts or change account settings from ChatGPT. Better Fasting only reads and changes the fasts of the account you connect, and you can revoke access at any time in Account, under Connected apps. Better Fasting does not give medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Check current fast, Start a fast, End a fast, Fasting history, Streaks and stats",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Better Fasting",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://betterfasting.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:02.676Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b258ec122588191bc51ea9af4a5de42": {
       "id": "plugin_asdk_app_6b258ec122588191bc51ea9af4a5de42",
@@ -448989,7 +449949,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Gym Plus is a workout tracker that runs in your browser. Connect your account to review your logged sets, reps, and weights in chat.\n\n- Review recent workouts and personal records, or export your training history.\n- Log a workout you just finished or import past workouts from another app.\n- Look up exercises, see which muscles they work, and find alternatives when equipment is busy.\n- Create a workout plan or edit one you already have. For example, ask to swap bench press for dumbbell press on push day.\n- Move a plan to the trash. You can restore it for seven days.\n\nYou can only access the account you connect. For read-only access, leave write access unchecked on the Gym Plus consent screen.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Review logged workouts, Log or import workouts, Create workout plans, Edit workout plans, Look up exercises",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Optimizer Team, Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gym.plus/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:04.729Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1ec5de933881918fd117ddd567d35c": {
       "id": "plugin_asdk_app_6b1ec5de933881918fd117ddd567d35c",
@@ -449004,7 +449997,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Start a workout in ChatGPT, log sets as you lift and resume in another chat. Finish to save your actual reps and weights in Protocol. Check your last lift, track meals or share exercise targets with a single-use code. Review changes before saving. For fitness tracking only.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read saved training, Track workouts, Log food, Review saved receipts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "WRAITH Supplements LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://wraithsupplements.com/protocol/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:06.814Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b229b1552cc8191aacf2b174dc61ed5": {
       "id": "plugin_asdk_app_6b229b1552cc8191aacf2b174dc61ed5",
@@ -449019,7 +450045,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Nutrox is a calorie, nutrition and fitness app. Connect your Nutrox account to ChatGPT and talk to your food log instead of tapping through it.\n\n- See how you are doing today: calories eaten, your daily target and what is left, plus protein, carbs and fat, the foods you logged and the water you drank. Ask about any day, not just today.\n- Log meals in plain words: say \"I had 2 chapati with daal for lunch\" and ChatGPT adds it to your Nutrox food log with estimated calories and macros, so it shows up in the Nutrox app right away.\n- Check your diet plan: your daily calorie and macro targets and the meals planned for today.\n- See how your week went: calories against your target each day, water, workouts you completed and your weight trend.\n- Save your weight: \"I weigh 78 kg today\" and it shows on the app's Weight & BMI screen.\n- Track water: \"I just drank 2 glasses of water\" and it adds to the water tracker in the app.\n\nYou need a Nutrox account that signs in with email and password or Google. You sign in to Nutrox and approve the connection on our own screen; ChatGPT never sees your password. ChatGPT can read your calories, food log, water, diet plan, workouts and weight, and add meals, water and weight entries. It cannot delete or edit past entries, and it cannot see your payments, messages, posts or account settings. You can disconnect at any time, and changing your Nutrox password disconnects every assistant.\n\nCalorie and macro numbers for meals you describe are estimates. Nutrox is not medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read today's calories, macros, foods and water, Log meals with estimated calories and macros, Log water, Save body weight, Read the diet plan and daily targets, Read the last 7 days of progress",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Nutrox",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://nutrox.ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:08.928Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b0cf0740c2881918140dbe3e068a996": {
       "id": "plugin_asdk_app_6b0cf0740c2881918140dbe3e068a996",
@@ -449034,7 +450093,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "GenMeditation writes and voices a new guided meditation for how you feel right now, and plays it right here in ChatGPT. Ask for help falling asleep, calming down before a presentation, focusing, or taking a short breathing break, and you get a meditation shaped by your own words.\n\nHow it works: ChatGPT calls create_meditation with your intention and, if you like, a feeling, a length from 3 to 30 minutes, a voice, a style such as body scan or breathwork, and a background sound. A player card appears in the chat. Press Begin and the session starts within seconds: an AI model writes the script for you and a natural voice reads it with real silences between phrases, over a soft looping soundscape such as rain or binaural tones, with pause and resume. Nothing is generated or played until you press Begin. The same meditation is also available at a genmeditation.com link, for listening on another device. list_meditation_options shows every length, voice, style and sound.\n\nNo account or sign-in needed. GenMeditation supports everyday wellbeing such as sleep, stress, focus and calm. It is not therapy, medical advice or crisis support, and it will not create a meditation when someone may be at risk.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Play a personalized, voiced guided meditation in the chat, List lengths, voices, styles and sounds",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Sander Saar",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://genmeditation.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:11.084Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b252f77fca881918db6114856ac0a68": {
       "id": "plugin_asdk_app_6b252f77fca881918db6114856ac0a68",
@@ -449049,7 +450141,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "KALIOS is a strength training app. Connect your account to ask about your plan, see what you are training this week, swap an exercise, draft a workout for the equipment you have, and save routines.\n\nYou choose what to share. Reading your training plan is required; you allow or refuse each of the other permissions: your training profile and logged history, the changes recorded in a completed workout, your drafts and routines, plan edits, and your training objective. KALIOS reads back each change to your plan and waits for your confirmation, and you can undo a recent plan change while your plan has not changed since.\n\nKALIOS does not share body measurements, health or wearable data, private notes or crew activity through this connection. It gives no medical advice, and missing history is not treated as missed training.\n\nFor athletes aged 16 or over with an existing KALIOS account that includes assistant connections.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read your training plan, Summarize logged training, Draft workouts, Edit your plan with confirmation, Undo a change",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Felippe Bisca",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kalios.fit/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:13.141Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b1d770975148191bf9cc7054073078e": {
       "id": "plugin_asdk_app_6b1d770975148191bf9cc7054073078e",
@@ -449064,7 +450189,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Gradus keeps your lifting program on a calendar. Connect it to build a program, move a missed workout, plan a deload or swap an exercise, and the change shows up in the Gradus app. It reads your workouts, lifts and logged sets to answer questions about your training. It never logs or deletes your logged sets.\n\nYou need a Gradus account, from the Gradus app on iPhone.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Gradus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://graduslift.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:17.243Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b231dde396c8191bdf299ed6a1deba6": {
       "id": "plugin_asdk_app_6b231dde396c8191bdf299ed6a1deba6",
@@ -449079,7 +450232,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Better understand how you feel and perform with Enphana and ChatGPT. Explore how your nutrition, sleep, activity and daily habits relate to your symptoms, energy and recovery.\n\nAsk questions about your own experiences, uncover patterns over time and build personalized plans to test changes and see what works for you. Log meals, workouts and how you’re feeling through everyday conversation, and track your progress as you go.\n\nWhether you’re trying to understand recurring symptoms, improve your performance or simply feel better day to day, Enphana helps you learn from your own experience.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Colyden LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://enphana.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:19.353Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2506509d048191b9e9b4f5af3e6f0a": {
       "id": "plugin_asdk_app_6b2506509d048191b9e9b4f5af3e6f0a",
@@ -449094,7 +450275,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "See how you slept after training, look back at recent workouts and check what's next in your plan. Calibrate shares only the synced summaries you approve. Access is read-only and currently limited to invited accounts.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Calibrate",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://thecalibrate.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.3.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:21.398Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b255264a8cc819181372263e050b2a9": {
       "id": "plugin_asdk_app_6b255264a8cc819181372263e050b2a9",
@@ -449109,7 +450318,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "SplitCue is an interval running app that gives you audio and haptic pace cues during workouts. Connect your SplitCue account to let ChatGPT work with your training data.\n\nWhat ChatGPT can do with SplitCue:\n- Browse your completed workouts with pace, distance, and duration\n- View detailed interval splits, heart rate, and weather for any run\n- Analyze training trends across multiple runs\n- Get aggregate stats like weekly mileage, average pace, and consistency\n- Create new structured workouts (intervals, tempo, easy, long runs) that sync to your app\n\nSplitCue only accesses data from your authenticated account. ChatGPT cannot modify or delete your existing workouts. Created workouts appear in your SplitCue library ready to run.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Browse completed workouts, View detailed run splits and heart rate, Analyze training trends, Get weekly mileage and pace stats, Create structured workouts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Surmount Web Services LLC",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://splitcue.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:23.502Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6adaba1a3cf08191aa0c5fc6d9ef9a35": {
       "id": "plugin_asdk_app_6adaba1a3cf08191aa0c5fc6d9ef9a35",
@@ -449124,7 +450366,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Log meals, calories, and macros to your connected SayPlate account. Reuse saved foods, correct portions or nutrient values, set nutrition goals, and review daily totals. Open Today, Library, Goals, and settings in supported ChatGPT views. Unknown nutrients stay unknown. The SayPlate iPhone app handles Apple Health sync.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read, Write",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Joshua King",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://sayplate.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:25.576Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b25d03bbd148191b25819142938597a": {
       "id": "plugin_asdk_app_6b25d03bbd148191b25819142938597a",
@@ -449139,7 +450414,35 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "GapPlate checks a meal or a food against 39 nutrients and shows what it is high in and what the day may still be short of, with plant foods and recipes that fill the gaps.\n\nAsk things like \"Check my lunch: lentil soup, whole wheat bread and a green salad\" or \"Find a vegan recipe high in iron\". GapPlate matches each food to its library of 4,000+ foods and dishes from many cuisines, gives a nutrient score and the gaps, and lists the foods it matched so you can see what was checked.\n\nEvery answer has a link that opens the GapPlate app (Android and iPhone) with the meal ready to log. The diary stays on your phone: GapPlate has no accounts, and nothing about you is stored by this app. If a food or recipe is missing, you can ask GapPlate to add it.\n\nGapPlate is a nutrition tracking tool, not medical advice. It does not give advice for health conditions.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "GapPlate Health Pty Ltd",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://gapplate.com/ai/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:27.724Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae49ad26f988191922d540e82fca858": {
       "id": "plugin_asdk_app_6ae49ad26f988191922d540e82fca858",
@@ -449154,7 +450457,40 @@
       "missingCount": 0,
       "lastSeenAt": "2026-12-31T05:33:55.176Z",
       "firstSeenAt": "2026-12-31T05:33:55.176Z",
-      "information": []
+      "detailDue": false,
+      "description": "Kompare compares package holidays and niche trips sold by travel agencies in Denmark, Germany, the Netherlands, Belgium, Sweden, the United Kingdom and France, each for its own market. In Denmark, with prices in Danish kroner (DKK): ski, golf, sun and beach charter, cruises, city breaks, hiking, cycling, football and Formula 1 trips, holiday homes and more. In Germany, with prices in euros (EUR): cruises, ski, sun and beach charter, sailing, holiday homes, camping, cycling, round trips and more. In the Netherlands, with prices in euros (EUR): sun and beach charter, city breaks, ski, golf, cycling, camping, hiking, holiday homes, round trips, football and more. In Belgium, with prices in euros (EUR): sun and beach charter, ski, holiday homes and more. In Sweden, with prices in Swedish kronor (SEK): ski, sun and beach charter, football trips, holiday homes and more. In the United Kingdom, with prices in pounds sterling (GBP): ski, sun and beach charter, sailing, holiday homes, cruises, camping and more. In France, with prices in euros (EUR): ski, camping, holiday homes, sun and beach charter, round trips, cruises and more. Other countries are not covered yet.\n\nAsk in plain words, in English, Danish, German, Dutch, Swedish or French, for a kind of trip, places, dates, your party and a budget. Kompare answers with the agencies' recent prices for exactly the party you asked about, how long ago each price was confirmed, and a link to book each trip on the travel agency's own website, which shows the final price.\n\nTools:\n- find_trips: describe the trip in plain words (\"ski in Ischgl in February for two adults\") and get bookable trips back in one call.\n- search_listings: every filter, such as meal plan, hotel stars, transport, lift pass included or distance to the lift.\n- search_init and get_facets: what is available for a kind of trip, which destinations have the most trips and which months are cheapest.\n\nUnless asked for the cheapest or the soonest, trips come in Kompare's own order, which weighs price, quality and what the travel agency pays Kompare, in commission and per click. No account, sign-in or API key is needed, and every tool only reads.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Kompare ApS",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Travel",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://kompare.io/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.6",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2026-12-31T05:35:29.805Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -581651,23 +582987,23 @@
     "runId": "52908910848",
     "runAttempt": "1",
     "startedAt": "2026-12-31T05:31:44.033Z",
-    "updatedAt": "2026-12-31T05:33:55.202Z",
+    "updatedAt": "2026-12-31T05:38:58.367Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 46,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6581,
-      "details": 6539,
+      "details": 6581,
       "translated": 3313,
       "missing": 17,
       "removed": 1625,
-      "pendingDetails": 1308,
+      "pendingDetails": 1266,
       "pendingTranslations": 3268
     }
   }
