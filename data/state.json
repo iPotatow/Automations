@@ -230061,10 +230061,10 @@
         "reviewedAt": "2027-01-01T12:02:29.810Z",
         "translatedAt": "2027-01-01T12:02:29.810Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-31T05:34:09.068Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2027-01-03T05:23:07.992Z",
       "detailError": {
-        "at": "2026-12-30T05:34:09.068Z",
+        "at": "2027-01-02T05:23:07.992Z",
         "message": "Redirected to another plugin; keeping previous record"
       }
     },
@@ -230120,10 +230120,10 @@
         "reviewedAt": "2027-01-01T12:02:29.821Z",
         "translatedAt": "2027-01-01T12:02:29.821Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-31T05:34:46.299Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2027-01-03T05:23:45.012Z",
       "detailError": {
-        "at": "2026-12-30T05:34:46.299Z",
+        "at": "2027-01-02T05:23:45.012Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230184,10 +230184,10 @@
         "reviewedAt": "2027-01-01T12:02:29.821Z",
         "translatedAt": "2027-01-01T12:02:29.821Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-31T05:35:53.647Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2027-01-03T05:24:52.096Z",
       "detailError": {
-        "at": "2026-12-30T05:35:53.647Z",
+        "at": "2027-01-02T05:24:52.096Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       }
     },
@@ -230308,10 +230308,10 @@
         "reviewedAt": "2026-12-03T03:22:23.593Z",
         "translatedAt": "2026-12-03T03:22:23.593Z"
       },
-      "detailFailures": 22,
-      "detailNextAttemptAt": "2026-12-31T05:37:00.975Z",
+      "detailFailures": 23,
+      "detailNextAttemptAt": "2027-01-03T05:25:59.211Z",
       "detailError": {
-        "at": "2026-12-30T05:37:00.975Z",
+        "at": "2027-01-02T05:25:59.211Z",
         "message": "Page not ready, HTTP 403, Just a moment..."
       },
       "translationError": {
@@ -451905,7 +451905,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Humanizer & AI Text Rewriter turns a stiff or wordy draft into text that sounds like a person wrote it for a reader, right in your conversation.\n\nWhat it does:\n- Rewrites your text in the style you pick: natural, simpler, shorter, friendlier or more professional.\n- Finds stiff and overused phrases, such as filler, buzzwords and heavy transitions, and suggests plainer words.\n- Paraphrases sentences, paragraphs, emails, posts and reports while keeping your meaning and your voice.\n- Checks the rewrite against your original and lists numbers, dates, names and links that changed.\n- Scores readability: sentence length and variety, repeated words and, for English, reading ease and grade level.\n\nGood for emails, posts, reports, product texts and other writing of your own that you want clearer and more natural.\n\nThe phrase list is in English; rewriting and the other checks work in many languages. It suggests changes, and you decide what to keep. It makes no promises about how other tools will rate a text, and it is not for presenting someone else's work as your own.\n\nHumanizer & AI Text Rewriter is an independent plugin by AI Sciences Lab.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Rewrite text so it sounds natural, Paraphrase sentences, paragraphs and emails, Make a text simpler, shorter, friendlier or more formal, Find stiff phrases and plainer options, Check that a rewrite kept the facts, Score readability and grade level",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Sciences Lab",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Productivity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.aiscienceslab.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "3.6.22",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:17.174Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6afad5b0fbdc8191bbdf90bcdcb7e487": {
       "id": "plugin_asdk_app_6afad5b0fbdc8191bbdf90bcdcb7e487",
@@ -451920,7 +451953,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Make a Video helps you plan, script and schedule a video, right in the chat. Answer up to 3 quick questions, one at a time, and get an outline with timings and word budgets.\n\nWhat you can do:\n- Outline a video for its format and length: short vertical, explainer, tutorial, product demo, ad, testimonial, long YouTube video or announcement, with sections, timings, word budgets, on-screen text and B-roll.\n- Get hook ideas for the first seconds and a checklist for captions, thumbnails and titles, then write the script within each word budget.\n- Build a shot list from your scenes, with shot types, framing and movement, grouped by location into a timed shoot schedule.\n- Plan production backward from the publish date: brief, script, reviews, shoot or footage, edit, captions and upload, with dates and a calendar file.\n\nWho it is for: small businesses, marketers, creators, teachers and teams making videos for social media, websites and YouTube.\n\nHow it works: Make a Video's tools compute their results from what you give them (your topic, format, length, audience, scenes and publish date), without fetching or storing anything, and the work is written in the chat for you to use.\n\nLimitations: Make a Video does not film, edit, generate or view videos; it plans and writes with you. Make a Video is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Video outlines with timings, Word budgets per section, Hook ideas for the first seconds, Script writing by section, Shot lists and shoot schedules, Production plans to the publish date",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.9",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:19.523Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b005d54e4508191a4ee0d9f609623ed": {
       "id": "plugin_asdk_app_6b005d54e4508191a4ee0d9f609623ed",
@@ -451935,7 +452001,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Animated Video Maker helps you make animated videos, cartoons, explainer videos, anime clips and motion graphics with AI. Say what your video should show and get a link that opens an AI video studio with your idea already filled in, ready to create.\n\nWhat you can do:\n- Make an animated video with AI: open the link and create your clip there, 5 or 10 seconds long, in a style such as 3D cartoon, flat 2D, anime, claymation, watercolor or whiteboard.\n- Plan a longer cartoon or an explainer video scene by scene: how long each scene lasts, the words that fit in it, and which clips to make.\n- Bring a photo, a drawing or a logo to life: get an animated scene written from what it shows.\n- Write cartoon scripts, storyboards, narration and funny dialogues.\n- Create cartoon characters, find names and titles, and get animated video ideas for your topic.\n\nWho it is for: creators, storytellers, small businesses, teachers, marketers and anyone who wants to tell something with animation.\n\nHow it works: tell Animated Video Maker about your idea. Its planning tool works out times and word counts on the plugin's server from what you share, and the rest is written in the chat. Another tool returns a link with a short description of your video; the link includes the plugin creator's referral code, and the video studio receives the idea only if you open the link.\n\nLimits: Animated Video Maker does not open, edit or upload files, and the video is made in the video studio from the link, which has its own sign-up and prices. A link made from a picture carries a description of it, not the file. Animated Video Maker is an independent plugin by AI Research Plus.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Link to make an animated video with AI, Cartoons and explainers planned scene by scene, Words that fit in each scene, Photos, drawings and logos as animated scenes, Cartoon scripts, storyboards and dialogues, Cartoon characters, names and titles, Animated video ideas with a style for each",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "AI Research Plus",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Creativity",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.airesearchplus.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.5.9",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:21.796Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6aded04dc5448191963c49884cd79d2b": {
       "id": "plugin_asdk_app_6aded04dc5448191963c49884cd79d2b",
@@ -451950,7 +452049,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Chatfuel runs an AI assistant in your Instagram, WhatsApp, Facebook Messenger and TikTok DMs. Set it up and work with it right here: see who is waiting for an answer with a draft for each, turn comments into DMs with a keyword, teach the AI your prices and common questions, take bookings in the chat, connect click-to-chat ads and get reports on what customers write about. The assistant shows every change before it makes it and waits for your yes.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Chatfuel",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://chatfuel.com/mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:23.832Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6abad3064a548191b6ebf6bfc72264ef": {
       "id": "plugin_asdk_app_6abad3064a548191b6ebf6bfc72264ef",
@@ -451965,7 +452092,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Find and update CRM records, prepare account briefings, import data safely, and build integrations with Lightfield's official MCP server and API.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Lightfield",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Business & Operations",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://lightfield.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:25.808Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ae8473190a081918a94005a9d896cdb": {
       "id": "plugin_asdk_app_6ae8473190a081918a94005a9d896cdb",
@@ -451980,7 +452135,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "StoreRadar is a database of live Shopify stores, built from their public storefront pages. Ask ChatGPT to count the stores that match a set of filters, describe a segment, search the stores, or look up one store by its domain. Filters include installed apps, technologies, theme, country, language, industry, niche and catalog size. A segment description gives the size of the segment and the share of its top industries, themes, apps and technologies, from a 2% sample, without naming a store. Counts above 10,000 are estimates from the same sample. Each store shows its tech stack, apps, theme, country, catalog size and first-seen date. All tools are read only. You sign in with your StoreRadar account. Store domains and contact details show only for accounts with full data access. Other accounts see anonymized rows, a few well-known stores by name, and the domains they type. Search results show contact details only when you ask for them.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Count stores, Describe a segment, Search stores, Look up a store, List filter values",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "StoreRadar",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Data & Analytics",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.storeradar.io/shopify-mcp"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:27.901Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b262e9f8dc88191aa859d94a2b2326b": {
       "id": "plugin_asdk_app_6b262e9f8dc88191aa859d94a2b2326b",
@@ -451995,7 +452183,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "NudgeStack connects ChatGPT to your Business's WhatsApp number. Ask ChatGPT to send a one-time verification code to a customer, send an approved template message (an order update or a reminder), or answer customers who wrote in. It can find messages by phone number, show which chats are waiting for a reply, pause a campaign, set up keyword auto-replies, block a spammer and draft new templates for Meta review.\n\nWho it is for: Businesses using NudgeStack to message their customers on WhatsApp. You need a NudgeStack account and a Business with a connected WhatsApp number.\n\nYou stay in control. You sign in with your NudgeStack account and see every permission before you allow it. Each connection has a daily send limit. Campaigns, adding campaign recipients, resuming a campaign, deleting a template and erasing a contact wait for a person to approve them in the NudgeStack portal; ChatGPT can never approve its own requests. Text written by your customers is marked as untrusted. Every action is recorded in your audit log, and you can disconnect at any time from Agent access in the portal.\n\nLimits: messages follow WhatsApp's rules (approved templates outside the 24-hour reply window; marketing only to customers who have not opted out). Payments and forms are not available through ChatGPT.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "NudgeStack",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://nudgestack.co.in/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:29.925Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b24484d84648191bc3ff30d157caea6": {
       "id": "plugin_asdk_app_6b24484d84648191bc3ff30d157caea6",
@@ -452010,7 +452226,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Connect a Dialhard account to check international calling rates, confirm destination support and prepare a manual dialer link. Review your lines, read messages, check voicemail and call transcripts, and manage callback requests and contacts.\n\nThe default connection requests account access and inbox management. Sending SMS, changing call routing and controlling live calls are outside the default permissions. Dialhard cannot place emergency calls.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Kirill Zhuchkov",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://dialhard.com/developers"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:31.843Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21a089f01c8191bdaacf6d20fe4ecc": {
       "id": "plugin_asdk_app_6b21a089f01c8191bdaacf6d20fe4ecc",
@@ -452025,7 +452269,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Check if a temporary Dutch +31 number suits your WhatsApp Business setup. Compare voice verification with SMS, regular calls and long-term recovery. Eligible members can confirm a request in M06 and track the assigned number and call status in the card for up to 30 minutes. Verification codes stay in M06.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "M06",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://whatsapp-business-number.m06.store/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.4.4",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:33.763Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b243fbc69bc8191b4fddad35d3e4e98": {
       "id": "plugin_asdk_app_6b243fbc69bc8191b4fddad35d3e4e98",
@@ -452040,7 +452317,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Share your work as yourself and as your company. Draft, preview and schedule posts across social media platforms, see what's working, and answer replies from your agent. Nothing goes out until you schedule it.\n\nEverdrift is social publishing for people who make things, solo or in a team. Once you sign in, ChatGPT works in one of your Everdrift workspaces as you. It reads your company brief and each account's guidance, drafts posts in each account's voice, shows them as each platform will, schedules or publishes them only when you ask, compares what did well and when to post, and helps you answer replies.\n\nYou need an Everdrift account with at least one connected social account. Everdrift is in early access, so request access at everdrift.app first. ChatGPT only sees the workspace you pick when you sign in, and only the accounts you can use there. Posts that need a teammate's approval wait for them, and publishing can't be undone.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Draft posts in each account's voice, Preview posts as each platform shows them, Schedule or publish posts when you ask, Compare what did well and when to post, Answer replies to your posts",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Sahkyo SARL",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Communication",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.everdrift.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:35.717Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b091217630881918ce0456c2ae31327": {
       "id": "plugin_asdk_app_6b091217630881918ce0456c2ae31327",
@@ -452055,7 +452365,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Check email addresses for known data breaches, investigate exposure across verified domains, and understand what information was affected. Have I Been Pwned brings breach research, paste exposure and historical stealer-log intelligence into your conversation.\n\nExplore public breach details and exposed data categories without signing in. Connect your HIBP account to search email addresses, review your subscribed domains and use the features available to your account. Domain searches require verified control. You can also generate DNS verification records, check domain verification and request a verification email.\n\nPwned Passwords range queries use a five-character SHA-1 or NTLM hash prefix. Keep passwords and complete password hashes out of chat.\n\nResults describe exposure in HIBP’s known datasets. An empty result does not establish that an account is secure; historical stealer-log records do not establish current account access or a current device infection.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Research known data breaches, Check email breach and paste exposure, Investigate exposure across verified domains, Review historical stealer-log exposure, Query Pwned Passwords hash ranges, Manage domain verification",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Have I Been Pwned",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Security",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://haveibeenpwned.com/Docs/MCP"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:37.646Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b097706da348191a2a3e4b34d26aa80": {
       "id": "plugin_asdk_app_6b097706da348191a2a3e4b34d26aa80",
@@ -452070,7 +452413,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Plan your money with clear numbers.\n\nWhat it does:\n1. Builds a monthly budget from your take-home pay and expenses with the 50/30/20, 70/20/10 or zero-based method: needs, wants and savings against their targets, what is left over and where the budget is furthest off.\n2. Plans saving for a goal: the monthly amount needed by a target date, or when a monthly amount reaches the goal, with optional interest and milestones.\n3. Plans paying off several debts with the avalanche or snowball method: the order, when each one is paid off, the total interest and how it compares with the other method.\n\nWho it's for: anyone who wants a clear monthly budget, a savings goal or a plan to pay off debt.\n\nLimitations: it gives general information and calculations from the numbers you share, not financial advice. Its tools don't connect to bank accounts or move money.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Deep Tech Engine",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://deeptechengine.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.3.45",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:39.712Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac621cfe1988191b7b292df4de0c3ac": {
       "id": "plugin_asdk_app_6ac621cfe1988191b7b292df4de0c3ac",
@@ -452085,7 +452456,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Impact is an economic calendar for traders. This plugin lets ChatGPT read Impact's calendar and its historical market measurements, so you can ask things like \"What is on the economic calendar this week?\", \"Show me the last six US CPI prints\" or \"How did markets react to the last US payrolls release?\".\n\nFive read-only tools:\n- list_releases: scheduled and past releases (CPI, payrolls, GDP, central bank rates and more) between two dates, with the time in UTC, the country, and the actual figure, consensus forecast and previous figure. Up to 14 days per call, covering the last 24 months and upcoming releases.\n- get_release: one release in full, including the revised previous figure and the surprise (actual minus consensus).\n- release_history: up to 24 past prints of the same release, newest first.\n- market_reaction: for releases in the last 90 days, the measured price move in pips at 2s, 5s, 10s, 30s, 1m and 5m after the release, and the spread before and at the release, across currency pairs, indices, metals, oil and crypto.\n- release_candles: for releases in the last 90 days, the 2-second and 5-second price candles (open, high, low, close) for each affected instrument in the first 60 seconds after the release, with the instrument's pip size, so you can compare the first move with how far it went.\n\nIt only reads, and cannot change anything in your Impact account. It returns recorded facts, not forecasts, trading signals or investment advice.\n\nRequirements: an Impact account with AI app access. You sign in to Impact once when you connect, and ChatGPT never sees your password. Fair-use limits apply per account; the documentation lists them.\n\nPrivacy: for each call Impact records the time, the app, the tool, the number of rows and the outcome, never the content of your conversation. You can disconnect at any time from the AI apps section of your Impact account page, or from ChatGPT's settings.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Look up scheduled and past economic releases, Compare past prints of a release with consensus, Read measured market reactions to a release, Read the price candles in the first minute after a release",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Dostum Amigo SLU",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://impact.dostumamigo.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.3",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:41.642Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ac7758362d88191a9ba7caa8a898337": {
       "id": "plugin_asdk_app_6ac7758362d88191a9ba7caa8a898337",
@@ -452100,7 +452504,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Harem Altın'ın canlı gram altın ve ons altın (XAU/USD) alış-satış fiyatlarını ChatGPT içinde gösterir; \"3 gram altın kaç TL\" gibi miktar çevirilerini Harem'in yayınladığı fiyatla yapar. Fiyatlar bilgilendirme amaçlıdır; alım-satım, emir veya para transferi işlemi sunulmaz, kullanıcı hesabı veya kişisel veri istenmez. Çevirici yalnız Harem'in doğrudan yayınladığı çiftleri çevirir; çapraz kur hesaplamaz ve sonuç bir teklif değildir.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Harem Altın",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Finance",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://www.haremaltin.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:43.707Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6ad0938b85848191bf6055b2fc6fa054": {
       "id": "plugin_asdk_app_6ad0938b85848191bf6055b2fc6fa054",
@@ -452115,7 +452552,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "PGxAI Andromeda is a pharmacogenomics and drug interaction reference: published drug-gene guidance, drug-drug interactions and drug-condition information, each with a link to its original source.\n\nPharmacogenomics and drug-gene guidance: look up a drug, a gene or a drug-gene pair by name and read what CPIC and DPWG pharmacogenetic guidelines, FDA drug labels and the FDA Table of Pharmacogenetic Associations state, including the metabolizer groups the sources distinguish.\n\nDrug-drug interactions: read what published FDA drug labeling states about the interaction between the drugs named in a question.\n\nDrug-condition information: read what published drug labeling states about a drug and a named disease term, such as hepatic or renal impairment.\n\nAsk, for example:\n- What do CPIC, DPWG and the FDA publish about clopidogrel and CYP2C19?\n- Which drugs have published pharmacogenomic guidance for DPYD?\n- What do published drug labels say about the interaction between fexofenadine and erythromycin?\n- Which genes does this reference cover?\n\nEvery result is a published excerpt with a link to the original source: ClinPGx annotations of CPIC and DPWG guidelines and FDA labels, and DailyMed drug labeling.\n\nDesigned for general education and research. It is not medical advice.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "PGxAI Inc.",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://pgx.ai/andromeda"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.2.2",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:45.680Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b074a1f304c8191a1582276d4a5dc27": {
       "id": "plugin_asdk_app_6b074a1f304c8191a1582276d4a5dc27",
@@ -452130,7 +452595,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "MealLoop is a calorie and nutrition tracker. Connect it and ChatGPT can read what you have logged — meals with calories, protein, fat, carbs, sugar, fibre and salt; your weight and body measurements; water and workouts; sleep, daily steps and resting heart rate from your watch, if you chose to share them; your goals and daily targets — and use it to answer your questions.\n\nAsk things like “Why am I always hungry in the evening?”, “Am I eating enough protein for my goal?”, “I've felt tired all week — anything in my food that stands out?” or “How did my weight change this month and what did I eat differently?”. Answers are grounded in your own numbers instead of guesses.\n\nAccess is read-only: ChatGPT cannot add, edit or delete anything in your diary. You sign in with your MealLoop account and approve the connection on mealloop.org, and you can disconnect at any time. Answers are general guidance, not medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read profile, goals and daily targets, Read food diary with calories and nutrients, Read weight and body measurements, Read water, workouts, sleep, steps and heart rate, Summarise a period against targets",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "MealLoop",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://mealloop.org/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:48.173Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b252000d2748191b6b742aa26a1b779": {
       "id": "plugin_asdk_app_6b252000d2748191b6b742aa26a1b779",
@@ -452145,7 +452643,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Calorie API gives ChatGPT real nutrition numbers instead of guesses. Name a food and it searches a catalog of over 6.6 million foods, then returns calories, protein, carbs, fat and fiber per 100 g or for the amount you ate.\n\nWhat it can do:\n- Search foods by name and scale a food to any gram weight.\n- Show the full nutrient panel for a food, including vitamins and minerals.\n- Look up a packaged food by its barcode.\n- Total a recipe and split it into servings.\n- Estimate daily calorie and macro targets from age, sex, weight, height, activity and goal.\n- Estimate the foods, weights and calories in a meal photo.\n\nWho it is for: people who track what they eat, cooks working out a recipe, and coaches checking numbers.\n\nLimits: catalog values are per 100 g and some foods are missing fields. Photo estimates and daily targets are estimates. This output is not professional medical advice. The tools only read data and do not save a food log. Connecting needs a Calorie API account with MCP access.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search foods, Scale a portion, Nutrient panel, Barcode lookup, Recipe totals, Daily calorie targets, Meal photo estimates",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "BusyBody FIT LTD",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://calorieapi.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:50.111Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22d973dce481919e04727fe47c9921": {
       "id": "plugin_asdk_app_6b22d973dce481919e04727fe47c9921",
@@ -452160,7 +452691,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Log meals, check your macros and follow your progress with Fitia. View nutrition summaries and history, search foods and help articles, calculate macros, and manage food logs, exercise, body metrics, notes, and preferences.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Fitia",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://fitia.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "0.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:52.011Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b2556682d6c8191928be5a4fedb6036": {
       "id": "plugin_asdk_app_6b2556682d6c8191928be5a4fedb6036",
@@ -452175,7 +452734,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Ask what SignalEHR, an electronic health record for licensed therapists in the United States and Canada, does and does not do, and pre-check whether it suits a specific practice. Every answer is a statement from SignalEHR's public ledger with a source link, and a question the ledger cannot answer comes back as unknown. The fit check returns not a fit, with the reason, or worth verifying, with cautions; it never approves a purchase. This is run by SignalEHR, so the statements are the vendor's own, not an independent review. Data handling: it needs no account and asks for no personal or patient information, and rejects messages that appear to contain it. Questions and fit checks are answered without being stored. If you choose to send feedback, SignalEHR keeps the feedback text, its topic and an optional public label you supply, and uses them only to correct its published statements. The network address of each request is used for rate limiting and appears in standard server logs. Nothing is sold, shared for advertising or used to profile users.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search sourced product statements, Pre-check practice fit, Send feedback to the vendor",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "SignalEHR",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://signalehr.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:54.297Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b21563d2f1481918880b23aa24e79b5": {
       "id": "plugin_asdk_app_6b21563d2f1481918880b23aa24e79b5",
@@ -452190,7 +452782,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "In1 is a workout and nutrition app for iPhone and Android. This plugin lets the assistant build workout programs, recipes, meal plans and macro targets from In1's own exercise library and food list, and leave them in the app as suggestions.\n\nYour records stay on your phone: the assistant cannot read your workouts, meals, measurements, recipes or the foods you added. If you want it to take something into account, tell it in the conversation.\n\nThe assistant never changes your records. A suggestion waits in the In1 app until you accept or delete it.\n\nIn1 is not a medical device and suggestions are not medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Search In1 exercises and foods, Calculate the macros of a recipe, Leave program, recipe, meal plan and macro target suggestions",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Ali Emre Cinemre",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://in1app.net/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.1.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:56.333Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b272bf2f7848191914a2fe45c3bb22f": {
       "id": "plugin_asdk_app_6b272bf2f7848191914a2fe45c3bb22f",
@@ -452205,7 +452830,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Loki Nutrition is a meal and macro log for iPhone. This plugin lets ChatGPT read and update your Loki Nutrition data, as you.\n\nWith it, ChatGPT can:\n- Log a meal you describe or photograph, matched to your saved ingredients or the food database\n- Search foods (Open Food Facts plus the foods you've added), and save custom foods and quick adds\n- Tell you what's left for today against your calorie and macro targets\n- Review weeks of eating for patterns, and suggest new targets, changing them after you confirm\n- Log water and weigh-ins, and read your weight and energy-expenditure trends\n\nPhotos stay with ChatGPT. ChatGPT reads the picture and sends Loki only the meal it identified. Loki never receives the image.\n\nBefore you connect: you need a Loki account that includes Loki Nutrition. You sign in with that account, and the consent screen lists what ChatGPT may read and change.\n\nYou stay in control. Turn each area off, or disconnect, at loki.unstablepixel.com/assistants. Every change ChatGPT makes is listed in the app. Changes to or deletions of existing data ask you to confirm in ChatGPT first. The plugin receives only the details each tool call carries, never your chat history.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Log meals, water and weigh-ins, Search foods, Check the day against targets, Review eating over time",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "UnstablePixel",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://loki.unstablepixel.com/nutrition"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:22:58.350Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b22d09d00908191b065e983b1f15247": {
       "id": "plugin_asdk_app_6b22d09d00908191b065e983b1f15247",
@@ -452220,7 +452878,35 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Calm sleep sounds right in the chat: rain, ocean, forest, fire, white and brown noise, lullabies and meditation music. Tell ChatGPT you can't fall asleep, and it opens a player with sounds that fit; each plays on a loop until you stop it, and all 28 sounds are one tap away in the player. The sounds come from Moonap, a sleep tracker app that records your night and plays back your snoring and sleep talk in the morning.",
+      "information": [
+        {
+          "label": "Developer",
+          "value": "Kiryl Sadko",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://moonap.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:23:00.425Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b274978faa081918f1bce2f18fae961": {
       "id": "plugin_asdk_app_6b274978faa081918f1bce2f18fae961",
@@ -452235,7 +452921,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "Tell ChatGPT what you ate or how you trained and it lands in your Phase+ diary, priced from your saved foods and product labels the same way the Phase+ app does. Ask how your day is going, what is left of your calories and protein, or how the last weeks went. Phase+ only reads and writes the diary of the account you connect, and it cannot delete anything or change your targets.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Log food and workouts, Read your day, Read your progress",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "Phase+",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://trainphase.com/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "1.0.0",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:23:02.455Z",
+      "detailFailures": 0
     },
     "plugin_asdk_app_6b28bd240a1c81918b482b86777145df": {
       "id": "plugin_asdk_app_6b28bd240a1c81918b482b86777145df",
@@ -452250,7 +452969,40 @@
       "missingCount": 0,
       "lastSeenAt": "2027-01-02T05:22:10.463Z",
       "firstSeenAt": "2027-01-02T05:22:10.463Z",
-      "information": []
+      "detailDue": false,
+      "description": "FeedAI is a food tracker for iPhone: you log meals by photo, barcode or a typed description, and FeedAI estimates calories and macros. Connect it to ChatGPT to ask about your own food log and get answers from your own numbers.\n\nWhat you can ask\n- What you ate today, or on any day, with calories, protein, carbs and fat.\n- How your week is tracking against your goals.\n- Meals by type (breakfast, lunch, dinner, snacks) or by search, such as \"meals with salmon\".\n- Your nutrition goals, dietary preferences and macro targets.\n\nWhat ChatGPT can change\nTwo things, and ChatGPT asks first: your macro targets for specific days (for example carb cycling or a race week), and your standing nutrition goals, dietary preferences and macro targets. Changes show up in the app right away.\n\nLimits\n- Nutrition only: this connection does not read sleep, recovery, workouts, body measurements, location or calendar data.\n- ChatGPT cannot add, edit or delete meals. Meals are logged in the FeedAI app.\n- You need a FeedAI account, created in the FeedAI iPhone app. You sign in with Google on FeedAI's own page, so ChatGPT never sees your password.\n- FeedAI's numbers are estimates for general wellness, not medical advice.",
+      "information": [
+        {
+          "label": "Capabilities",
+          "value": "Read your meals, calories and macros by day, meal type or search, Summarize your nutrition for a day or a week, Read your nutrition goals, dietary preferences and macro targets, Set macro targets for specific days, after you confirm, Update your nutrition goals and standing macro targets, after you confirm",
+          "links": []
+        },
+        {
+          "label": "Developer",
+          "value": "FeedAI",
+          "links": []
+        },
+        {
+          "label": "Category",
+          "value": "Healthcare",
+          "links": []
+        },
+        {
+          "label": "Website",
+          "value": "",
+          "links": [
+            "https://feedai.app/"
+          ]
+        },
+        {
+          "label": "Version",
+          "value": "2.1.1",
+          "links": []
+        }
+      ],
+      "extractionMethod": "rendered-description-metadata-match",
+      "detailCheckedAt": "2027-01-02T05:23:04.471Z",
+      "detailFailures": 0
     }
   },
   "scans": [
@@ -584747,23 +585499,23 @@
     "runId": "53253225228",
     "runAttempt": "1",
     "startedAt": "2027-01-02T05:20:06.507Z",
-    "updatedAt": "2027-01-02T05:22:10.485Z",
+    "updatedAt": "2027-01-02T05:26:31.453Z",
     "mode": "incremental",
-    "detailRequests": 0,
+    "detailRequests": 28,
     "translationRequests": 0,
     "translationAttempts": 0,
     "translationLimit": 250,
     "aiConfigured": false,
-    "blocked": false,
+    "blocked": true,
     "aiBlocked": false,
-    "errors": 0,
+    "errors": 4,
     "stats": {
       "total": 6612,
-      "details": 6588,
+      "details": 6612,
       "translated": 3297,
       "missing": 13,
       "removed": 1647,
-      "pendingDetails": 1303,
+      "pendingDetails": 1279,
       "pendingTranslations": 3315
     }
   }
